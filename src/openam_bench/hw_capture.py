@@ -80,7 +80,10 @@ def parse_channel_map(spec: str | None) -> tuple[int, ...]:
 
 def _send_case_setup(midi_out: WinMidiOut, profile: SynthProfile, case: TestCase, cc_pace_ms: float = 2.0) -> None:
     ch = profile.midi_channel
+    # Force-kill any long release tail from the previous preset before switching patches
+    midi_out.send_cc(ch, 72, 0)  # Env Release = 0 so any decaying tail stops instantly
     midi_out.all_notes_off(ch)
+    time.sleep(0.06)
     # Reset pitch bend to center & mod wheel to 0
     midi_out.send_bytes(bytes([0xE0 | ((ch - 1) & 0xF), 0x00, 0x40]))
     midi_out.send_cc(ch, 1, 0)

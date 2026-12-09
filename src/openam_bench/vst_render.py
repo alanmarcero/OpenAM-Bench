@@ -219,9 +219,10 @@ def _render_chunked_vst(
             midi_events.append((ev.t, ev.to_bytes()))
 
     # Fast path: no mid-case VST param updates -> single process call!
+    # Use buffer_size=64 (1.45 ms @ 44.1 kHz) so VST3 pitch-bend/CC events aren't quantized to 8192-sample (186 ms) blocks.
     if not param_events:
         msgs = [(b, t) for (t, b) in midi_events]
-        audio = plugin(msgs, duration=total_s, sample_rate=sample_rate, num_channels=2, reset=False)
+        audio = plugin(msgs, duration=total_s, sample_rate=sample_rate, num_channels=2, buffer_size=64, reset=False)
         return audio.T.astype(np.float32)  # (frames, 2)
 
     # Chunked path: split at every unique parameter change timestamp while keeping voices alive (reset=False)
@@ -251,7 +252,7 @@ def _render_chunked_vst(
             for (t, b) in midi_events
             if (t0 <= t <= t1 if is_last else t0 <= t < t1)
         ]
-        chunk_audio = plugin(chunk_msgs, duration=chunk_dur, sample_rate=sample_rate, num_channels=2, reset=False)
+        chunk_audio = plugin(chunk_msgs, duration=chunk_dur, sample_rate=sample_rate, num_channels=2, buffer_size=64, reset=False)
         rendered_chunks.append(chunk_audio.T.astype(np.float32))
 
     # Release all notes at end of case so state doesn't bleed

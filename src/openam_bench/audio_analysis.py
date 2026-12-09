@@ -339,8 +339,11 @@ def _compute_spectra(
         oct_diffs.append(20.0 * float(np.log10(max(ev, floor) / max(eh, floor))))
     avg_spec_rmse_db = float(np.sqrt(np.mean(np.square(oct_diffs)))) if oct_diffs else 0.0
 
-    hw_cent = float(np.sum(f_sel * pow_hw) / (np.sum(pow_hw) + 1e-12))
-    vs_cent = float(np.sum(f_sel * pow_vs) / (np.sum(pow_vs) + 1e-12))
+    # Compute spectral centroid strictly above perceptual floor so sub-floor ADC hiss/clicks don't skew high frequencies
+    c_hw = np.where(pow_hw > floor * 1.15, pow_hw, 0.0)
+    c_vs = np.where(pow_vs > floor * 1.15, pow_vs, 0.0)
+    hw_cent = float(np.sum(f_sel * c_hw) / (np.sum(c_hw) + 1e-12)) if np.sum(c_hw) > 0 else float(np.sum(f_sel * pow_hw) / (np.sum(pow_hw) + 1e-12))
+    vs_cent = float(np.sum(f_sel * c_vs) / (np.sum(c_vs) + 1e-12)) if np.sum(c_vs) > 0 else float(np.sum(f_sel * pow_vs) / (np.sum(pow_vs) + 1e-12))
 
     # Per-band RMS power differences (VSTi - HW, dB); ignore empty bands below perceptual floor
     band_diff: dict[str, float] = {}
