@@ -60,6 +60,15 @@ def _apply_cc_as_vst_param(plugin: Any, mapping: CcParamMap, cc_val: int) -> Non
         setattr(plugin, mapping.param, bool(v >= 64 if not mapping.invert else v < 64))
         return
 
+    if mapping.mode == "choice_raw":
+        choices = mapping.choices if mapping.choices else tuple(param.valid_values)
+        n = len(choices)
+        if n <= 1:
+            return
+        idx = max(0, min(n - 1, v))
+        setattr(plugin, mapping.param, choices[idx])
+        return
+
     if mapping.mode == "choice":
         choices = mapping.choices if mapping.choices else tuple(param.valid_values)
         n = len(choices)

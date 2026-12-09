@@ -63,7 +63,7 @@ def test_compare_session_aligns_calibrates_and_ranks_mismatches(tmp_path: Path) 
     # 2. Mismatched filter cutoff case: HW at 600 Hz, VSTi way too bright at 3500 Hz -> should rank worst!
     hw_filt = _synth_saw(sr, 1.0, 130.81, cutoff_hz=600.0)
     vs_filt = _synth_saw(sr, 1.0, 130.81, cutoff_hz=3500.0)
-    write_pair("vcf_cutoff_mid_cc64", hw_filt, vs_filt)
+    write_pair("vcf_cutoff_mid_cc80", hw_filt, vs_filt)
 
     # 3. Pitch mismatch case: VSTi sharp by +35 cents
     hw_pitch = _synth_saw(sr, 1.0, 65.41, cutoff_hz=12000.0)
@@ -74,7 +74,7 @@ def test_compare_session_aligns_calibrates_and_ranks_mismatches(tmp_path: Path) 
         profile=profile,
         suite=suite,
         session_dir=tmp_path,
-        case_ids=["cal_init_saw_c4", "vcf_cutoff_mid_cc64", "osc_saw_c2_bass"],
+        case_ids=["cal_init_saw_c4", "vcf_cutoff_mid_cc80", "osc_saw_c2_bass"],
         make_plots=True,
     )
 
@@ -86,16 +86,16 @@ def test_compare_session_aligns_calibrates_and_ranks_mismatches(tmp_path: Path) 
     by_id = {c["case_id"]: c for c in summary["cases"]}
     assert by_id["cal_init_saw_c4"]["match_score"] > 95.0
     assert abs(by_id["cal_init_saw_c4"]["latency_ms"] - 18.0) < 2.0
-    assert by_id["vcf_cutoff_mid_cc64"]["match_score"] < 55.0
-    assert by_id["vcf_cutoff_mid_cc64"]["centroid_diff_oct"] > 0.5
+    assert by_id["vcf_cutoff_mid_cc80"]["match_score"] < 55.0
+    assert by_id["vcf_cutoff_mid_cc80"]["centroid_diff_oct"] > 0.5
     assert by_id["osc_saw_c2_bass"]["f0_diff_cents"] is not None
     assert abs(by_id["osc_saw_c2_bass"]["f0_diff_cents"] - 35.0) < 3.0
 
     # Ranked worst first
-    assert summary["cases"][0]["case_id"] == "vcf_cutoff_mid_cc64"
+    assert summary["cases"][0]["case_id"] == "vcf_cutoff_mid_cc80"
 
     # Artifacts written
     assert (tmp_path / "report" / "summary.json").exists()
     assert (tmp_path / "report" / "report.md").exists()
     assert (tmp_path / "report" / "plots" / "overview.png").exists()
-    assert (tmp_path / "report" / "plots" / "vcf_cutoff_mid_cc64.png").exists()
+    assert (tmp_path / "report" / "plots" / "vcf_cutoff_mid_cc80.png").exists()

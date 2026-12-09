@@ -163,8 +163,9 @@ def _record_case(
 
     peak = float(np.max(np.abs(selected)))
     rms = float(np.sqrt(np.mean(selected**2)))
-    noise_frames = max(1, int(profile.pre_roll_s * 0.8 * sample_rate))
-    noise_rms = float(np.sqrt(np.mean(selected[:noise_frames] ** 2)))
+    noise_start = min(int(0.06 * sample_rate), max(0, int(profile.pre_roll_s * 0.4 * sample_rate)))
+    noise_end = max(noise_start + 1, int(profile.pre_roll_s * 0.9 * sample_rate))
+    noise_rms = float(np.sqrt(np.mean(selected[noise_start:noise_end] ** 2)))
     stats = {
         "peak": peak,
         "peak_dbfs": 20.0 * float(np.log10(max(peak, 1e-9))),

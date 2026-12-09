@@ -80,7 +80,7 @@
       "setup_ccs": [
         { "cc": 20, "val": 0,   "name": "Saw = 0" },
         { "cc": 21, "val": 127, "name": "Sub = 127" },
-        { "cc": 22, "val": 127, "name": "Sub Type = 1 OCT DOWN" }
+        { "cc": 22, "val": 2,   "name": "Sub Type = 1 OCT DOWN (2)" }
       ],
       "events": [
         { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
@@ -102,14 +102,14 @@
       ]
     },
     {
-      "id": "vcf_cutoff_low_cc35",
-      "name": "VCF: Low Cutoff (CC74=35, Res=0)",
+      "id": "vcf_cutoff_low_cc55",
+      "name": "VCF: Low Cutoff (CC74=55, Res=0)",
       "category": "filter",
-      "description": "Checks cutoff frequency mapping in the lower register and 24 dB/oct roll-off slope.",
+      "description": "Checks cutoff frequency mapping in the dark lower register and 24 dB/oct roll-off slope.",
       "duration_s": 1.0,
       "analysis_window": [0.05, 0.65],
       "setup_ccs": [
-        { "cc": 74, "val": 35, "name": "Cutoff = 35" },
+        { "cc": 74, "val": 55, "name": "Cutoff = 55" },
         { "cc": 71, "val": 0,  "name": "Res = 0" }
       ],
       "events": [
@@ -117,14 +117,14 @@
       ]
     },
     {
-      "id": "vcf_cutoff_mid_cc64",
-      "name": "VCF: Mid Cutoff (CC74=64, Res=0)",
+      "id": "vcf_cutoff_mid_cc80",
+      "name": "VCF: Mid Cutoff (CC74=80, Res=0)",
       "category": "filter",
       "description": "Checks mid-range cutoff frequency calibration on C3 saw.",
       "duration_s": 1.0,
       "analysis_window": [0.05, 0.65],
       "setup_ccs": [
-        { "cc": 74, "val": 64, "name": "Cutoff = 64" },
+        { "cc": 74, "val": 80, "name": "Cutoff = 80" },
         { "cc": 71, "val": 0,  "name": "Res = 0" }
       ],
       "events": [
@@ -132,15 +132,30 @@
       ]
     },
     {
-      "id": "vcf_res_mid_cc75",
-      "name": "VCF: Mid Resonance (CC74=60, Res=75)",
+      "id": "vcf_cutoff_hi_cc105",
+      "name": "VCF: Upper-Mid Cutoff (CC74=105, Res=0)",
       "category": "filter",
-      "description": "Checks resonance Q peak height, bandwidth, and low-end passband drop under moderate resonance.",
+      "description": "Checks upper-mid cutoff frequency mapping before full open.",
       "duration_s": 1.0,
       "analysis_window": [0.05, 0.65],
       "setup_ccs": [
-        { "cc": 74, "val": 60, "name": "Cutoff = 60" },
-        { "cc": 71, "val": 75, "name": "Res = 75" }
+        { "cc": 74, "val": 105, "name": "Cutoff = 105" },
+        { "cc": 71, "val": 0,   "name": "Res = 0" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "vcf_res_mid_cc85",
+      "name": "VCF: Mid Resonance (CC74=78, Res=85)",
+      "category": "filter",
+      "description": "Checks resonance Q peak height, bandwidth, and low-end passband drop under strong resonance.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 74, "val": 78, "name": "Cutoff = 78" },
+        { "cc": 71, "val": 85, "name": "Res = 85" }
       ],
       "events": [
         { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
@@ -155,7 +170,7 @@
       "analysis_window": [0.08, 0.65],
       "setup_ccs": [
         { "cc": 20, "val": 0,   "name": "Saw = 0" },
-        { "cc": 74, "val": 64,  "name": "Cutoff = 64" },
+        { "cc": 74, "val": 72,  "name": "Cutoff = 72" },
         { "cc": 71, "val": 120, "name": "Res = 120" },
         { "cc": 26, "val": 127, "name": "Key Follow = 100%" }
       ],
@@ -165,17 +180,17 @@
     },
     {
       "id": "vcf_cutoff_sweep",
-      "name": "VCF: Cutoff Sweep (CC74 15 -> 120, Res=65)",
+      "name": "VCF: Cutoff Sweep (CC74 45 -> 125, Res=70)",
       "category": "filter",
-      "description": "Dynamic mid-note cutoff ramp with resonance to test cutoff tracking curve across the entire knob range.",
+      "description": "Dynamic mid-note cutoff ramp with resonance to test cutoff tracking curve across the audible range.",
       "duration_s": 1.6,
       "setup_ccs": [
-        { "cc": 74, "val": 15, "name": "Cutoff = 15" },
-        { "cc": 71, "val": 65, "name": "Res = 65" }
+        { "cc": 74, "val": 45, "name": "Cutoff = 45" },
+        { "cc": 71, "val": 70, "name": "Res = 70" }
       ],
       "events": [
         { "type": "note", "t": 0.02, "dur": 1.35, "note": 48, "vel": 100 },
-        { "type": "cc_ramp", "t": 0.12, "t_end": 1.25, "cc": 74, "start": 15, "end": 120, "steps": 28 }
+        { "type": "cc_ramp", "t": 0.12, "t_end": 1.25, "cc": 74, "start": 45, "end": 125, "steps": 28 }
       ]
     },
     {
@@ -185,8 +200,8 @@
       "description": "Tests envelope decay curve, filter env depth scaling, and transient punch.",
       "duration_s": 1.2,
       "setup_ccs": [
-        { "cc": 74, "val": 24, "name": "Cutoff = 24" },
-        { "cc": 71, "val": 60, "name": "Res = 60" },
+        { "cc": 74, "val": 42, "name": "Cutoff = 42" },
+        { "cc": 71, "val": 70, "name": "Res = 70" },
         { "cc": 24, "val": 95, "name": "VCF Env = 95" },
         { "cc": 73, "val": 0,  "name": "Attack = 0" },
         { "cc": 75, "val": 55, "name": "Decay = 55" },
@@ -219,8 +234,8 @@
       "description": "Tests LFO frequency mapping and filter LFO modulation depth.",
       "duration_s": 1.5,
       "setup_ccs": [
-        { "cc": 74, "val": 55, "name": "Cutoff = 55" },
-        { "cc": 71, "val": 45, "name": "Res = 45" },
+        { "cc": 74, "val": 75, "name": "Cutoff = 75" },
+        { "cc": 71, "val": 55, "name": "Res = 55" },
         { "cc": 3,  "val": 75, "name": "LFO Rate = 75" },
         { "cc": 25, "val": 80, "name": "VCF Mod = 80" }
       ],

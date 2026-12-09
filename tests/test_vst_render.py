@@ -25,7 +25,7 @@ def _spectral_centroid(wav_path: Path, t0: float = 0.08, t1: float = 0.55) -> fl
 @pytest.mark.parametrize(
     ("pid", "open_case", "filtered_case", "sweep_case"),
     [
-        ("sh01a", "cal_init_saw_c4", "vcf_cutoff_low_cc35", "vcf_cutoff_sweep"),
+        ("sh01a", "cal_init_saw_c4", "vcf_cutoff_low_cc55", "vcf_cutoff_sweep"),
         ("nl3",   "cal_init_saw_c4", "flt_lp24_mid_res0",   "flt_cutoff_sweep"),
         ("jp08",  "cal_init_saw_c4", "vcf_24db_mid_res0",   "vcf_cutoff_sweep"),
     ],
