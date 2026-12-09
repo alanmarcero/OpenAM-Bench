@@ -117,12 +117,15 @@ def _plot_overview(results: list[CaseComparison], suite: TestSuite, out_png: Pat
     b_colors = ["#ff7f0e" if v >= 0 else "#1f77b4" for v in band_means]
     ax2.bar(band_names, band_means, color=b_colors)
     ax2.axhline(0.0, color="black", lw=1.0)
+    max_abs = max(1.0, max(abs(v) for v in band_means))
+    ax2.set_ylim(-max_abs * 1.3, max_abs * 1.3)
     ax2.set_ylabel("Mean Difference: VSTi − Hardware (dB)")
     ax2.set_title("Suite-Wide Spectral Band Bias")
     ax2.grid(True, axis="y", alpha=0.3)
     for idx, val in enumerate(band_means):
         va = "bottom" if val >= 0 else "top"
-        ax2.text(idx, val + (0.2 if val >= 0 else -0.2), f"{val:+.1f} dB", ha="center", va=va, fontsize=9)
+        offset = max_abs * 0.05 * (1 if val >= 0 else -1)
+        ax2.text(idx, val + offset, f"{val:+.1f} dB", ha="center", va=va, fontsize=9)
 
     fig.tight_layout(rect=[0, 0, 1, 0.94])
     out_png.parent.mkdir(parents=True, exist_ok=True)
