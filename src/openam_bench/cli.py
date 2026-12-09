@@ -92,6 +92,7 @@ def cmd_capture(args: argparse.Namespace) -> int:
         sample_rate=args.sr,
         case_ids=_parse_case_list(args.cases),
         cc_pace_ms=args.cc_pace_ms,
+        resume=getattr(args, "resume", False),
     )
     print(f"\nSaved hardware captures to: {hw_dir}")
     return 0
@@ -182,6 +183,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_cap.add_argument("--audio-in", required=True, help="Audio input index or substring.")
     p_cap.add_argument("--channels", default="1,2", help="1-based audio input channels, e.g. '1,2' or '1'.")
     p_cap.add_argument("--cc-pace-ms", type=float, default=2.0, help="Delay between setup CC messages (ms).")
+    p_cap.add_argument("--resume", action="store_true", help="Skip cases whose hw/<case>.wav already exists.")
     p_cap.set_defaults(func=cmd_capture)
 
     p_ren = sub.add_parser("render", help="Render the suite offline through the VST3 plugin.")
@@ -201,6 +203,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_run.add_argument("--audio-in", default=None, help="Audio input index or substring (required unless --skip-capture).")
     p_run.add_argument("--channels", default="1,2", help="1-based audio input channels.")
     p_run.add_argument("--cc-pace-ms", type=float, default=2.0, help="Delay between setup CC messages (ms).")
+    p_run.add_argument("--resume", action="store_true", help="Skip already-captured hardware WAVs.")
     p_run.add_argument("--vst3", default=None, help="Override path to .vst3 bundle or binary.")
     p_run.add_argument("--no-plots", action="store_true", help="Skip generating PNG diagnostic plots.")
     p_run.set_defaults(func=cmd_run)

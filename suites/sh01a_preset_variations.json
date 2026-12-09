@@ -1,0 +1,1810 @@
+{
+  "id": "sh01a_preset_variations",
+  "name": "Roland SH-01A Preset Multi-Variation Perturbation Suite",
+  "profile_id": "sh01a",
+  "description": "Applies 4 live variations (bend/mod, filter sweep, octaves, env tweak) to representative SH-01A presets.",
+  "cases": [
+    {
+      "id": "cal_init_saw_c4",
+      "name": "Calibration: Open Saw C4",
+      "category": "calibration",
+      "description": "Open-filter sawtooth at C4 for hardware gain calibration.",
+      "is_calibration": true,
+      "use_init_ccs": true,
+      "duration_s": 1.0,
+      "analysis_window": [
+        0.05,
+        0.65
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.7,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p1_1_bend_mod",
+      "name": "Preset 1-1: Pitch Bend & Mod Wheel",
+      "category": "bend_mod",
+      "description": "Preset 1-1 with pitch bend up/down and full mod wheel.",
+      "use_init_ccs": false,
+      "program": 0,
+      "duration_s": 1.8,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 8192
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 1,
+          "val": 127
+        },
+        {
+          "type": "cc",
+          "t": 1.35,
+          "cc": 1,
+          "val": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.4,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_1_filter_sweep",
+      "name": "Preset 1-1: Cutoff Sweep + Res=75",
+      "category": "filter_sweep",
+      "description": "Preset 1-1 with live CC74 cutoff sweep (35->120) and CC71=75.",
+      "use_init_ccs": false,
+      "program": 0,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 35,
+          "name": "Cutoff = 35"
+        },
+        {
+          "cc": 71,
+          "val": 75,
+          "name": "Res = 75"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.15,
+          "cc": 74,
+          "start": 35,
+          "end": 120,
+          "steps": 24
+        }
+      ]
+    },
+    {
+      "id": "p1_1_octaves",
+      "name": "Preset 1-1: Low C2 + High C5",
+      "category": "octaves",
+      "description": "Preset 1-1 played at C2 (36) then C5 (72) to check tracking and aliasing.",
+      "use_init_ccs": false,
+      "program": 0,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.55,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.72,
+          "dur": 0.55,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p1_1_env_tweak",
+      "name": "Preset 1-1: Live ADSR + Cutoff Tweak",
+      "category": "env_tweak",
+      "description": "Preset 1-1 tweaked into a tighter pluck (A=0, D=45, S=30, R=40, VCF=70).",
+      "use_init_ccs": false,
+      "program": 0,
+      "duration_s": 1.4,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 45,
+          "name": "Decay = 45"
+        },
+        {
+          "cc": 30,
+          "val": 30,
+          "name": "Sustain = 30"
+        },
+        {
+          "cc": 72,
+          "val": 40,
+          "name": "Release = 40"
+        },
+        {
+          "cc": 74,
+          "val": 70,
+          "name": "Cutoff = 70"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p2_1_bend_mod",
+      "name": "Preset 2-1: Pitch Bend & Mod Wheel",
+      "category": "bend_mod",
+      "description": "Preset 2-1 with pitch bend up/down and full mod wheel.",
+      "use_init_ccs": false,
+      "program": 8,
+      "duration_s": 1.8,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 8192
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 1,
+          "val": 127
+        },
+        {
+          "type": "cc",
+          "t": 1.35,
+          "cc": 1,
+          "val": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.4,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p2_1_filter_sweep",
+      "name": "Preset 2-1: Cutoff Sweep + Res=75",
+      "category": "filter_sweep",
+      "description": "Preset 2-1 with live CC74 cutoff sweep (35->120) and CC71=75.",
+      "use_init_ccs": false,
+      "program": 8,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 35,
+          "name": "Cutoff = 35"
+        },
+        {
+          "cc": 71,
+          "val": 75,
+          "name": "Res = 75"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.15,
+          "cc": 74,
+          "start": 35,
+          "end": 120,
+          "steps": 24
+        }
+      ]
+    },
+    {
+      "id": "p2_1_octaves",
+      "name": "Preset 2-1: Low C2 + High C5",
+      "category": "octaves",
+      "description": "Preset 2-1 played at C2 (36) then C5 (72) to check tracking and aliasing.",
+      "use_init_ccs": false,
+      "program": 8,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.55,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.72,
+          "dur": 0.55,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p2_1_env_tweak",
+      "name": "Preset 2-1: Live ADSR + Cutoff Tweak",
+      "category": "env_tweak",
+      "description": "Preset 2-1 tweaked into a tighter pluck (A=0, D=45, S=30, R=40, VCF=70).",
+      "use_init_ccs": false,
+      "program": 8,
+      "duration_s": 1.4,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 45,
+          "name": "Decay = 45"
+        },
+        {
+          "cc": 30,
+          "val": 30,
+          "name": "Sustain = 30"
+        },
+        {
+          "cc": 72,
+          "val": 40,
+          "name": "Release = 40"
+        },
+        {
+          "cc": 74,
+          "val": 70,
+          "name": "Cutoff = 70"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p2_3_bend_mod",
+      "name": "Preset 2-3: Pitch Bend & Mod Wheel",
+      "category": "bend_mod",
+      "description": "Preset 2-3 with pitch bend up/down and full mod wheel.",
+      "use_init_ccs": false,
+      "program": 10,
+      "duration_s": 1.8,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 8192
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 1,
+          "val": 127
+        },
+        {
+          "type": "cc",
+          "t": 1.35,
+          "cc": 1,
+          "val": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.4,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p2_3_filter_sweep",
+      "name": "Preset 2-3: Cutoff Sweep + Res=75",
+      "category": "filter_sweep",
+      "description": "Preset 2-3 with live CC74 cutoff sweep (35->120) and CC71=75.",
+      "use_init_ccs": false,
+      "program": 10,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 35,
+          "name": "Cutoff = 35"
+        },
+        {
+          "cc": 71,
+          "val": 75,
+          "name": "Res = 75"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.15,
+          "cc": 74,
+          "start": 35,
+          "end": 120,
+          "steps": 24
+        }
+      ]
+    },
+    {
+      "id": "p2_3_octaves",
+      "name": "Preset 2-3: Low C2 + High C5",
+      "category": "octaves",
+      "description": "Preset 2-3 played at C2 (36) then C5 (72) to check tracking and aliasing.",
+      "use_init_ccs": false,
+      "program": 10,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.55,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.72,
+          "dur": 0.55,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p2_3_env_tweak",
+      "name": "Preset 2-3: Live ADSR + Cutoff Tweak",
+      "category": "env_tweak",
+      "description": "Preset 2-3 tweaked into a tighter pluck (A=0, D=45, S=30, R=40, VCF=70).",
+      "use_init_ccs": false,
+      "program": 10,
+      "duration_s": 1.4,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 45,
+          "name": "Decay = 45"
+        },
+        {
+          "cc": 30,
+          "val": 30,
+          "name": "Sustain = 30"
+        },
+        {
+          "cc": 72,
+          "val": 40,
+          "name": "Release = 40"
+        },
+        {
+          "cc": 74,
+          "val": 70,
+          "name": "Cutoff = 70"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p3_8_bend_mod",
+      "name": "Preset 3-8: Pitch Bend & Mod Wheel",
+      "category": "bend_mod",
+      "description": "Preset 3-8 with pitch bend up/down and full mod wheel.",
+      "use_init_ccs": false,
+      "program": 23,
+      "duration_s": 1.8,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 8192
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 1,
+          "val": 127
+        },
+        {
+          "type": "cc",
+          "t": 1.35,
+          "cc": 1,
+          "val": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.4,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p3_8_filter_sweep",
+      "name": "Preset 3-8: Cutoff Sweep + Res=75",
+      "category": "filter_sweep",
+      "description": "Preset 3-8 with live CC74 cutoff sweep (35->120) and CC71=75.",
+      "use_init_ccs": false,
+      "program": 23,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 35,
+          "name": "Cutoff = 35"
+        },
+        {
+          "cc": 71,
+          "val": 75,
+          "name": "Res = 75"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.15,
+          "cc": 74,
+          "start": 35,
+          "end": 120,
+          "steps": 24
+        }
+      ]
+    },
+    {
+      "id": "p3_8_octaves",
+      "name": "Preset 3-8: Low C2 + High C5",
+      "category": "octaves",
+      "description": "Preset 3-8 played at C2 (36) then C5 (72) to check tracking and aliasing.",
+      "use_init_ccs": false,
+      "program": 23,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.55,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.72,
+          "dur": 0.55,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p3_8_env_tweak",
+      "name": "Preset 3-8: Live ADSR + Cutoff Tweak",
+      "category": "env_tweak",
+      "description": "Preset 3-8 tweaked into a tighter pluck (A=0, D=45, S=30, R=40, VCF=70).",
+      "use_init_ccs": false,
+      "program": 23,
+      "duration_s": 1.4,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 45,
+          "name": "Decay = 45"
+        },
+        {
+          "cc": 30,
+          "val": 30,
+          "name": "Sustain = 30"
+        },
+        {
+          "cc": 72,
+          "val": 40,
+          "name": "Release = 40"
+        },
+        {
+          "cc": 74,
+          "val": 70,
+          "name": "Cutoff = 70"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p4_1_bend_mod",
+      "name": "Preset 4-1: Pitch Bend & Mod Wheel",
+      "category": "bend_mod",
+      "description": "Preset 4-1 with pitch bend up/down and full mod wheel.",
+      "use_init_ccs": false,
+      "program": 24,
+      "duration_s": 1.8,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 8192
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 1,
+          "val": 127
+        },
+        {
+          "type": "cc",
+          "t": 1.35,
+          "cc": 1,
+          "val": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.4,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_1_filter_sweep",
+      "name": "Preset 4-1: Cutoff Sweep + Res=75",
+      "category": "filter_sweep",
+      "description": "Preset 4-1 with live CC74 cutoff sweep (35->120) and CC71=75.",
+      "use_init_ccs": false,
+      "program": 24,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 35,
+          "name": "Cutoff = 35"
+        },
+        {
+          "cc": 71,
+          "val": 75,
+          "name": "Res = 75"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.15,
+          "cc": 74,
+          "start": 35,
+          "end": 120,
+          "steps": 24
+        }
+      ]
+    },
+    {
+      "id": "p4_1_octaves",
+      "name": "Preset 4-1: Low C2 + High C5",
+      "category": "octaves",
+      "description": "Preset 4-1 played at C2 (36) then C5 (72) to check tracking and aliasing.",
+      "use_init_ccs": false,
+      "program": 24,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.55,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.72,
+          "dur": 0.55,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p4_1_env_tweak",
+      "name": "Preset 4-1: Live ADSR + Cutoff Tweak",
+      "category": "env_tweak",
+      "description": "Preset 4-1 tweaked into a tighter pluck (A=0, D=45, S=30, R=40, VCF=70).",
+      "use_init_ccs": false,
+      "program": 24,
+      "duration_s": 1.4,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 45,
+          "name": "Decay = 45"
+        },
+        {
+          "cc": 30,
+          "val": 30,
+          "name": "Sustain = 30"
+        },
+        {
+          "cc": 72,
+          "val": 40,
+          "name": "Release = 40"
+        },
+        {
+          "cc": 74,
+          "val": 70,
+          "name": "Cutoff = 70"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p5_2_bend_mod",
+      "name": "Preset 5-2: Pitch Bend & Mod Wheel",
+      "category": "bend_mod",
+      "description": "Preset 5-2 with pitch bend up/down and full mod wheel.",
+      "use_init_ccs": false,
+      "program": 33,
+      "duration_s": 1.8,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 8192
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 1,
+          "val": 127
+        },
+        {
+          "type": "cc",
+          "t": 1.35,
+          "cc": 1,
+          "val": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.4,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p5_2_filter_sweep",
+      "name": "Preset 5-2: Cutoff Sweep + Res=75",
+      "category": "filter_sweep",
+      "description": "Preset 5-2 with live CC74 cutoff sweep (35->120) and CC71=75.",
+      "use_init_ccs": false,
+      "program": 33,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 35,
+          "name": "Cutoff = 35"
+        },
+        {
+          "cc": 71,
+          "val": 75,
+          "name": "Res = 75"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.15,
+          "cc": 74,
+          "start": 35,
+          "end": 120,
+          "steps": 24
+        }
+      ]
+    },
+    {
+      "id": "p5_2_octaves",
+      "name": "Preset 5-2: Low C2 + High C5",
+      "category": "octaves",
+      "description": "Preset 5-2 played at C2 (36) then C5 (72) to check tracking and aliasing.",
+      "use_init_ccs": false,
+      "program": 33,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.55,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.72,
+          "dur": 0.55,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p5_2_env_tweak",
+      "name": "Preset 5-2: Live ADSR + Cutoff Tweak",
+      "category": "env_tweak",
+      "description": "Preset 5-2 tweaked into a tighter pluck (A=0, D=45, S=30, R=40, VCF=70).",
+      "use_init_ccs": false,
+      "program": 33,
+      "duration_s": 1.4,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 45,
+          "name": "Decay = 45"
+        },
+        {
+          "cc": 30,
+          "val": 30,
+          "name": "Sustain = 30"
+        },
+        {
+          "cc": 72,
+          "val": 40,
+          "name": "Release = 40"
+        },
+        {
+          "cc": 74,
+          "val": 70,
+          "name": "Cutoff = 70"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p4_2_bend_mod",
+      "name": "Preset 4-2: Pitch Bend & Mod Wheel",
+      "category": "bend_mod",
+      "description": "Preset 4-2 with pitch bend up/down and full mod wheel.",
+      "use_init_ccs": false,
+      "program": 25,
+      "duration_s": 1.8,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 8192
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 1,
+          "val": 127
+        },
+        {
+          "type": "cc",
+          "t": 1.35,
+          "cc": 1,
+          "val": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.4,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_2_filter_sweep",
+      "name": "Preset 4-2: Cutoff Sweep + Res=75",
+      "category": "filter_sweep",
+      "description": "Preset 4-2 with live CC74 cutoff sweep (35->120) and CC71=75.",
+      "use_init_ccs": false,
+      "program": 25,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 35,
+          "name": "Cutoff = 35"
+        },
+        {
+          "cc": 71,
+          "val": 75,
+          "name": "Res = 75"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.15,
+          "cc": 74,
+          "start": 35,
+          "end": 120,
+          "steps": 24
+        }
+      ]
+    },
+    {
+      "id": "p4_2_octaves",
+      "name": "Preset 4-2: Low C2 + High C5",
+      "category": "octaves",
+      "description": "Preset 4-2 played at C2 (36) then C5 (72) to check tracking and aliasing.",
+      "use_init_ccs": false,
+      "program": 25,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.55,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.72,
+          "dur": 0.55,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p4_2_env_tweak",
+      "name": "Preset 4-2: Live ADSR + Cutoff Tweak",
+      "category": "env_tweak",
+      "description": "Preset 4-2 tweaked into a tighter pluck (A=0, D=45, S=30, R=40, VCF=70).",
+      "use_init_ccs": false,
+      "program": 25,
+      "duration_s": 1.4,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 45,
+          "name": "Decay = 45"
+        },
+        {
+          "cc": 30,
+          "val": 30,
+          "name": "Sustain = 30"
+        },
+        {
+          "cc": 72,
+          "val": 40,
+          "name": "Release = 40"
+        },
+        {
+          "cc": 74,
+          "val": 70,
+          "name": "Cutoff = 70"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p4_3_bend_mod",
+      "name": "Preset 4-3: Pitch Bend & Mod Wheel",
+      "category": "bend_mod",
+      "description": "Preset 4-3 with pitch bend up/down and full mod wheel.",
+      "use_init_ccs": false,
+      "program": 26,
+      "duration_s": 1.8,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 8192
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 1,
+          "val": 127
+        },
+        {
+          "type": "cc",
+          "t": 1.35,
+          "cc": 1,
+          "val": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.4,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_3_filter_sweep",
+      "name": "Preset 4-3: Cutoff Sweep + Res=75",
+      "category": "filter_sweep",
+      "description": "Preset 4-3 with live CC74 cutoff sweep (35->120) and CC71=75.",
+      "use_init_ccs": false,
+      "program": 26,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 35,
+          "name": "Cutoff = 35"
+        },
+        {
+          "cc": 71,
+          "val": 75,
+          "name": "Res = 75"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.15,
+          "cc": 74,
+          "start": 35,
+          "end": 120,
+          "steps": 24
+        }
+      ]
+    },
+    {
+      "id": "p4_3_octaves",
+      "name": "Preset 4-3: Low C2 + High C5",
+      "category": "octaves",
+      "description": "Preset 4-3 played at C2 (36) then C5 (72) to check tracking and aliasing.",
+      "use_init_ccs": false,
+      "program": 26,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.55,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.72,
+          "dur": 0.55,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p4_3_env_tweak",
+      "name": "Preset 4-3: Live ADSR + Cutoff Tweak",
+      "category": "env_tweak",
+      "description": "Preset 4-3 tweaked into a tighter pluck (A=0, D=45, S=30, R=40, VCF=70).",
+      "use_init_ccs": false,
+      "program": 26,
+      "duration_s": 1.4,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 45,
+          "name": "Decay = 45"
+        },
+        {
+          "cc": 30,
+          "val": 30,
+          "name": "Sustain = 30"
+        },
+        {
+          "cc": 72,
+          "val": 40,
+          "name": "Release = 40"
+        },
+        {
+          "cc": 74,
+          "val": 70,
+          "name": "Cutoff = 70"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p1_6_bend_mod",
+      "name": "Preset 1-6: Pitch Bend & Mod Wheel",
+      "category": "bend_mod",
+      "description": "Preset 1-6 with pitch bend up/down and full mod wheel.",
+      "use_init_ccs": false,
+      "program": 5,
+      "duration_s": 1.8,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 8192
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 1,
+          "val": 127
+        },
+        {
+          "type": "cc",
+          "t": 1.35,
+          "cc": 1,
+          "val": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.4,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_6_filter_sweep",
+      "name": "Preset 1-6: Cutoff Sweep + Res=75",
+      "category": "filter_sweep",
+      "description": "Preset 1-6 with live CC74 cutoff sweep (35->120) and CC71=75.",
+      "use_init_ccs": false,
+      "program": 5,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 35,
+          "name": "Cutoff = 35"
+        },
+        {
+          "cc": 71,
+          "val": 75,
+          "name": "Res = 75"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.15,
+          "cc": 74,
+          "start": 35,
+          "end": 120,
+          "steps": 24
+        }
+      ]
+    },
+    {
+      "id": "p1_6_octaves",
+      "name": "Preset 1-6: Low C2 + High C5",
+      "category": "octaves",
+      "description": "Preset 1-6 played at C2 (36) then C5 (72) to check tracking and aliasing.",
+      "use_init_ccs": false,
+      "program": 5,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.55,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.72,
+          "dur": 0.55,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p1_6_env_tweak",
+      "name": "Preset 1-6: Live ADSR + Cutoff Tweak",
+      "category": "env_tweak",
+      "description": "Preset 1-6 tweaked into a tighter pluck (A=0, D=45, S=30, R=40, VCF=70).",
+      "use_init_ccs": false,
+      "program": 5,
+      "duration_s": 1.4,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 45,
+          "name": "Decay = 45"
+        },
+        {
+          "cc": 30,
+          "val": 30,
+          "name": "Sustain = 30"
+        },
+        {
+          "cc": 72,
+          "val": 40,
+          "name": "Release = 40"
+        },
+        {
+          "cc": 74,
+          "val": 70,
+          "name": "Cutoff = 70"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p1_7_bend_mod",
+      "name": "Preset 1-7: Pitch Bend & Mod Wheel",
+      "category": "bend_mod",
+      "description": "Preset 1-7 with pitch bend up/down and full mod wheel.",
+      "use_init_ccs": false,
+      "program": 6,
+      "duration_s": 1.8,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 8192
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 1,
+          "val": 127
+        },
+        {
+          "type": "cc",
+          "t": 1.35,
+          "cc": 1,
+          "val": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.4,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_7_filter_sweep",
+      "name": "Preset 1-7: Cutoff Sweep + Res=75",
+      "category": "filter_sweep",
+      "description": "Preset 1-7 with live CC74 cutoff sweep (35->120) and CC71=75.",
+      "use_init_ccs": false,
+      "program": 6,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 35,
+          "name": "Cutoff = 35"
+        },
+        {
+          "cc": 71,
+          "val": 75,
+          "name": "Res = 75"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.15,
+          "cc": 74,
+          "start": 35,
+          "end": 120,
+          "steps": 24
+        }
+      ]
+    },
+    {
+      "id": "p1_7_octaves",
+      "name": "Preset 1-7: Low C2 + High C5",
+      "category": "octaves",
+      "description": "Preset 1-7 played at C2 (36) then C5 (72) to check tracking and aliasing.",
+      "use_init_ccs": false,
+      "program": 6,
+      "duration_s": 1.6,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.55,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.72,
+          "dur": 0.55,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p1_7_env_tweak",
+      "name": "Preset 1-7: Live ADSR + Cutoff Tweak",
+      "category": "env_tweak",
+      "description": "Preset 1-7 tweaked into a tighter pluck (A=0, D=45, S=30, R=40, VCF=70).",
+      "use_init_ccs": false,
+      "program": 6,
+      "duration_s": 1.4,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "setup_ccs": [
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 45,
+          "name": "Decay = 45"
+        },
+        {
+          "cc": 30,
+          "val": 30,
+          "name": "Sustain = 30"
+        },
+        {
+          "cc": 72,
+          "val": 40,
+          "name": "Release = 40"
+        },
+        {
+          "cc": 74,
+          "val": 70,
+          "name": "Cutoff = 70"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

@@ -82,6 +82,81 @@ def _apply_cc_as_vst_param(plugin: Any, mapping: CcParamMap, cc_val: int) -> Non
     param.raw_value = float(norm)
 
 
+# Maps Roland SH-01A .PRM field names to OpenAM-01 VST3 parameter names & choice tables
+_SH01A_PRM_MAP: dict[str, tuple[str, tuple[Any, ...] | None]] = {
+    "LfoRate":        ("lfo_rate", None),
+    "LfoMode":        ("lfo_mode", ("ORIGINAL", "ADVANCED")),
+    "LfoWaveform":    ("lfo_wave", ("SAW", "REV SAW", "TRIANGLE", "SQUARE", "RANDOM", "NOISE")),
+    "VcoModDepth":    ("vco_mod", None),
+    "VcoRange":       ("vco_range", ("64'", "32'", "16'", "8'", "4'", "2'")),
+    "VcoPulseWidth":  ("pulse_width", None),
+    "VcoPwmSource":   ("pwm_source", ("ENV", "MAN", "LFO")),
+    "MixPwmLevel":    ("pulse_level", None),
+    "MixSawLevel":    ("saw_level", None),
+    "MixSubLevel":    ("sub_osc_level", None),
+    "MixSubType":     ("sub_osc_type", ("2 OCT PULSE", "2 OCT DOWN", "1 OCT DOWN")),
+    "MixNoiseLevel":  ("noise_level", None),
+    "VcfCutoff":      ("vcf_freq", None),
+    "VcfResonance":   ("vcf_res", None),
+    "VcfEnvDepth":    ("vcf_env", None),
+    "VcfModDepth":    ("vcf_mod", None),
+    "VcfKeyFollow":   ("vcf_kybd", None),
+    "VcaEnvMode":     ("vca_mode", ("GATE", "ENV")),
+    "EnvTrgMode":     ("env_trigger", ("LFO", "GATE", "GATE+TRIG")),
+    "EnvAttack":      ("env_attack", None),
+    "EnvDecay":       ("env_decay", None),
+    "EnvSustain":     ("env_sustain", None),
+    "EnvRelease":     ("env_release", None),
+    "AsgnMode":       ("assign_mode", ("MONO", "UNISON", "POLY", "CHORD")),
+    "BendDepthVco":   ("bender_vco", None),
+    "BendDepthVcf":   ("bender_vcf", None),
+    "ModDepth":       ("mod_depth", None),
+    "PortamentoMode": ("portamento_mode", ("OFF", "ON", "AUTO")),
+    "PortamentoTime": ("portamento_time", None),
+    "NoiseMode":      ("noise_mode", ("ORIGINAL", "VARIATION")),
+}
+
+
+def _apply_sh01a_prm_patch(plugin: Any, patch_dir: Path, program_idx: int) -> bool:
+    bank = program_idx // 8 + 1
+    slot = program_idx % 8 + 1
+    prm = patch_dir / f"SH01A_PATCH{bank}_{slot:02d}.PRM"
+    if not prm.exists():
+        return False
+    # Reset chord voices first
+    for idx in (2, 3, 4):
+        setattr(plugin, f"chord_voice_{idx}", False)
+        setattr(plugin, f"chord_shift_{idx}", 0)
+    for line in prm.read_text(encoding="utf-8", errors="ignore").splitlines():
+        if "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        k = k.strip()
+        v = v.strip()
+        if k.startswith("AsgnChord "):
+            voice_num = int(k.split()[1])
+            sw = 0
+            shift = 0
+            for part in v.split(","):
+                if "=" in part:
+                    pk, pv = part.split("=", 1)
+                    if pk.strip() == "SW":
+                        sw = int(pv.strip())
+                    elif pk.strip() == "SHIFT":
+                        shift = int(pv.strip())
+            setattr(plugin, f"chord_voice_{voice_num}", bool(sw))
+            setattr(plugin, f"chord_shift_{voice_num}", shift)
+            continue
+        if k in _SH01A_PRM_MAP:
+            pname, choices = _SH01A_PRM_MAP[k]
+            iv = int(v)
+            if choices is not None:
+                setattr(plugin, pname, choices[max(0, min(len(choices) - 1, iv))])
+            else:
+                plugin.parameters[pname].raw_value = max(0.0, min(1.0, iv / 255.0))
+    return True
+
+
 def _render_chunked_vst(
     plugin: Any,
     profile: SynthProfile,
@@ -110,13 +185,15 @@ def _render_chunked_vst(
         setup_midi.append((bytes([0xB0 | ((ch - 1) & 0xF), 0, case.bank_msb & 0x7F]), 0.0))
     if case.bank_lsb is not None:
         setup_midi.append((bytes([0xB0 | ((ch - 1) & 0xF), 32, case.bank_lsb & 0x7F]), 0.0))
-    if case.program is not None:
-        setup_midi.append((bytes([0xC0 | ((ch - 1) & 0xF), case.program & 0x7F]), 0.002))
 
-    # Process program change before CC overrides if needed
+    loaded_via_prm = False
     if case.program is not None:
-        _ = plugin(setup_midi, duration=0.03, sample_rate=sample_rate, num_channels=2, reset=False)
-        setup_midi = []
+        if profile.cc_mode == "vst_param" and profile.patch_dir:
+            loaded_via_prm = _apply_sh01a_prm_patch(plugin, Path(profile.patch_dir), case.program)
+        if not loaded_via_prm:
+            setup_midi.append((bytes([0xC0 | ((ch - 1) & 0xF), case.program & 0x7F]), 0.002))
+            _ = plugin(setup_midi, duration=0.03, sample_rate=sample_rate, num_channels=2, reset=False)
+            setup_midi = []
 
     cc_list = list(profile.init_ccs if case.use_init_ccs else ()) + list(case.setup_ccs)
     for idx, setting in enumerate(cc_list):

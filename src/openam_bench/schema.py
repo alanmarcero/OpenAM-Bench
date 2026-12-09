@@ -71,6 +71,7 @@ class SynthProfile:
     post_roll_s: float = 0.25
     mono_hardware: bool = False
     default_midi_port_hint: str = ""
+    patch_dir: str = ""
     vst_init_params: dict[str, Any] = field(default_factory=dict)
     cc_to_vst_param: dict[int, CcParamMap] = field(default_factory=dict)
     init_ccs: tuple[CcSetting, ...] = ()
@@ -228,6 +229,7 @@ def load_profile(path: str | Path) -> SynthProfile:
         post_roll_s=float(data.get("post_roll_s", 0.25)),
         mono_hardware=bool(data.get("mono_hardware", False)),
         default_midi_port_hint=str(data.get("default_midi_port_hint", "")),
+        patch_dir=str(data.get("patch_dir", "")),
         vst_init_params=dict(data.get("vst_init_params", {})),
         cc_to_vst_param=cc_map,
         init_ccs=_parse_cc_settings(data.get("init_ccs", [])),

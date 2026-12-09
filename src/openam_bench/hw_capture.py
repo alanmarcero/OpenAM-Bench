@@ -188,6 +188,7 @@ def capture_suite(
     sample_rate: int | None = None,
     case_ids: list[str] | None = None,
     cc_pace_ms: float = 2.0,
+    resume: bool = False,
 ) -> Path:
     midi_info = resolve_midi_output(midi_port)
     audio_info = resolve_audio_input(audio_device)
@@ -216,7 +217,11 @@ def capture_suite(
 
     with WinMidiOut(midi_info) as midi_out:
         for i, case in enumerate(cases, start=1):
-            print(f"  [{i:02d}/{len(cases):02d}] {case.id:<28s} ({case.duration_s:.2f}s) ... ", end="", flush=True)
+            wav_path = hw_dir / f"{case.id}.wav"
+            if resume and wav_path.exists() and case.id in case_records:
+                print(f"  [{i:03d}/{len(cases):03d}] {case.id:<28s} (cached, skipping)")
+                continue
+            print(f"  [{i:03d}/{len(cases):03d}] {case.id:<28s} ({case.duration_s:.2f}s) ... ", end="", flush=True)
             audio, stats = _record_case(
                 midi_out=midi_out,
                 audio_dev=audio_info,
@@ -226,7 +231,6 @@ def capture_suite(
                 case=case,
                 cc_pace_ms=cc_pace_ms,
             )
-            wav_path = hw_dir / f"{case.id}.wav"
             sf.write(wav_path, audio, sr, subtype="PCM_24")
             case_records[case.id] = {
                 "wav": wav_path.name,
@@ -235,6 +239,21 @@ def capture_suite(
                 "post_roll_s": profile.post_roll_s,
                 **stats,
             }
+            # Periodically flush metadata so partial sessions can always resume cleanly
+            if i % 10 == 0:
+                meta_partial = {
+                    "captured_at_utc": datetime.now(timezone.utc).isoformat(),
+                    "profile_id": profile.id,
+                    "suite_id": suite.id,
+                    "sample_rate": sr,
+                    "midi_port": asdict(midi_info),
+                    "audio_device": asdict(audio_info),
+                    "channels_1based": [c + 1 for c in ch_map],
+                    "pre_roll_s": profile.pre_roll_s,
+                    "post_roll_s": profile.post_roll_s,
+                    "cases": case_records,
+                }
+                meta_path.write_text(json.dumps(meta_partial, indent=2), encoding="utf-8")
             warn = " [CLIPPED!]" if stats["clipped"] else ""
             if stats["peak"] < 0.005:
                 warn += " [VERY QUIET / SILENT!]"

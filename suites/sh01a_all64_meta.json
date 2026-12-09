@@ -1,0 +1,4772 @@
+{
+  "p1_1_base": {
+    "preset": "1-1",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_1_bend_mod": {
+    "preset": "1-1",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_1_filter_sweep": {
+    "preset": "1-1",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_1_octaves": {
+    "preset": "1-1",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_1_env_tweak": {
+    "preset": "1-1",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_2_base": {
+    "preset": "1-2",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_2_bend_mod": {
+    "preset": "1-2",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_2_filter_sweep": {
+    "preset": "1-2",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_2_octaves": {
+    "preset": "1-2",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_2_env_tweak": {
+    "preset": "1-2",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_3_base": {
+    "preset": "1-3",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_3_bend_mod": {
+    "preset": "1-3",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_3_filter_sweep": {
+    "preset": "1-3",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_3_octaves": {
+    "preset": "1-3",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_3_env_tweak": {
+    "preset": "1-3",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_4_base": {
+    "preset": "1-4",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_4_bend_mod": {
+    "preset": "1-4",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_4_filter_sweep": {
+    "preset": "1-4",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_4_octaves": {
+    "preset": "1-4",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_4_env_tweak": {
+    "preset": "1-4",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_5_base": {
+    "preset": "1-5",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_5_bend_mod": {
+    "preset": "1-5",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_5_filter_sweep": {
+    "preset": "1-5",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_5_octaves": {
+    "preset": "1-5",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_5_env_tweak": {
+    "preset": "1-5",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_6_base": {
+    "preset": "1-6",
+    "variation": "base",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p1_6_bend_mod": {
+    "preset": "1-6",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p1_6_filter_sweep": {
+    "preset": "1-6",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p1_6_octaves": {
+    "preset": "1-6",
+    "variation": "octaves",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p1_6_env_tweak": {
+    "preset": "1-6",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p1_7_base": {
+    "preset": "1-7",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:GATE",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_7_bend_mod": {
+    "preset": "1-7",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:GATE",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_7_filter_sweep": {
+    "preset": "1-7",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:GATE",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_7_octaves": {
+    "preset": "1-7",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:GATE",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_7_env_tweak": {
+    "preset": "1-7",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:GATE",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_8_base": {
+    "preset": "1-8",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_8_bend_mod": {
+    "preset": "1-8",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_8_filter_sweep": {
+    "preset": "1-8",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_8_octaves": {
+    "preset": "1-8",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p1_8_env_tweak": {
+    "preset": "1-8",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_1_base": {
+    "preset": "2-1",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_mod",
+      "has_bender"
+    ]
+  },
+  "p2_1_bend_mod": {
+    "preset": "2-1",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_mod",
+      "has_bender"
+    ]
+  },
+  "p2_1_filter_sweep": {
+    "preset": "2-1",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_mod",
+      "has_bender"
+    ]
+  },
+  "p2_1_octaves": {
+    "preset": "2-1",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_mod",
+      "has_bender"
+    ]
+  },
+  "p2_1_env_tweak": {
+    "preset": "2-1",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_mod",
+      "has_bender"
+    ]
+  },
+  "p2_2_base": {
+    "preset": "2-2",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:GATE",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_2_bend_mod": {
+    "preset": "2-2",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:GATE",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_2_filter_sweep": {
+    "preset": "2-2",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:GATE",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_2_octaves": {
+    "preset": "2-2",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:GATE",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_2_env_tweak": {
+    "preset": "2-2",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:GATE",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_3_base": {
+    "preset": "2-3",
+    "variation": "base",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_bender"
+    ]
+  },
+  "p2_3_bend_mod": {
+    "preset": "2-3",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_bender"
+    ]
+  },
+  "p2_3_filter_sweep": {
+    "preset": "2-3",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_bender"
+    ]
+  },
+  "p2_3_octaves": {
+    "preset": "2-3",
+    "variation": "octaves",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_bender"
+    ]
+  },
+  "p2_3_env_tweak": {
+    "preset": "2-3",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_bender"
+    ]
+  },
+  "p2_4_base": {
+    "preset": "2-4",
+    "variation": "base",
+    "tags": [
+      "assign:CHORD",
+      "vca:GATE",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_4_bend_mod": {
+    "preset": "2-4",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:CHORD",
+      "vca:GATE",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_4_filter_sweep": {
+    "preset": "2-4",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:CHORD",
+      "vca:GATE",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_4_octaves": {
+    "preset": "2-4",
+    "variation": "octaves",
+    "tags": [
+      "assign:CHORD",
+      "vca:GATE",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_4_env_tweak": {
+    "preset": "2-4",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:CHORD",
+      "vca:GATE",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_5_base": {
+    "preset": "2-5",
+    "variation": "base",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p2_5_bend_mod": {
+    "preset": "2-5",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p2_5_filter_sweep": {
+    "preset": "2-5",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p2_5_octaves": {
+    "preset": "2-5",
+    "variation": "octaves",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p2_5_env_tweak": {
+    "preset": "2-5",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p2_6_base": {
+    "preset": "2-6",
+    "variation": "base",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_6_bend_mod": {
+    "preset": "2-6",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_6_filter_sweep": {
+    "preset": "2-6",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_6_octaves": {
+    "preset": "2-6",
+    "variation": "octaves",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_6_env_tweak": {
+    "preset": "2-6",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_7_base": {
+    "preset": "2-7",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p2_7_bend_mod": {
+    "preset": "2-7",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p2_7_filter_sweep": {
+    "preset": "2-7",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p2_7_octaves": {
+    "preset": "2-7",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p2_7_env_tweak": {
+    "preset": "2-7",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p2_8_base": {
+    "preset": "2-8",
+    "variation": "base",
+    "tags": [
+      "assign:CHORD",
+      "vca:GATE",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_8_bend_mod": {
+    "preset": "2-8",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:CHORD",
+      "vca:GATE",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_8_filter_sweep": {
+    "preset": "2-8",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:CHORD",
+      "vca:GATE",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_8_octaves": {
+    "preset": "2-8",
+    "variation": "octaves",
+    "tags": [
+      "assign:CHORD",
+      "vca:GATE",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p2_8_env_tweak": {
+    "preset": "2-8",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:CHORD",
+      "vca:GATE",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_1_base": {
+    "preset": "3-1",
+    "variation": "base",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_bender"
+    ]
+  },
+  "p3_1_bend_mod": {
+    "preset": "3-1",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_bender"
+    ]
+  },
+  "p3_1_filter_sweep": {
+    "preset": "3-1",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_bender"
+    ]
+  },
+  "p3_1_octaves": {
+    "preset": "3-1",
+    "variation": "octaves",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_bender"
+    ]
+  },
+  "p3_1_env_tweak": {
+    "preset": "3-1",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_bender"
+    ]
+  },
+  "p3_2_base": {
+    "preset": "3-2",
+    "variation": "base",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p3_2_bend_mod": {
+    "preset": "3-2",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p3_2_filter_sweep": {
+    "preset": "3-2",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p3_2_octaves": {
+    "preset": "3-2",
+    "variation": "octaves",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p3_2_env_tweak": {
+    "preset": "3-2",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p3_3_base": {
+    "preset": "3-3",
+    "variation": "base",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender"
+    ]
+  },
+  "p3_3_bend_mod": {
+    "preset": "3-3",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender"
+    ]
+  },
+  "p3_3_filter_sweep": {
+    "preset": "3-3",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender"
+    ]
+  },
+  "p3_3_octaves": {
+    "preset": "3-3",
+    "variation": "octaves",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender"
+    ]
+  },
+  "p3_3_env_tweak": {
+    "preset": "3-3",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender"
+    ]
+  },
+  "p3_4_base": {
+    "preset": "3-4",
+    "variation": "base",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p3_4_bend_mod": {
+    "preset": "3-4",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p3_4_filter_sweep": {
+    "preset": "3-4",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p3_4_octaves": {
+    "preset": "3-4",
+    "variation": "octaves",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p3_4_env_tweak": {
+    "preset": "3-4",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p3_5_base": {
+    "preset": "3-5",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_5_bend_mod": {
+    "preset": "3-5",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_5_filter_sweep": {
+    "preset": "3-5",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_5_octaves": {
+    "preset": "3-5",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_5_env_tweak": {
+    "preset": "3-5",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_6_base": {
+    "preset": "3-6",
+    "variation": "base",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_6_bend_mod": {
+    "preset": "3-6",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_6_filter_sweep": {
+    "preset": "3-6",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_6_octaves": {
+    "preset": "3-6",
+    "variation": "octaves",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_6_env_tweak": {
+    "preset": "3-6",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_7_base": {
+    "preset": "3-7",
+    "variation": "base",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:AUTO",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p3_7_bend_mod": {
+    "preset": "3-7",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:AUTO",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p3_7_filter_sweep": {
+    "preset": "3-7",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:AUTO",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p3_7_octaves": {
+    "preset": "3-7",
+    "variation": "octaves",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:AUTO",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p3_7_env_tweak": {
+    "preset": "3-7",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:CHORD",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:AUTO",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p3_8_base": {
+    "preset": "3-8",
+    "variation": "base",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_8_bend_mod": {
+    "preset": "3-8",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_8_filter_sweep": {
+    "preset": "3-8",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_8_octaves": {
+    "preset": "3-8",
+    "variation": "octaves",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p3_8_env_tweak": {
+    "preset": "3-8",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p4_1_base": {
+    "preset": "4-1",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_1_bend_mod": {
+    "preset": "4-1",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_1_filter_sweep": {
+    "preset": "4-1",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_1_octaves": {
+    "preset": "4-1",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_1_env_tweak": {
+    "preset": "4-1",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_2_base": {
+    "preset": "4-2",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_2_bend_mod": {
+    "preset": "4-2",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_2_filter_sweep": {
+    "preset": "4-2",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_2_octaves": {
+    "preset": "4-2",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_2_env_tweak": {
+    "preset": "4-2",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_3_base": {
+    "preset": "4-3",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_3_bend_mod": {
+    "preset": "4-3",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_3_filter_sweep": {
+    "preset": "4-3",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_3_octaves": {
+    "preset": "4-3",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_3_env_tweak": {
+    "preset": "4-3",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_4_base": {
+    "preset": "4-4",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_sub",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_4_bend_mod": {
+    "preset": "4-4",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_sub",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_4_filter_sweep": {
+    "preset": "4-4",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_sub",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_4_octaves": {
+    "preset": "4-4",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_sub",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_4_env_tweak": {
+    "preset": "4-4",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_sub",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_5_base": {
+    "preset": "4-5",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_5_bend_mod": {
+    "preset": "4-5",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_5_filter_sweep": {
+    "preset": "4-5",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_5_octaves": {
+    "preset": "4-5",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_5_env_tweak": {
+    "preset": "4-5",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p4_6_base": {
+    "preset": "4-6",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p4_6_bend_mod": {
+    "preset": "4-6",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p4_6_filter_sweep": {
+    "preset": "4-6",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p4_6_octaves": {
+    "preset": "4-6",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p4_6_env_tweak": {
+    "preset": "4-6",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p4_7_base": {
+    "preset": "4-7",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p4_7_bend_mod": {
+    "preset": "4-7",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p4_7_filter_sweep": {
+    "preset": "4-7",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p4_7_octaves": {
+    "preset": "4-7",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p4_7_env_tweak": {
+    "preset": "4-7",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p4_8_base": {
+    "preset": "4-8",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p4_8_bend_mod": {
+    "preset": "4-8",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p4_8_filter_sweep": {
+    "preset": "4-8",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p4_8_octaves": {
+    "preset": "4-8",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p4_8_env_tweak": {
+    "preset": "4-8",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p5_1_base": {
+    "preset": "5-1",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p5_1_bend_mod": {
+    "preset": "5-1",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p5_1_filter_sweep": {
+    "preset": "5-1",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p5_1_octaves": {
+    "preset": "5-1",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p5_1_env_tweak": {
+    "preset": "5-1",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p5_2_base": {
+    "preset": "5-2",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p5_2_bend_mod": {
+    "preset": "5-2",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p5_2_filter_sweep": {
+    "preset": "5-2",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p5_2_octaves": {
+    "preset": "5-2",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p5_2_env_tweak": {
+    "preset": "5-2",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_sub",
+      "has_bender"
+    ]
+  },
+  "p5_3_base": {
+    "preset": "5-3",
+    "variation": "base",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_3_bend_mod": {
+    "preset": "5-3",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_3_filter_sweep": {
+    "preset": "5-3",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_3_octaves": {
+    "preset": "5-3",
+    "variation": "octaves",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_3_env_tweak": {
+    "preset": "5-3",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_4_base": {
+    "preset": "5-4",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_4_bend_mod": {
+    "preset": "5-4",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_4_filter_sweep": {
+    "preset": "5-4",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_4_octaves": {
+    "preset": "5-4",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_4_env_tweak": {
+    "preset": "5-4",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_5_base": {
+    "preset": "5-5",
+    "variation": "base",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p5_5_bend_mod": {
+    "preset": "5-5",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p5_5_filter_sweep": {
+    "preset": "5-5",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p5_5_octaves": {
+    "preset": "5-5",
+    "variation": "octaves",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p5_5_env_tweak": {
+    "preset": "5-5",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:MONO",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender"
+    ]
+  },
+  "p5_6_base": {
+    "preset": "5-6",
+    "variation": "base",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_6_bend_mod": {
+    "preset": "5-6",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_6_filter_sweep": {
+    "preset": "5-6",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_6_octaves": {
+    "preset": "5-6",
+    "variation": "octaves",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_6_env_tweak": {
+    "preset": "5-6",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_7_base": {
+    "preset": "5-7",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:AUTO",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p5_7_bend_mod": {
+    "preset": "5-7",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:AUTO",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p5_7_filter_sweep": {
+    "preset": "5-7",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:AUTO",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p5_7_octaves": {
+    "preset": "5-7",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:AUTO",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p5_7_env_tweak": {
+    "preset": "5-7",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:AUTO",
+      "lfo_mode:ADV",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p5_8_base": {
+    "preset": "5-8",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_8_bend_mod": {
+    "preset": "5-8",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_8_filter_sweep": {
+    "preset": "5-8",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_8_octaves": {
+    "preset": "5-8",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p5_8_env_tweak": {
+    "preset": "5-8",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p6_1_base": {
+    "preset": "6-1",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p6_1_bend_mod": {
+    "preset": "6-1",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p6_1_filter_sweep": {
+    "preset": "6-1",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p6_1_octaves": {
+    "preset": "6-1",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p6_1_env_tweak": {
+    "preset": "6-1",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p6_2_base": {
+    "preset": "6-2",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_2_bend_mod": {
+    "preset": "6-2",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_2_filter_sweep": {
+    "preset": "6-2",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_2_octaves": {
+    "preset": "6-2",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_2_env_tweak": {
+    "preset": "6-2",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_3_base": {
+    "preset": "6-3",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:AUTO",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_3_bend_mod": {
+    "preset": "6-3",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:AUTO",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_3_filter_sweep": {
+    "preset": "6-3",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:AUTO",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_3_octaves": {
+    "preset": "6-3",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:AUTO",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_3_env_tweak": {
+    "preset": "6-3",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:AUTO",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_4_base": {
+    "preset": "6-4",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_4_bend_mod": {
+    "preset": "6-4",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_4_filter_sweep": {
+    "preset": "6-4",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_4_octaves": {
+    "preset": "6-4",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_4_env_tweak": {
+    "preset": "6-4",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_5_base": {
+    "preset": "6-5",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_5_bend_mod": {
+    "preset": "6-5",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_5_filter_sweep": {
+    "preset": "6-5",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_5_octaves": {
+    "preset": "6-5",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_5_env_tweak": {
+    "preset": "6-5",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_6_base": {
+    "preset": "6-6",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_6_bend_mod": {
+    "preset": "6-6",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_6_filter_sweep": {
+    "preset": "6-6",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_6_octaves": {
+    "preset": "6-6",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_6_env_tweak": {
+    "preset": "6-6",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_7_base": {
+    "preset": "6-7",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p6_7_bend_mod": {
+    "preset": "6-7",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p6_7_filter_sweep": {
+    "preset": "6-7",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p6_7_octaves": {
+    "preset": "6-7",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p6_7_env_tweak": {
+    "preset": "6-7",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_noise",
+      "has_bender"
+    ]
+  },
+  "p6_8_base": {
+    "preset": "6-8",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_8_bend_mod": {
+    "preset": "6-8",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_8_filter_sweep": {
+    "preset": "6-8",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_8_octaves": {
+    "preset": "6-8",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p6_8_env_tweak": {
+    "preset": "6-8",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_1_base": {
+    "preset": "7-1",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_1_bend_mod": {
+    "preset": "7-1",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_1_filter_sweep": {
+    "preset": "7-1",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_1_octaves": {
+    "preset": "7-1",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_1_env_tweak": {
+    "preset": "7-1",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ADV",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_2_base": {
+    "preset": "7-2",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_2_bend_mod": {
+    "preset": "7-2",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_2_filter_sweep": {
+    "preset": "7-2",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_2_octaves": {
+    "preset": "7-2",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_2_env_tweak": {
+    "preset": "7-2",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_3_base": {
+    "preset": "7-3",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_noise",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_3_bend_mod": {
+    "preset": "7-3",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_noise",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_3_filter_sweep": {
+    "preset": "7-3",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_noise",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_3_octaves": {
+    "preset": "7-3",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_noise",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_3_env_tweak": {
+    "preset": "7-3",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_noise",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_4_base": {
+    "preset": "7-4",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_4_bend_mod": {
+    "preset": "7-4",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_4_filter_sweep": {
+    "preset": "7-4",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_4_octaves": {
+    "preset": "7-4",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_4_env_tweak": {
+    "preset": "7-4",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_5_base": {
+    "preset": "7-5",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_5_bend_mod": {
+    "preset": "7-5",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_5_filter_sweep": {
+    "preset": "7-5",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_5_octaves": {
+    "preset": "7-5",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_5_env_tweak": {
+    "preset": "7-5",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_6_base": {
+    "preset": "7-6",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_6_bend_mod": {
+    "preset": "7-6",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_6_filter_sweep": {
+    "preset": "7-6",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_6_octaves": {
+    "preset": "7-6",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_6_env_tweak": {
+    "preset": "7-6",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_7_base": {
+    "preset": "7-7",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_7_bend_mod": {
+    "preset": "7-7",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_7_filter_sweep": {
+    "preset": "7-7",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_7_octaves": {
+    "preset": "7-7",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_7_env_tweak": {
+    "preset": "7-7",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p7_8_base": {
+    "preset": "7-8",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_8_bend_mod": {
+    "preset": "7-8",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_8_filter_sweep": {
+    "preset": "7-8",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_8_octaves": {
+    "preset": "7-8",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p7_8_env_tweak": {
+    "preset": "7-8",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p8_1_base": {
+    "preset": "8-1",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd"
+    ]
+  },
+  "p8_1_bend_mod": {
+    "preset": "8-1",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd"
+    ]
+  },
+  "p8_1_filter_sweep": {
+    "preset": "8-1",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd"
+    ]
+  },
+  "p8_1_octaves": {
+    "preset": "8-1",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd"
+    ]
+  },
+  "p8_1_env_tweak": {
+    "preset": "8-1",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd"
+    ]
+  },
+  "p8_2_base": {
+    "preset": "8-2",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise"
+    ]
+  },
+  "p8_2_bend_mod": {
+    "preset": "8-2",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise"
+    ]
+  },
+  "p8_2_filter_sweep": {
+    "preset": "8-2",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise"
+    ]
+  },
+  "p8_2_octaves": {
+    "preset": "8-2",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise"
+    ]
+  },
+  "p8_2_env_tweak": {
+    "preset": "8-2",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise"
+    ]
+  },
+  "p8_3_base": {
+    "preset": "8-3",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_noise"
+    ]
+  },
+  "p8_3_bend_mod": {
+    "preset": "8-3",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_noise"
+    ]
+  },
+  "p8_3_filter_sweep": {
+    "preset": "8-3",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_noise"
+    ]
+  },
+  "p8_3_octaves": {
+    "preset": "8-3",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_noise"
+    ]
+  },
+  "p8_3_env_tweak": {
+    "preset": "8-3",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:ENV",
+      "porta:ON",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_noise"
+    ]
+  },
+  "p8_4_base": {
+    "preset": "8-4",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p8_4_bend_mod": {
+    "preset": "8-4",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p8_4_filter_sweep": {
+    "preset": "8-4",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p8_4_octaves": {
+    "preset": "8-4",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p8_4_env_tweak": {
+    "preset": "8-4",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p8_5_base": {
+    "preset": "8-5",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise"
+    ]
+  },
+  "p8_5_bend_mod": {
+    "preset": "8-5",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise"
+    ]
+  },
+  "p8_5_filter_sweep": {
+    "preset": "8-5",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise"
+    ]
+  },
+  "p8_5_octaves": {
+    "preset": "8-5",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise"
+    ]
+  },
+  "p8_5_env_tweak": {
+    "preset": "8-5",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:VAR",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_sub",
+      "has_noise"
+    ]
+  },
+  "p8_6_base": {
+    "preset": "8-6",
+    "variation": "base",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p8_6_bend_mod": {
+    "preset": "8-6",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p8_6_filter_sweep": {
+    "preset": "8-6",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p8_6_octaves": {
+    "preset": "8-6",
+    "variation": "octaves",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p8_6_env_tweak": {
+    "preset": "8-6",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:LFO",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vcf_kybd",
+      "has_bender",
+      "long_release"
+    ]
+  },
+  "p8_7_base": {
+    "preset": "8-7",
+    "variation": "base",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd"
+    ]
+  },
+  "p8_7_bend_mod": {
+    "preset": "8-7",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd"
+    ]
+  },
+  "p8_7_filter_sweep": {
+    "preset": "8-7",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd"
+    ]
+  },
+  "p8_7_octaves": {
+    "preset": "8-7",
+    "variation": "octaves",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd"
+    ]
+  },
+  "p8_7_env_tweak": {
+    "preset": "8-7",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:UNISON",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd"
+    ]
+  },
+  "p8_8_base": {
+    "preset": "8-8",
+    "variation": "base",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p8_8_bend_mod": {
+    "preset": "8-8",
+    "variation": "bend_mod",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p8_8_filter_sweep": {
+    "preset": "8-8",
+    "variation": "filter_sweep",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p8_8_octaves": {
+    "preset": "8-8",
+    "variation": "octaves",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  },
+  "p8_8_env_tweak": {
+    "preset": "8-8",
+    "variation": "env_tweak",
+    "tags": [
+      "assign:POLY",
+      "vca:ENV",
+      "pwm:MAN",
+      "porta:OFF",
+      "lfo_mode:ORIG",
+      "noise_mode:ORIG",
+      "has_vco_mod",
+      "has_vcf_kybd",
+      "has_bender"
+    ]
+  }
+}

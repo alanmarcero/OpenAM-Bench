@@ -1,0 +1,4766 @@
+{
+  "id": "sh01a_presets",
+  "name": "Roland SH-01A Full 64-Preset 1:1 Comparison Suite",
+  "profile_id": "sh01a",
+  "description": "Tests all 64 Alan-M SH-01A presets (1-1 through 8-8) with a standardized legato + chord phrase.",
+  "cases": [
+    {
+      "id": "cal_init_saw_c4",
+      "name": "Calibration: Open Saw C4",
+      "category": "calibration",
+      "description": "Open-filter sawtooth at C4 for single-scalar hardware gain calibration across all 64 presets.",
+      "is_calibration": true,
+      "use_init_ccs": true,
+      "duration_s": 1.0,
+      "analysis_window": [
+        0.05,
+        0.65
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.7,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "p1_1",
+      "name": "Preset 1-1 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 1-1 | tags: assign:MONO, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 0,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_2",
+      "name": "Preset 1-2 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 1-2 | tags: assign:MONO, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 1,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_3",
+      "name": "Preset 1-3 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 1-3 | tags: assign:MONO, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 2,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_4",
+      "name": "Preset 1-4 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 1-4 | tags: assign:MONO, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 3,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_5",
+      "name": "Preset 1-5 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 1-5 | tags: assign:MONO, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 4,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_6",
+      "name": "Preset 1-6 (CHORD)",
+      "category": "chord",
+      "description": "SH-01A Patch 1-6 | tags: assign:CHORD, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_bender",
+      "use_init_ccs": false,
+      "program": 5,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_7",
+      "name": "Preset 1-7 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 1-7 | tags: assign:MONO, vca:GATE, pwm:ENV, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 6,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_8",
+      "name": "Preset 1-8 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 1-8 | tags: assign:MONO, vca:ENV, pwm:ENV, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_vcf_kybd, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 7,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p2_1",
+      "name": "Preset 2-1 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 2-1 | tags: assign:MONO, vca:ENV, pwm:ENV, porta:ON, lfo_mode:ORIG, noise_mode:VAR, has_vcf_mod, has_bender",
+      "use_init_ccs": false,
+      "program": 8,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p2_2",
+      "name": "Preset 2-2 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 2-2 | tags: assign:MONO, vca:GATE, pwm:MAN, porta:ON, lfo_mode:ORIG, noise_mode:VAR, has_vcf_kybd, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 9,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p2_3",
+      "name": "Preset 2-3 (UNISON)",
+      "category": "unison",
+      "description": "SH-01A Patch 2-3 | tags: assign:UNISON, vca:ENV, pwm:ENV, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_bender",
+      "use_init_ccs": false,
+      "program": 10,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p2_4",
+      "name": "Preset 2-4 (CHORD)",
+      "category": "chord",
+      "description": "SH-01A Patch 2-4 | tags: assign:CHORD, vca:GATE, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 11,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p2_5",
+      "name": "Preset 2-5 (CHORD)",
+      "category": "chord",
+      "description": "SH-01A Patch 2-5 | tags: assign:CHORD, vca:ENV, pwm:LFO, porta:ON, lfo_mode:ORIG, noise_mode:VAR, has_vcf_kybd, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 12,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p2_6",
+      "name": "Preset 2-6 (CHORD)",
+      "category": "chord",
+      "description": "SH-01A Patch 2-6 | tags: assign:CHORD, vca:ENV, pwm:LFO, porta:ON, lfo_mode:ADV, noise_mode:ORIG, has_vco_mod, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 13,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p2_7",
+      "name": "Preset 2-7 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 2-7 | tags: assign:MONO, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_vcf_kybd, has_sub, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 14,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p2_8",
+      "name": "Preset 2-8 (CHORD)",
+      "category": "chord",
+      "description": "SH-01A Patch 2-8 | tags: assign:CHORD, vca:GATE, pwm:MAN, porta:ON, lfo_mode:ORIG, noise_mode:VAR, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 15,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p3_1",
+      "name": "Preset 3-1 (UNISON)",
+      "category": "unison",
+      "description": "SH-01A Patch 3-1 | tags: assign:UNISON, vca:ENV, pwm:LFO, porta:ON, lfo_mode:ORIG, noise_mode:VAR, has_bender",
+      "use_init_ccs": false,
+      "program": 16,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p3_2",
+      "name": "Preset 3-2 (CHORD)",
+      "category": "chord",
+      "description": "SH-01A Patch 3-2 | tags: assign:CHORD, vca:ENV, pwm:MAN, porta:ON, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 17,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p3_3",
+      "name": "Preset 3-3 (UNISON)",
+      "category": "unison",
+      "description": "SH-01A Patch 3-3 | tags: assign:UNISON, vca:ENV, pwm:MAN, porta:ON, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_bender",
+      "use_init_ccs": false,
+      "program": 18,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p3_4",
+      "name": "Preset 3-4 (UNISON)",
+      "category": "unison",
+      "description": "SH-01A Patch 3-4 | tags: assign:UNISON, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_bender",
+      "use_init_ccs": false,
+      "program": 19,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p3_5",
+      "name": "Preset 3-5 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 3-5 | tags: assign:MONO, vca:ENV, pwm:LFO, porta:ON, lfo_mode:ORIG, noise_mode:ORIG, has_vcf_kybd, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 20,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p3_6",
+      "name": "Preset 3-6 (CHORD)",
+      "category": "chord",
+      "description": "SH-01A Patch 3-6 | tags: assign:CHORD, vca:ENV, pwm:MAN, porta:ON, lfo_mode:ORIG, noise_mode:VAR, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 21,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p3_7",
+      "name": "Preset 3-7 (CHORD)",
+      "category": "chord",
+      "description": "SH-01A Patch 3-7 | tags: assign:CHORD, vca:ENV, pwm:LFO, porta:AUTO, lfo_mode:ORIG, noise_mode:ORIG, has_bender",
+      "use_init_ccs": false,
+      "program": 22,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p3_8",
+      "name": "Preset 3-8 (UNISON)",
+      "category": "unison",
+      "description": "SH-01A Patch 3-8 | tags: assign:UNISON, vca:ENV, pwm:MAN, porta:ON, lfo_mode:ORIG, noise_mode:ORIG, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 23,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_1",
+      "name": "Preset 4-1 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 4-1 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ADV, noise_mode:VAR, has_vco_mod, has_vcf_mod, has_vcf_kybd, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 24,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_2",
+      "name": "Preset 4-2 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 4-2 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ADV, noise_mode:VAR, has_vcf_mod, has_vcf_kybd, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 25,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_3",
+      "name": "Preset 4-3 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 4-3 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 26,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_4",
+      "name": "Preset 4-4 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 4-4 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ADV, noise_mode:VAR, has_vco_mod, has_sub, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 27,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_5",
+      "name": "Preset 4-5 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 4-5 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ADV, noise_mode:VAR, has_vco_mod, has_vcf_mod, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 28,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_6",
+      "name": "Preset 4-6 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 4-6 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ADV, noise_mode:VAR, has_vco_mod, has_vcf_mod, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 29,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_7",
+      "name": "Preset 4-7 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 4-7 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ADV, noise_mode:VAR, has_vco_mod, has_vcf_mod, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 30,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p4_8",
+      "name": "Preset 4-8 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 4-8 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ADV, noise_mode:ORIG, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 31,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p5_1",
+      "name": "Preset 5-1 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 5-1 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 32,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p5_2",
+      "name": "Preset 5-2 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 5-2 | tags: assign:POLY, vca:ENV, pwm:ENV, porta:OFF, lfo_mode:ADV, noise_mode:VAR, has_vco_mod, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 33,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p5_3",
+      "name": "Preset 5-3 (UNISON)",
+      "category": "unison",
+      "description": "SH-01A Patch 5-3 | tags: assign:UNISON, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 34,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p5_4",
+      "name": "Preset 5-4 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 5-4 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_vco_mod, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 35,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p5_5",
+      "name": "Preset 5-5 (MONO)",
+      "category": "mono",
+      "description": "SH-01A Patch 5-5 | tags: assign:MONO, vca:ENV, pwm:LFO, porta:ON, lfo_mode:ORIG, noise_mode:ORIG, has_bender",
+      "use_init_ccs": false,
+      "program": 36,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p5_6",
+      "name": "Preset 5-6 (UNISON)",
+      "category": "unison",
+      "description": "SH-01A Patch 5-6 | tags: assign:UNISON, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 37,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p5_7",
+      "name": "Preset 5-7 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 5-7 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:AUTO, lfo_mode:ADV, noise_mode:VAR, has_vco_mod, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 38,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p5_8",
+      "name": "Preset 5-8 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 5-8 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 39,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p6_1",
+      "name": "Preset 6-1 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 6-1 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ADV, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 40,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p6_2",
+      "name": "Preset 6-2 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 6-2 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_bender",
+      "use_init_ccs": false,
+      "program": 41,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p6_3",
+      "name": "Preset 6-3 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 6-3 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:AUTO, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_bender",
+      "use_init_ccs": false,
+      "program": 42,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p6_4",
+      "name": "Preset 6-4 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 6-4 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 43,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p6_5",
+      "name": "Preset 6-5 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 6-5 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 44,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p6_6",
+      "name": "Preset 6-6 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 6-6 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 45,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p6_7",
+      "name": "Preset 6-7 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 6-7 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 46,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p6_8",
+      "name": "Preset 6-8 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 6-8 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 47,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p7_1",
+      "name": "Preset 7-1 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 7-1 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ADV, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 48,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p7_2",
+      "name": "Preset 7-2 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 7-2 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 49,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p7_3",
+      "name": "Preset 7-3 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 7-3 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_noise, has_bender",
+      "use_init_ccs": false,
+      "program": 50,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p7_4",
+      "name": "Preset 7-4 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 7-4 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 51,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p7_5",
+      "name": "Preset 7-5 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 7-5 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_sub, has_bender",
+      "use_init_ccs": false,
+      "program": 52,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p7_6",
+      "name": "Preset 7-6 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 7-6 | tags: assign:POLY, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_bender",
+      "use_init_ccs": false,
+      "program": 53,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p7_7",
+      "name": "Preset 7-7 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 7-7 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_bender",
+      "use_init_ccs": false,
+      "program": 54,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p7_8",
+      "name": "Preset 7-8 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 7-8 | tags: assign:POLY, vca:ENV, pwm:ENV, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 55,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p8_1",
+      "name": "Preset 8-1 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 8-1 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:ON, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd",
+      "use_init_ccs": false,
+      "program": 56,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p8_2",
+      "name": "Preset 8-2 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 8-2 | tags: assign:POLY, vca:ENV, pwm:ENV, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_sub, has_noise",
+      "use_init_ccs": false,
+      "program": 57,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p8_3",
+      "name": "Preset 8-3 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 8-3 | tags: assign:POLY, vca:ENV, pwm:ENV, porta:ON, lfo_mode:ORIG, noise_mode:VAR, has_vco_mod, has_vcf_kybd, has_noise",
+      "use_init_ccs": false,
+      "program": 58,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p8_4",
+      "name": "Preset 8-4 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 8-4 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 59,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p8_5",
+      "name": "Preset 8-5 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 8-5 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:VAR, has_vco_mod, has_vcf_kybd, has_sub, has_noise",
+      "use_init_ccs": false,
+      "program": 60,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p8_6",
+      "name": "Preset 8-6 (UNISON)",
+      "category": "unison",
+      "description": "SH-01A Patch 8-6 | tags: assign:UNISON, vca:ENV, pwm:LFO, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 61,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p8_7",
+      "name": "Preset 8-7 (UNISON)",
+      "category": "unison",
+      "description": "SH-01A Patch 8-7 | tags: assign:UNISON, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd",
+      "use_init_ccs": false,
+      "program": 62,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p8_8",
+      "name": "Preset 8-8 (POLY)",
+      "category": "poly",
+      "description": "SH-01A Patch 8-8 | tags: assign:POLY, vca:ENV, pwm:MAN, porta:OFF, lfo_mode:ORIG, noise_mode:ORIG, has_vco_mod, has_vcf_kybd, has_bender",
+      "use_init_ccs": false,
+      "program": 63,
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "voices": "4 VOICES"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    }
+  ]
+}
