@@ -95,6 +95,7 @@ class TestCase:
     vst_setup_params: dict[str, Any] = field(default_factory=dict)
     analysis_window: tuple[float, float] | None = None
     expected_midi_note: int | None = None
+    anchor_note: int | None = None
 
 
 @dataclass(frozen=True)
@@ -276,6 +277,7 @@ def load_suite(path: str | Path, default_channel: int = 1) -> TestSuite:
                 vst_setup_params=dict(raw.get("vst_setup_params", {})),
                 analysis_window=window,
                 expected_midi_note=int(expected_note) if expected_note is not None else None,
+                anchor_note=int(raw["anchor_note"]) if raw.get("anchor_note") is not None else None,
             )
         )
 

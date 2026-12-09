@@ -7,10 +7,12 @@ import json
 import sys
 from pathlib import Path
 
+from .diagnostics import diagnose_session, summarize_preset_bank
 from .hw_capture import capture_suite, level_check, list_audio_inputs
 from .midi_io import list_midi_outputs
 from .report import compare_session
 from .schema import load_profile, load_suite
+from .suite_builders import SUPPORTED_PROFILES, write_suites
 from .vst_render import inspect_vst3, render_suite
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -151,6 +153,50 @@ def cmd_inspect_vst(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_diagnose(args: argparse.Namespace) -> int:
+    profile = load_profile(_resolve_profile_path(args.profile))
+    suite = load_suite(_resolve_suite_path(args.suite, profile.id), default_channel=profile.midi_channel)
+    session = args.session or str(REPO_ROOT / "sessions" / f"{profile.id}_{suite.id}")
+    res = diagnose_session(
+        profile=profile,
+        suite=suite,
+        session_dir=session,
+        make_plots=not args.no_plots,
+    )
+    diag_md = Path(session) / "report" / "diagnostics" / "diagnostics.md"
+    print(diag_md.read_text(encoding="utf-8"))
+    print(f"Diagnostics JSON : {Path(session) / 'report' / 'diagnostics' / 'diagnostics.json'}")
+    print(f"Diagnostics MD   : {diag_md}")
+    return 0
+
+
+def cmd_preset_summary(args: argparse.Namespace) -> int:
+    profile = load_profile(_resolve_profile_path(args.profile))
+    suite_id = args.suite or f"{profile.id}_all64_full"
+    session = args.session or str(REPO_ROOT / "sessions" / f"{profile.id}_{suite_id}")
+    meta_path = Path(args.meta) if args.meta else (REPO_ROOT / "suites" / f"{suite_id.replace('_full', '')}_meta.json")
+    if not meta_path.exists():
+        cand = REPO_ROOT / "suites" / f"{profile.id}_all64_meta.json"
+        if cand.exists():
+            meta_path = cand
+    print(summarize_preset_bank(session, meta_path))
+    return 0
+
+
+def cmd_build_suites(args: argparse.Namespace) -> int:
+    written = write_suites(
+        profile_selector=args.profile,
+        kind=args.kind,
+        suites_dir=args.out_dir,
+        num_presets=args.num_presets,
+        bank_lsb=args.bank_lsb,
+        patch_dir=args.patch_dir,
+    )
+    for p in written:
+        print(f"Wrote: {p}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="openam-bench",
@@ -211,6 +257,27 @@ def build_parser() -> argparse.ArgumentParser:
     p_ins = sub.add_parser("inspect-vst", help="List all parameters exposed by a VST3 plugin.")
     p_ins.add_argument("vst3", help="Path to .vst3 bundle or binary.")
     p_ins.set_defaults(func=cmd_inspect_vst)
+
+    p_diag = sub.add_parser("diagnose", help="Run specialized Portamento (f0 trajectory) & Unison (voice detune/gain) diagnostics.")
+    add_common_suite_args(p_diag)
+    p_diag.add_argument("--no-plots", action="store_true", help="Skip generating diagnostic PNG plots.")
+    p_diag.set_defaults(func=cmd_diagnose)
+
+    p_psum = sub.add_parser("preset-summary", help="Group a multi-preset comparison summary by variation, feature tag, and worst/best presets.")
+    p_psum.add_argument("--profile", required=True, help="Profile name (sh01a, nl3, jp08) or JSON path.")
+    p_psum.add_argument("--suite", default=None, help="Suite ID (default: <profile>_all64_full).")
+    p_psum.add_argument("--session", default=None, help="Override session directory.")
+    p_psum.add_argument("--meta", default=None, help="Override preset metadata JSON path.")
+    p_psum.set_defaults(func=cmd_preset_summary)
+
+    p_bld = sub.add_parser("build-suites", help="Generate reproducible Portamento/Unison and Preset-Bank suites for sh01a, nl3, jp08.")
+    p_bld.add_argument("--profile", default="all", choices=[*SUPPORTED_PROFILES, "all"], help="Target synth profile or 'all'.")
+    p_bld.add_argument("--kind", default="porta_unison", choices=["porta_unison", "preset_bank", "all"], help="Which suites to generate.")
+    p_bld.add_argument("--out-dir", default=None, help="Output directory (default: suites/).")
+    p_bld.add_argument("--num-presets", type=int, default=None, help="Override preset count for preset_bank suites.")
+    p_bld.add_argument("--bank-lsb", type=int, default=None, help="Optional MIDI Bank Select LSB (CC 32) for preset_bank suites.")
+    p_bld.add_argument("--patch-dir", default=None, help="Optional .PRM patch folder (for dynamic SH-01A release tail sizing).")
+    p_bld.set_defaults(func=cmd_build_suites)
 
     return parser
 

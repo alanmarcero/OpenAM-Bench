@@ -103,6 +103,16 @@ def _send_case_setup(midi_out: WinMidiOut, profile: SynthProfile, case: TestCase
             midi_out.send_cc(ch, setting.cc, setting.val)
             time.sleep(cc_pace_ms / 1000.0)
 
+    # Silently latch hardware's last-played pitch BEFORE setup_ccs turns Portamento ON,
+    # eliminating cross-case pitch bleed on the first note of portamento tests.
+    if case.anchor_note is not None:
+        note = max(0, min(127, int(case.anchor_note)))
+        midi_out.send_bytes(bytes([0x90 | ((ch - 1) & 0xF), note, 64]))
+        time.sleep(0.025)
+        midi_out.send_bytes(bytes([0x80 | ((ch - 1) & 0xF), note, 0]))
+        midi_out.all_notes_off(ch)
+        time.sleep(0.06)
+
     for setting in case.setup_ccs:
         midi_out.send_cc(ch, setting.cc, setting.val)
         time.sleep(cc_pace_ms / 1000.0)

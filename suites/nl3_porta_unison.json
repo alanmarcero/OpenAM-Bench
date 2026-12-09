@@ -1,0 +1,1687 @@
+{
+  "id": "nl3_porta_unison",
+  "name": "Clavia Nord Lead 3 Portamento & Custom-CC Unison Suite",
+  "profile_id": "nl3",
+  "description": "25 pure-MIDI-CC diagnostic cases isolating NL3 Glide (OFF/ON/AUTO, legato vs staccato, rate 16..120, interval scaling, POLY) and NL3 Stereo Unison (detune ladder CC 53=20/50/85/120, octaves, dual osc, LP24/Dist LP drive, plucks, pads).",
+  "cases": [
+    {
+      "id": "cal_init_saw_c4",
+      "name": "Calibration: Init Saw C4 (Unison OFF)",
+      "category": "calibration",
+      "description": "Init Osc1 Sawtooth C4 for level calibration and Dry-vs-Unison baseline.",
+      "is_calibration": true,
+      "use_init_ccs": true,
+      "duration_s": 1.2,
+      "expected_midi_note": 60,
+      "analysis_window": [
+        0.1,
+        0.85
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 60,
+          "vel": 100,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "id": "porta_off_ref",
+      "name": "Glide: OFF reference (legato C3->C5->C3)",
+      "category": "portamento",
+      "description": "Sanity check with Glide Mode OFF and Rate=64.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 0,
+          "name": "Glide OFF"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Glide Rate 64"
+        }
+      ],
+      "duration_s": 1.47,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.27,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.3,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.82,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.85,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.27,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t16_legato",
+      "name": "Glide: ON Rate=16 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "NL3 Mono Glide ON at CC 5=16, legato 2-octave jump up and down.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 64,
+          "name": "Glide ON"
+        },
+        {
+          "cc": 5,
+          "val": 16,
+          "name": "Glide Rate 16"
+        }
+      ],
+      "duration_s": 1.55,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.85,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.88,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.35,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t32_legato",
+      "name": "Glide: ON Rate=32 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "NL3 Mono Glide ON at CC 5=32, legato 2-octave jump up and down.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 64,
+          "name": "Glide ON"
+        },
+        {
+          "cc": 5,
+          "val": 32,
+          "name": "Glide Rate 32"
+        }
+      ],
+      "duration_s": 2.0,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.1,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.13,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t64_legato",
+      "name": "Glide: ON Rate=64 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "NL3 Mono Glide ON at CC 5=64, legato 2-octave jump up and down.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 64,
+          "name": "Glide ON"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Glide Rate 64"
+        }
+      ],
+      "duration_s": 3.0,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.65,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.68,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.8,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t96_legato",
+      "name": "Glide: ON Rate=96 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "NL3 Mono Glide ON at CC 5=96, legato 2-octave jump up and down.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 64,
+          "name": "Glide ON"
+        },
+        {
+          "cc": 5,
+          "val": 96,
+          "name": "Glide Rate 96"
+        }
+      ],
+      "duration_s": 4.5,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 2.5,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 2.53,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 4.3,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t120_legato",
+      "name": "Glide: ON Rate=120 Legato (C3->C5 long)",
+      "category": "portamento",
+      "description": "Slow NL3 glide curve (CC 5=120) over 3.6 s.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 64,
+          "name": "Glide ON"
+        },
+        {
+          "cc": 5,
+          "val": 120,
+          "name": "Glide Rate 120"
+        }
+      ],
+      "duration_s": 4.1,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 3.9,
+          "note": 72,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t64_staccato",
+      "name": "Glide: ON Rate=64 Staccato (C3..C5..C3)",
+      "category": "portamento",
+      "description": "Glide ON across detached notes (must still glide).",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 64,
+          "name": "Glide ON"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Glide Rate 64"
+        }
+      ],
+      "duration_s": 2.95,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.27,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.41,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.61,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.75,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 2.75,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_auto_t64_legato",
+      "name": "Glide: AUTO Rate=64 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "NL3 Glide AUTO (CC 65=127) on overlapping legato notes.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 127,
+          "name": "Glide AUTO"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Glide Rate 64"
+        }
+      ],
+      "duration_s": 2.8,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.55,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.58,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.6,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_auto_t64_staccato",
+      "name": "Glide: AUTO Rate=64 Staccato (C3..C5..C3)",
+      "category": "portamento",
+      "description": "NL3 Glide AUTO on detached notes (must NOT glide).",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 127,
+          "name": "Glide AUTO"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Glide Rate 64"
+        }
+      ],
+      "duration_s": 2.05,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.27,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.41,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.11,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.85,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_interval_5th_vs_2oct",
+      "name": "Glide: Interval Scaling (5th vs 2-Oct, Rate=64)",
+      "category": "portamento",
+      "description": "Tests constant-time vs constant-rate NL3 glide: +7 st then +24 st.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 64,
+          "name": "Glide ON"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Glide Rate 64"
+        }
+      ],
+      "duration_s": 3.15,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.28,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.31,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.48,
+          "note": 79,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.51,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.9,
+          "note": 79,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_poly_t64",
+      "name": "Glide: POLY Mode Rate=64 (C3..C5..G3)",
+      "category": "portamento",
+      "description": "Glide ON in POLY mode (CC 15=0).",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 0,
+          "name": "Poly"
+        },
+        {
+          "cc": 74,
+          "val": 72
+        },
+        {
+          "cc": 46,
+          "val": 127
+        },
+        {
+          "cc": 72,
+          "val": 6
+        },
+        {
+          "cc": 65,
+          "val": 64,
+          "name": "Glide ON"
+        },
+        {
+          "cc": 5,
+          "val": 64
+        }
+      ],
+      "duration_s": 2.95,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.26,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.36,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.5,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.6,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 2.7,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_c4_det20",
+      "name": "Unison: Saw C4 Detune=20 (sustained)",
+      "category": "unison",
+      "description": "NL3 Stereo Unison ON (CC 16=127) with Detune CC 53=20 for voice spread, stereo width & gain.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 20,
+          "name": "Unison Detune 20"
+        }
+      ],
+      "duration_s": 2.75,
+      "expected_midi_note": 60,
+      "analysis_window": [
+        0.1,
+        2.35
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 60,
+          "vel": 100,
+          "dur": 2.4
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_c4_det50",
+      "name": "Unison: Saw C4 Detune=50 (sustained)",
+      "category": "unison",
+      "description": "NL3 Stereo Unison ON (CC 16=127) with Detune CC 53=50 for voice spread, stereo width & gain.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 50,
+          "name": "Unison Detune 50"
+        }
+      ],
+      "duration_s": 2.75,
+      "expected_midi_note": 60,
+      "analysis_window": [
+        0.1,
+        2.35
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 60,
+          "vel": 100,
+          "dur": 2.4
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_c4_det85",
+      "name": "Unison: Saw C4 Detune=85 (sustained)",
+      "category": "unison",
+      "description": "NL3 Stereo Unison ON (CC 16=127) with Detune CC 53=85 for voice spread, stereo width & gain.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 85,
+          "name": "Unison Detune 85"
+        }
+      ],
+      "duration_s": 2.75,
+      "expected_midi_note": 60,
+      "analysis_window": [
+        0.1,
+        2.35
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 60,
+          "vel": 100,
+          "dur": 2.4
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_c4_det120",
+      "name": "Unison: Saw C4 Detune=120 (sustained)",
+      "category": "unison",
+      "description": "NL3 Stereo Unison ON (CC 16=127) with Detune CC 53=120 for voice spread, stereo width & gain.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 120,
+          "name": "Unison Detune 120"
+        }
+      ],
+      "duration_s": 2.75,
+      "expected_midi_note": 60,
+      "analysis_window": [
+        0.1,
+        2.35
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 60,
+          "vel": 100,
+          "dur": 2.4
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_c2_bass",
+      "name": "Unison: Saw C2 Detune=50 (sustained)",
+      "category": "unison",
+      "description": "NL3 Unison Saw at C2 (Detune=50) to verify constant-cents vs Hz scaling across octaves.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 50,
+          "name": "Unison Detune 50"
+        }
+      ],
+      "duration_s": 2.15,
+      "expected_midi_note": 36,
+      "analysis_window": [
+        0.1,
+        1.75
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 36,
+          "vel": 100,
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_c5_high",
+      "name": "Unison: Saw C5 Detune=50 (sustained)",
+      "category": "unison",
+      "description": "NL3 Unison Saw at C5 (Detune=50) to verify constant-cents vs Hz scaling across octaves.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 50,
+          "name": "Unison Detune 50"
+        }
+      ],
+      "duration_s": 2.15,
+      "expected_midi_note": 72,
+      "analysis_window": [
+        0.1,
+        1.75
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 72,
+          "vel": 100,
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "uni_pulse_shape64",
+      "name": "Unison: Osc1 Pulse Shape=64 (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC NL3 Unison Pulse wave (CC 30=32, Shape=64).",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 50,
+          "name": "Unison Detune 50"
+        },
+        {
+          "cc": 30,
+          "val": 32,
+          "name": "Osc1 Pulse"
+        },
+        {
+          "cc": 79,
+          "val": 64,
+          "name": "Osc1 Shape 64"
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_dual_osc_saw",
+      "name": "Unison: Dual Osc1+Osc2 Saw Mix (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC NL3 Unison 50/50 Osc1+Osc2 Saw with slight Osc2 fine detune.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 50,
+          "name": "Unison Detune 50"
+        },
+        {
+          "cc": 8,
+          "val": 64,
+          "name": "Osc Mix 50/50"
+        },
+        {
+          "cc": 31,
+          "val": 10,
+          "name": "Osc2 Saw"
+        },
+        {
+          "cc": 33,
+          "val": 72,
+          "name": "Osc2 Fine +8"
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_flt_lp24_res75",
+      "name": "Unison: LP 24 dB Drive/Res=75 (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC NL3 Unison through 24 dB LP filter (Freq=68, Res=75, FEnv=55).",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 50,
+          "name": "Unison Detune 50"
+        },
+        {
+          "cc": 44,
+          "val": 5,
+          "name": "LP"
+        },
+        {
+          "cc": 58,
+          "val": 115,
+          "name": "24dB"
+        },
+        {
+          "cc": 74,
+          "val": 68
+        },
+        {
+          "cc": 42,
+          "val": 75
+        },
+        {
+          "cc": 43,
+          "val": 55
+        },
+        {
+          "cc": 39,
+          "val": 45
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_flt_dist_lp",
+      "name": "Unison: Dist LP Drive=80 (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC NL3 Unison through Dist LP filter (Freq=75, Dist=80) to test unison drive saturation.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 50,
+          "name": "Unison Detune 50"
+        },
+        {
+          "cc": 44,
+          "val": 58,
+          "name": "Dist LP"
+        },
+        {
+          "cc": 74,
+          "val": 75
+        },
+        {
+          "cc": 42,
+          "val": 30
+        },
+        {
+          "cc": 114,
+          "val": 80,
+          "name": "Dist 80"
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_pluck_fast",
+      "name": "Unison: Percussive Bass Pluck (4 hits)",
+      "category": "unison",
+      "description": "Custom CC NL3 Unison bass pluck (Osc1+Osc2 -12st, Freq=36, Res=45, FEnv=95, Dec=36).",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 50,
+          "name": "Unison Detune 50"
+        },
+        {
+          "cc": 8,
+          "val": 56
+        },
+        {
+          "cc": 78,
+          "val": 52,
+          "name": "Osc2 -12 st"
+        },
+        {
+          "cc": 74,
+          "val": 36
+        },
+        {
+          "cc": 42,
+          "val": 45
+        },
+        {
+          "cc": 43,
+          "val": 95
+        },
+        {
+          "cc": 38,
+          "val": 0
+        },
+        {
+          "cc": 39,
+          "val": 36
+        },
+        {
+          "cc": 40,
+          "val": 0
+        },
+        {
+          "cc": 73,
+          "val": 0
+        },
+        {
+          "cc": 36,
+          "val": 40
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 72,
+          "val": 20
+        }
+      ],
+      "duration_s": 1.85,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.18,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.36,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.52,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.7,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.86,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.04,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.2,
+          "note": 36,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_pad_slow_mod",
+      "name": "Unison: Lush Stereo Pad (C3, long release)",
+      "category": "unison",
+      "description": "Custom CC NL3 Unison wide pad (Detune=75, Osc1+Osc2, A=50, R=70).",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 75
+        },
+        {
+          "cc": 8,
+          "val": 64
+        },
+        {
+          "cc": 30,
+          "val": 10
+        },
+        {
+          "cc": 31,
+          "val": 32
+        },
+        {
+          "cc": 102,
+          "val": 70
+        },
+        {
+          "cc": 74,
+          "val": 62
+        },
+        {
+          "cc": 42,
+          "val": 25
+        },
+        {
+          "cc": 43,
+          "val": 60
+        },
+        {
+          "cc": 38,
+          "val": 45
+        },
+        {
+          "cc": 39,
+          "val": 70
+        },
+        {
+          "cc": 40,
+          "val": 75
+        },
+        {
+          "cc": 73,
+          "val": 50
+        },
+        {
+          "cc": 36,
+          "val": 70
+        },
+        {
+          "cc": 37,
+          "val": 100
+        },
+        {
+          "cc": 72,
+          "val": 70
+        }
+      ],
+      "duration_s": 4.2,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100,
+          "dur": 1.5
+        }
+      ]
+    },
+    {
+      "id": "uni_porta_on_t56",
+      "name": "Unison + Glide: ON Rate=56 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "Custom CC NL3 Unison (Detune=50) + Mono Glide ON (CC 5=56).",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 16,
+          "val": 127,
+          "name": "NL3 Unison ON"
+        },
+        {
+          "cc": 53,
+          "val": 50,
+          "name": "Unison Detune 50"
+        },
+        {
+          "cc": 15,
+          "val": 127,
+          "name": "Mono Mode = Mono"
+        },
+        {
+          "cc": 111,
+          "val": 127,
+          "name": "Legato = On"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "Filter Freq1 = 72 (clean fundamental)"
+        },
+        {
+          "cc": 46,
+          "val": 127,
+          "name": "Filter KBT = On"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Amp Rel = 6 (fast)"
+        },
+        {
+          "cc": 65,
+          "val": 64,
+          "name": "Glide ON"
+        },
+        {
+          "cc": 5,
+          "val": 56,
+          "name": "Glide Rate 56"
+        }
+      ],
+      "duration_s": 2.7,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.5,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.53,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.5,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1815 @@
+{
+  "id": "sh01a_porta_unison",
+  "name": "Roland SH-01A Portamento & Custom-CC Unison Suite",
+  "profile_id": "sh01a",
+  "description": "27 pure-MIDI-CC diagnostic cases isolating SH-01A Portamento (OFF/ON/AUTO, legato vs staccato, time curve 16..120, interval scaling, up/down symmetry, POLY, UNISON) and 14 custom CC-built UNISON patches (detune resolution across octaves, waveforms, PWM, filter drive/resonance, plucks, pads).",
+  "cases": [
+    {
+      "id": "cal_init_saw_c4",
+      "name": "Calibration: MONO Init Saw C4",
+      "category": "calibration",
+      "description": "MONO Init Sawtooth C4 for level calibration and MONO vs UNISON baseline.",
+      "is_calibration": true,
+      "use_init_ccs": true,
+      "duration_s": 1.2,
+      "expected_midi_note": 60,
+      "analysis_window": [
+        0.1,
+        0.85
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 60,
+          "vel": 100,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "id": "porta_off_ref",
+      "name": "Porta: OFF reference (legato C3->C5->C3)",
+      "category": "portamento",
+      "description": "Sanity check with Portamento OFF and Time=64 (must step instantaneously).",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 0,
+          "name": "Porta OFF"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Porta Time 64"
+        }
+      ],
+      "duration_s": 1.47,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.27,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.3,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.82,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.85,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.27,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t16_legato",
+      "name": "Porta: ON Time=16 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "MONO Portamento ON at CC 5=16, legato 2-octave jump up and back down.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 1,
+          "name": "Porta ON"
+        },
+        {
+          "cc": 5,
+          "val": 16,
+          "name": "Porta Time 16"
+        }
+      ],
+      "duration_s": 1.55,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.85,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.88,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.35,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t32_legato",
+      "name": "Porta: ON Time=32 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "MONO Portamento ON at CC 5=32, legato 2-octave jump up and back down.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 1,
+          "name": "Porta ON"
+        },
+        {
+          "cc": 5,
+          "val": 32,
+          "name": "Porta Time 32"
+        }
+      ],
+      "duration_s": 2.0,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.1,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.13,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t64_legato",
+      "name": "Porta: ON Time=64 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "MONO Portamento ON at CC 5=64, legato 2-octave jump up and back down.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 1,
+          "name": "Porta ON"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Porta Time 64"
+        }
+      ],
+      "duration_s": 3.0,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.65,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.68,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.8,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t96_legato",
+      "name": "Porta: ON Time=96 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "MONO Portamento ON at CC 5=96, legato 2-octave jump up and back down.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 1,
+          "name": "Porta ON"
+        },
+        {
+          "cc": 5,
+          "val": 96,
+          "name": "Porta Time 96"
+        }
+      ],
+      "duration_s": 4.5,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 2.5,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 2.53,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 4.3,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t120_legato",
+      "name": "Porta: ON Time=120 Legato (C3->C5 long)",
+      "category": "portamento",
+      "description": "Near-maximum portamento time (CC 5=120) over 3.6 s to capture full slow glide curve.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 1,
+          "name": "Porta ON"
+        },
+        {
+          "cc": 5,
+          "val": 120,
+          "name": "Porta Time 120"
+        }
+      ],
+      "duration_s": 4.1,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 3.9,
+          "note": 72,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_on_t64_staccato",
+      "name": "Porta: ON Time=64 Staccato (C3..C5..C3)",
+      "category": "portamento",
+      "description": "Portamento ON across detached notes with 140 ms gaps (must still glide).",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 1,
+          "name": "Porta ON"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Porta Time 64"
+        }
+      ],
+      "duration_s": 2.95,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.27,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.41,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.61,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.75,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 2.75,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_auto_t64_legato",
+      "name": "Porta: AUTO Time=64 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "Portamento AUTO on overlapping legato notes (must glide identically to ON).",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 2,
+          "name": "Porta AUTO"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Porta Time 64"
+        }
+      ],
+      "duration_s": 2.8,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.55,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.58,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.6,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_auto_t64_staccato",
+      "name": "Porta: AUTO Time=64 Staccato (C3..C5..C3)",
+      "category": "portamento",
+      "description": "Portamento AUTO on detached notes (must NOT glide).",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 2,
+          "name": "Porta AUTO"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Porta Time 64"
+        }
+      ],
+      "duration_s": 2.05,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.27,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.41,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.11,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.25,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.85,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_interval_5th_vs_2oct",
+      "name": "Porta: Interval Scaling (5th vs 2-Oct, Time=64)",
+      "category": "portamento",
+      "description": "Tests constant-time vs constant-rate glide: +7 st (C3->G3) then +24 st (G3->G5).",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 1,
+          "name": "Porta ON"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Porta Time 64"
+        }
+      ],
+      "duration_s": 3.15,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.28,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.31,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.48,
+          "note": 79,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.51,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.9,
+          "note": 79,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_down_first_t64",
+      "name": "Porta: Downward-First Symmetry (C5->C3->C5, Time=64)",
+      "category": "portamento",
+      "description": "Downward 2-octave glide followed by upward 2-octave glide to test up/down symmetry.",
+      "use_init_ccs": true,
+      "anchor_note": 72,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 1,
+          "name": "Porta ON"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Porta Time 64"
+        }
+      ],
+      "duration_s": 3.0,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.65,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.68,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.8,
+          "note": 72,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "porta_poly_t64",
+      "name": "Porta: POLY Mode Time=64 (C3..C5..G3)",
+      "category": "portamento",
+      "description": "Portamento ON in POLY assign mode on consecutive single notes.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 80,
+          "val": 2,
+          "name": "Assign POLY"
+        },
+        {
+          "cc": 31,
+          "val": 1,
+          "name": "Porta ON"
+        },
+        {
+          "cc": 5,
+          "val": 64,
+          "name": "Porta Time 64"
+        }
+      ],
+      "duration_s": 2.95,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.26,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.36,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.5,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.6,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 2.7,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_c4_long",
+      "name": "Unison: Pure Saw C4 (sustained)",
+      "category": "unison",
+      "description": "Custom CC UNISON Saw at C4 for high-res voice detune & gain analysis.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        }
+      ],
+      "duration_s": 2.75,
+      "expected_midi_note": 60,
+      "analysis_window": [
+        0.1,
+        2.35
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 60,
+          "vel": 100,
+          "dur": 2.4
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_c2_bass",
+      "name": "Unison: Pure Saw C2 (sustained)",
+      "category": "unison",
+      "description": "Custom CC UNISON Saw at C2 for high-res voice detune & gain analysis.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        }
+      ],
+      "duration_s": 2.15,
+      "expected_midi_note": 36,
+      "analysis_window": [
+        0.1,
+        1.75
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 36,
+          "vel": 100,
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_c5_high",
+      "name": "Unison: Pure Saw C5 (sustained)",
+      "category": "unison",
+      "description": "Custom CC UNISON Saw at C5 for high-res voice detune & gain analysis.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        }
+      ],
+      "duration_s": 2.15,
+      "expected_midi_note": 72,
+      "analysis_window": [
+        0.1,
+        1.75
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 72,
+          "vel": 100,
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "uni_square_50pct",
+      "name": "Unison: 50% Square (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC UNISON 50% Square wave across C3 and C4.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw 0"
+        },
+        {
+          "cc": 19,
+          "val": 127,
+          "name": "Pulse 127"
+        },
+        {
+          "cc": 15,
+          "val": 0,
+          "name": "PW 50%"
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_pulse_narrow_pwm",
+      "name": "Unison: Narrow Pulse PW=90 (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC UNISON narrow pulse (PW=90 MAN).",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 20,
+          "val": 0
+        },
+        {
+          "cc": 19,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 90
+        },
+        {
+          "cc": 16,
+          "val": 1,
+          "name": "PWM MAN"
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_pulse_lfo_pwm",
+      "name": "Unison: LFO PWM (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC UNISON LFO-modulated pulse width (PW=100, Tri LFO Rate=55).",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 20,
+          "val": 0
+        },
+        {
+          "cc": 19,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 100
+        },
+        {
+          "cc": 16,
+          "val": 2,
+          "name": "PWM LFO"
+        },
+        {
+          "cc": 12,
+          "val": 2,
+          "name": "LFO Tri"
+        },
+        {
+          "cc": 3,
+          "val": 55
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_plus_pulse",
+      "name": "Unison: Saw + Pulse Mix (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC UNISON Saw=100 + Pulse=100 (PW=40) full-stack mix.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 20,
+          "val": 100
+        },
+        {
+          "cc": 19,
+          "val": 100
+        },
+        {
+          "cc": 15,
+          "val": 40
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_saw_plus_sub1",
+      "name": "Unison: Saw + Sub -1 Oct Bass (C2, C3)",
+      "category": "unison",
+      "description": "Custom CC UNISON Saw=110 + Sub 1 Oct=100 bass stack.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 20,
+          "val": 110
+        },
+        {
+          "cc": 21,
+          "val": 100
+        },
+        {
+          "cc": 22,
+          "val": 2,
+          "name": "Sub 1 OCT"
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_vcf_mid_res0",
+      "name": "Unison: Warm VCF Res=0 (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC UNISON Saw through VCF Cutoff=68, Res=0, Env=40.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 74,
+          "val": 68
+        },
+        {
+          "cc": 71,
+          "val": 0
+        },
+        {
+          "cc": 24,
+          "val": 40
+        },
+        {
+          "cc": 26,
+          "val": 64
+        },
+        {
+          "cc": 75,
+          "val": 45
+        },
+        {
+          "cc": 30,
+          "val": 80
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_vcf_res75_drive",
+      "name": "Unison: Drive VCF Res=75 (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC UNISON Saw through VCF Cutoff=72, Res=75, Env=60.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 74,
+          "val": 72
+        },
+        {
+          "cc": 71,
+          "val": 75
+        },
+        {
+          "cc": 24,
+          "val": 60
+        },
+        {
+          "cc": 26,
+          "val": 64
+        },
+        {
+          "cc": 75,
+          "val": 45
+        },
+        {
+          "cc": 30,
+          "val": 80
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_vcf_res115_scream",
+      "name": "Unison: Scream VCF Res=115 (C3, C4)",
+      "category": "unison",
+      "description": "Custom CC UNISON Saw through VCF Cutoff=75, Res=115, Env=30.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 74,
+          "val": 75
+        },
+        {
+          "cc": 71,
+          "val": 115
+        },
+        {
+          "cc": 24,
+          "val": 30
+        },
+        {
+          "cc": 26,
+          "val": 64
+        },
+        {
+          "cc": 75,
+          "val": 45
+        },
+        {
+          "cc": 30,
+          "val": 80
+        }
+      ],
+      "duration_s": 1.54,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.57,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.69,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.24,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_pluck_fast",
+      "name": "Unison: Percussive Bass Pluck (4 hits)",
+      "category": "unison",
+      "description": "Custom CC UNISON snappy bass pluck (Saw+Sub, Cutoff=45, Res=45, Env=115, D=32, S=0).",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 20,
+          "val": 127
+        },
+        {
+          "cc": 21,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 2
+        },
+        {
+          "cc": 74,
+          "val": 45
+        },
+        {
+          "cc": 71,
+          "val": 45
+        },
+        {
+          "cc": 24,
+          "val": 115
+        },
+        {
+          "cc": 73,
+          "val": 0
+        },
+        {
+          "cc": 75,
+          "val": 32
+        },
+        {
+          "cc": 30,
+          "val": 0
+        },
+        {
+          "cc": 72,
+          "val": 20
+        }
+      ],
+      "duration_s": 1.85,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.18,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.36,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.52,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.7,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.86,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.04,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.2,
+          "note": 36,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "uni_pad_slow_mod",
+      "name": "Unison: Lush Modulated Pad (C3, long release)",
+      "category": "unison",
+      "description": "Custom CC UNISON pad with Saw+Pulse LFO PWM, VcoMod=20, A=45, D=70, S=95, R=70.",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 20,
+          "val": 95
+        },
+        {
+          "cc": 19,
+          "val": 95
+        },
+        {
+          "cc": 15,
+          "val": 70
+        },
+        {
+          "cc": 16,
+          "val": 2
+        },
+        {
+          "cc": 12,
+          "val": 2
+        },
+        {
+          "cc": 3,
+          "val": 50
+        },
+        {
+          "cc": 13,
+          "val": 20
+        },
+        {
+          "cc": 74,
+          "val": 62
+        },
+        {
+          "cc": 71,
+          "val": 25
+        },
+        {
+          "cc": 24,
+          "val": 80
+        },
+        {
+          "cc": 26,
+          "val": 64
+        },
+        {
+          "cc": 73,
+          "val": 45
+        },
+        {
+          "cc": 75,
+          "val": 70
+        },
+        {
+          "cc": 30,
+          "val": 95
+        },
+        {
+          "cc": 72,
+          "val": 70
+        }
+      ],
+      "duration_s": 4.2,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100,
+          "dur": 1.5
+        }
+      ]
+    },
+    {
+      "id": "uni_porta_on_t56",
+      "name": "Unison + Porta: ON Time=56 Legato (C3->C5->C3)",
+      "category": "portamento",
+      "description": "Custom CC UNISON + Portamento ON (CC 5=56) testing 4-voice stacked glide.",
+      "use_init_ccs": true,
+      "anchor_note": 48,
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign UNISON"
+        },
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62 (clean fundamental)"
+        },
+        {
+          "cc": 26,
+          "val": 127,
+          "name": "VCF Kybd = 127"
+        },
+        {
+          "cc": 29,
+          "val": 1,
+          "name": "Env Trigger = GATE"
+        },
+        {
+          "cc": 72,
+          "val": 6,
+          "name": "Env Release = 6 (fast)"
+        },
+        {
+          "cc": 31,
+          "val": 1,
+          "name": "Porta ON"
+        },
+        {
+          "cc": 5,
+          "val": 56,
+          "name": "Porta Time 56"
+        }
+      ],
+      "duration_s": 2.7,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.3,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.33,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.5,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.53,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.5,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    }
+  ]
+}

@@ -195,13 +195,31 @@ def _render_chunked_vst(
             _ = plugin(setup_midi, duration=0.03, sample_rate=sample_rate, num_channels=2, reset=False)
             setup_midi = []
 
-    cc_list = list(profile.init_ccs if case.use_init_ccs else ()) + list(case.setup_ccs)
-    for idx, setting in enumerate(cc_list):
-        if profile.cc_mode == "vst_param" and setting.cc in profile.cc_to_vst_param:
-            _apply_cc_as_vst_param(plugin, profile.cc_to_vst_param[setting.cc], setting.val)
-        else:
-            t_cc = min(0.04, idx * 0.0005)
-            setup_midi.append((bytes([0xB0 | ((ch - 1) & 0xF), setting.cc & 0x7F, setting.val & 0x7F]), t_cc))
+    def _apply_cc_list(cc_items: tuple[Any, ...] | list[Any], msgs_out: list[tuple[bytes, float]]) -> None:
+        for idx, setting in enumerate(cc_items):
+            if profile.cc_mode == "vst_param" and setting.cc in profile.cc_to_vst_param:
+                _apply_cc_as_vst_param(plugin, profile.cc_to_vst_param[setting.cc], setting.val)
+            else:
+                t_cc = min(0.04, idx * 0.0005)
+                msgs_out.append((bytes([0xB0 | ((ch - 1) & 0xF), setting.cc & 0x7F, setting.val & 0x7F]), t_cc))
+
+    if case.anchor_note is not None:
+        # Mirror hardware capture ordering: init_ccs (Porta OFF) -> anchor tap -> setup_ccs (Porta ON)
+        if case.use_init_ccs:
+            _apply_cc_list(profile.init_ccs, setup_midi)
+        _ = plugin(setup_midi, duration=0.05, sample_rate=sample_rate, num_channels=2, buffer_size=64, reset=False)
+        note = max(0, min(127, int(case.anchor_note)))
+        anchor_msgs = [
+            (bytes([0x90 | ((ch - 1) & 0xF), note, 64]), 0.0),
+            (bytes([0x80 | ((ch - 1) & 0xF), note, 0]), 0.02),
+            (bytes([0xB0 | ((ch - 1) & 0xF), 123, 0]), 0.025),
+        ]
+        _ = plugin(anchor_msgs, duration=0.08, sample_rate=sample_rate, num_channels=2, buffer_size=64, reset=False)
+        setup_midi = []
+        _apply_cc_list(case.setup_ccs, setup_midi)
+    else:
+        cc_list = list(profile.init_ccs if case.use_init_ccs else ()) + list(case.setup_ccs)
+        _apply_cc_list(cc_list, setup_midi)
 
     # Let parameter smoothers settle in silence (matching hardware settle_ms, capped for speed)
     settle_s = max(0.06, min(0.25, profile.settle_ms / 1000.0))
