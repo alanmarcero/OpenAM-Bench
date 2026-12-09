@@ -1,0 +1,241 @@
+{
+  "id": "nl3_core",
+  "name": "Nord Lead 3 Core Calibration & DSP Suite",
+  "profile_id": "nl3",
+  "description": "Isolates Nord Lead 3 oscillators (Saw, Pulse/Shape, Tri, Sine, FM, Sync), filters (LP 24/12 dB, Classic, Dist LP, HP), envelopes, LFO, and Unison.",
+  "cases": [
+    {
+      "id": "cal_init_saw_c4",
+      "name": "Calibration: Open Osc1 Saw C4",
+      "category": "calibration",
+      "description": "Open-filter Osc1 sawtooth at C4 (MIDI 60). Establishes gain trim, latency, and raw NL3 saw harmonics.",
+      "is_calibration": true,
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_saw_c2_bass",
+      "name": "Osc: Open Saw C2 (Bass)",
+      "category": "oscillator",
+      "description": "Low-register sawtooth at C2 (MIDI 36) to check low-frequency response and harmonic roll-off.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 36, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_pulse_shape_mid",
+      "name": "Osc: Pulse Wave (Shape=80)",
+      "category": "oscillator",
+      "description": "Osc1 Pulse with Shape=80 to test pulse width shaping and level vs Saw.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 30, "val": 32, "name": "Osc1 Wave = Pulse" },
+        { "cc": 79, "val": 80, "name": "Osc1 Shape = 80" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_sine_pure",
+      "name": "Osc: Pure Sine C4",
+      "category": "oscillator",
+      "description": "Pure Osc1 Sine to verify pitch accuracy, distortion floor, and level calibration.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 30, "val": 74, "name": "Osc1 Wave = Sine" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_fm_sine_2op",
+      "name": "Osc: Linear FM (Osc2 -> Osc1, Amt=64)",
+      "category": "oscillator",
+      "description": "Sine carrier modulated by Osc2 (+12 st) via FM at amount 64 to match NL3 FM index curve.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 30,  "val": 74, "name": "Osc1 Wave = Sine" },
+        { "cc": 31,  "val": 74, "name": "Osc2 Wave = Sine" },
+        { "cc": 78,  "val": 76, "name": "Osc2 Coarse = +12 st" },
+        { "cc": 105, "val": 74, "name": "Osc Mod = FM" },
+        { "cc": 70,  "val": 64, "name": "Osc Mod Amt = 64" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_sync_saw",
+      "name": "Osc: Hard Sync Saw (Sync Tune=80)",
+      "category": "oscillator",
+      "description": "Osc1 Sync enabled with Sync Tune=80 to compare hard-sync timbre and anti-aliasing.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 30,  "val": 10,  "name": "Osc1 Wave = Saw" },
+        { "cc": 35,  "val": 127, "name": "Osc1 Sync = On" },
+        { "cc": 115, "val": 80,  "name": "Osc1 Sync Tune = 80" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "flt_lp24_mid_res0",
+      "name": "Filter: LP 24 dB Mid Cutoff (Freq=60, Res=0)",
+      "category": "filter",
+      "description": "Checks NL3 24 dB LP cutoff frequency table and slope.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 44, "val": 5,   "name": "Single LP" },
+        { "cc": 58, "val": 115, "name": "Slope = 24 dB" },
+        { "cc": 74, "val": 60,  "name": "Freq1 = 60" },
+        { "cc": 42, "val": 0,   "name": "Res = 0" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "flt_lp12_mid_res0",
+      "name": "Filter: LP 12 dB Mid Cutoff (Freq=60, Res=0)",
+      "category": "filter",
+      "description": "Checks NL3 12 dB LP slope vs 24 dB.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 44, "val": 5,  "name": "Single LP" },
+        { "cc": 58, "val": 64, "name": "Slope = 12 dB" },
+        { "cc": 74, "val": 60, "name": "Freq1 = 60" },
+        { "cc": 42, "val": 0,  "name": "Res = 0" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "flt_lp24_res85",
+      "name": "Filter: LP 24 dB High Resonance (Freq=64, Res=85)",
+      "category": "filter",
+      "description": "Checks resonance Q peak and passband gain compensation.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 44, "val": 5,   "name": "Single LP" },
+        { "cc": 58, "val": 115, "name": "Slope = 24 dB" },
+        { "cc": 74, "val": 64,  "name": "Freq1 = 64" },
+        { "cc": 42, "val": 85,  "name": "Res = 85" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "flt_classic_res70",
+      "name": "Filter: Classic Ladder (Freq=64, Res=70)",
+      "category": "filter",
+      "description": "Tests NL3 Classic filter mode resonance character and bass loss.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 44, "val": 48, "name": "Single Classic" },
+        { "cc": 74, "val": 64, "name": "Freq1 = 64" },
+        { "cc": 42, "val": 70, "name": "Res = 70" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "flt_dist_lp_drive80",
+      "name": "Filter: Dist LP (Freq=75, Dist=80)",
+      "category": "filter",
+      "description": "Tests NL3 Dist LP saturation curve and harmonic generation.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 44,  "val": 58, "name": "Single Dist LP" },
+        { "cc": 74,  "val": 75, "name": "Freq1 = 75" },
+        { "cc": 42,  "val": 30, "name": "Res = 30" },
+        { "cc": 114, "val": 80, "name": "Dist = 80" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "flt_cutoff_sweep",
+      "name": "Filter: LP 24 dB Cutoff Sweep (15 -> 120, Res=65)",
+      "category": "filter",
+      "description": "Dynamic mid-note cutoff sweep across the full frequency range.",
+      "duration_s": 1.6,
+      "setup_ccs": [
+        { "cc": 74, "val": 15, "name": "Freq1 = 15" },
+        { "cc": 42, "val": 65, "name": "Res = 65" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 1.35, "note": 48, "vel": 100 },
+        { "type": "cc_ramp", "t": 0.12, "t_end": 1.25, "cc": 74, "start": 15, "end": 120, "steps": 28 }
+      ]
+    },
+    {
+      "id": "env_filter_pluck",
+      "name": "Env: Filter Pluck (FEnv Dec=52, Amt=90)",
+      "category": "envelope",
+      "description": "Tests NL3 filter envelope decay timing and cutoff modulation scaling.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        { "cc": 74, "val": 24, "name": "Freq1 = 24" },
+        { "cc": 42, "val": 45, "name": "Res = 45" },
+        { "cc": 43, "val": 90, "name": "FEnv Amt = 90" },
+        { "cc": 38, "val": 0,  "name": "FEnv Atk = 0" },
+        { "cc": 39, "val": 52, "name": "FEnv Dec = 52" },
+        { "cc": 40, "val": 0,  "name": "FEnv Sus = 0" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.65, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "env_amp_slow_pad",
+      "name": "Env: Amp Slow Attack & Release (A=65, R=70)",
+      "category": "envelope",
+      "description": "Checks amp envelope attack and release curve times.",
+      "duration_s": 1.8,
+      "setup_ccs": [
+        { "cc": 73, "val": 65, "name": "AEnv Atk = 65" },
+        { "cc": 37, "val": 127, "name": "AEnv Sus = 127" },
+        { "cc": 72, "val": 70, "name": "AEnv Rel = 70" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.85, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "fx_nl3_unison_detune",
+      "name": "Unison: NL3 Stereo Unison (Detune=64)",
+      "category": "fx",
+      "description": "Tests NL3 stereo unison detune width, stereo spread, and level behavior.",
+      "duration_s": 1.2,
+      "analysis_window": [0.05, 0.85],
+      "setup_ccs": [
+        { "cc": 16, "val": 127, "name": "NL3 Unison = On" },
+        { "cc": 53, "val": 64,  "name": "NL3 Unison Detune = 64" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.90, "note": 60, "vel": 100 }
+      ]
+    }
+  ]
+}

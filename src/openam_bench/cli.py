@@ -1,0 +1,224 @@
+"""Command-line interface for OpenAM-Bench."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+from .hw_capture import capture_suite, level_check, list_audio_inputs
+from .midi_io import list_midi_outputs
+from .report import compare_session
+from .schema import load_profile, load_suite
+from .vst_render import inspect_vst3, render_suite
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+
+
+def _resolve_profile_path(name_or_path: str) -> Path:
+    p = Path(name_or_path)
+    if p.exists():
+        return p
+    cand = REPO_ROOT / "profiles" / f"{name_or_path}.json"
+    if cand.exists():
+        return cand
+    raise FileNotFoundError(f"Profile not found: {name_or_path!r} (checked {p} and {cand})")
+
+
+def _resolve_suite_path(name_or_path: str | None, profile_id: str) -> Path:
+    if name_or_path is None:
+        cand = REPO_ROOT / "suites" / f"{profile_id}_core.json"
+        if cand.exists():
+            return cand
+        raise FileNotFoundError(f"Default suite not found for profile {profile_id!r}: {cand}")
+    p = Path(name_or_path)
+    if p.exists():
+        return p
+    cand = REPO_ROOT / "suites" / f"{name_or_path}.json"
+    if cand.exists():
+        return cand
+    raise FileNotFoundError(f"Suite not found: {name_or_path!r} (checked {p} and {cand})")
+
+
+def _parse_case_list(raw: str | None) -> list[str] | None:
+    if not raw:
+        return None
+    return [tok.strip() for tok in raw.split(",") if tok.strip()]
+
+
+def cmd_devices(_: argparse.Namespace) -> int:
+    print("=== MIDI Outputs (Windows winmm) ===")
+    for p in list_midi_outputs():
+        print(f"  [{p.index}] {p.name}")
+    print("\n=== Audio Inputs (sounddevice) ===")
+    for d in list_audio_inputs():
+        print(f"  [{d.index:2d}] {d.name}  (in={d.max_input_channels}, sr={d.default_samplerate:.0f} Hz, {d.hostapi})")
+    return 0
+
+
+def cmd_level_check(args: argparse.Namespace) -> int:
+    profile = load_profile(_resolve_profile_path(args.profile))
+    stats = level_check(
+        profile=profile,
+        midi_port=args.midi_out,
+        audio_device=args.audio_in,
+        channels=args.channels,
+        sample_rate=args.sr,
+        note=args.note,
+    )
+    print(f"Level check ({profile.name}):")
+    print(f"  Peak       : {stats['peak_dbfs']:6.1f} dBFS  (target: -14 to -6 dBFS)")
+    print(f"  RMS        : {stats['rms_dbfs']:6.1f} dBFS")
+    print(f"  Noise floor: {stats['noise_floor_dbfs']:6.1f} dBFS")
+    if stats["clipped"]:
+        print("  WARNING: Signal clipped! Lower your interface preamp gain.")
+    elif stats["peak_dbfs"] < -30.0:
+        print("  WARNING: Signal very quiet or silent. Check MIDI channel, port, and audio cable/channels.")
+    return 0
+
+
+def cmd_capture(args: argparse.Namespace) -> int:
+    profile = load_profile(_resolve_profile_path(args.profile))
+    suite = load_suite(_resolve_suite_path(args.suite, profile.id), default_channel=profile.midi_channel)
+    out = args.session or str(REPO_ROOT / "sessions" / f"{profile.id}_{suite.id}")
+    hw_dir = capture_suite(
+        profile=profile,
+        suite=suite,
+        out_dir=out,
+        midi_port=args.midi_out,
+        audio_device=args.audio_in,
+        channels=args.channels,
+        sample_rate=args.sr,
+        case_ids=_parse_case_list(args.cases),
+        cc_pace_ms=args.cc_pace_ms,
+    )
+    print(f"\nSaved hardware captures to: {hw_dir}")
+    return 0
+
+
+def cmd_render(args: argparse.Namespace) -> int:
+    profile = load_profile(_resolve_profile_path(args.profile))
+    suite = load_suite(_resolve_suite_path(args.suite, profile.id), default_channel=profile.midi_channel)
+    out = args.session or str(REPO_ROOT / "sessions" / f"{profile.id}_{suite.id}")
+    vsti_dir = render_suite(
+        profile=profile,
+        suite=suite,
+        out_dir=out,
+        vst3_path=args.vst3,
+        sample_rate=args.sr,
+        case_ids=_parse_case_list(args.cases),
+    )
+    print(f"\nSaved VSTi renders to: {vsti_dir}")
+    return 0
+
+
+def cmd_compare(args: argparse.Namespace) -> int:
+    profile = load_profile(_resolve_profile_path(args.profile))
+    suite = load_suite(_resolve_suite_path(args.suite, profile.id), default_channel=profile.midi_channel)
+    session = args.session or str(REPO_ROOT / "sessions" / f"{profile.id}_{suite.id}")
+    summary = compare_session(
+        profile=profile,
+        suite=suite,
+        session_dir=session,
+        case_ids=_parse_case_list(args.cases),
+        make_plots=not args.no_plots,
+    )
+    print(
+        f"\nComparison complete ({summary['cases_compared']} cases, mean match: {summary['mean_match_score']:.1f}/100)\n"
+        f"  Calibration : {summary['calibration_case_id']} (gain trim {summary['calibration_gain_trim_db']:+.2f} dB)\n"
+        f"  Band bias   : {summary['suite_band_bias_db']}\n"
+        f"  Report      : {Path(session) / 'report' / 'report.md'}\n"
+        f"  JSON        : {Path(session) / 'report' / 'summary.json'}"
+    )
+    print("\nWorst 5 cases:")
+    for c in summary["cases"][:5]:
+        print(f"  {c['match_score']:5.1f}/100  {c['case_id']:<28s}  {c['hints'][0]}")
+    return 0
+
+
+def cmd_run(args: argparse.Namespace) -> int:
+    if not args.skip_capture:
+        cmd_capture(args)
+    cmd_render(args)
+    return cmd_compare(args)
+
+
+def cmd_inspect_vst(args: argparse.Namespace) -> int:
+    info = inspect_vst3(args.vst3)
+    print(json.dumps(info, indent=2))
+    return 0
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="openam-bench",
+        description="Hardware-in-the-loop MIDI/audio differential test harness for OpenAM synthesizers.",
+    )
+    sub = parser.add_subparsers(dest="cmd", required=True)
+
+    p_dev = sub.add_parser("devices", help="List available MIDI outputs and audio inputs.")
+    p_dev.set_defaults(func=cmd_devices)
+
+    p_lvl = sub.add_parser("level-check", help="Play one Init note on hardware to calibrate preamp gain.")
+    p_lvl.add_argument("--profile", required=True, help="Profile name (sh01a, nl3, jp08) or JSON path.")
+    p_lvl.add_argument("--midi-out", required=True, help="MIDI output index or substring (see `devices`).")
+    p_lvl.add_argument("--audio-in", required=True, help="Audio input index or substring (see `devices`).")
+    p_lvl.add_argument("--channels", default="1,2", help="1-based audio input channels, e.g. '1,2' or '3,4' or '1'.")
+    p_lvl.add_argument("--sr", type=int, default=None, help="Override sample rate (Hz).")
+    p_lvl.add_argument("--note", type=int, default=60, help="MIDI note number (default 60 = C4).")
+    p_lvl.set_defaults(func=cmd_level_check)
+
+    def add_common_suite_args(sp: argparse.ArgumentParser) -> None:
+        sp.add_argument("--profile", required=True, help="Profile name (sh01a, nl3, jp08) or JSON path.")
+        sp.add_argument("--suite", default=None, help="Suite name or JSON path (default: <profile>_core).")
+        sp.add_argument("--session", default=None, help="Session directory (default: sessions/<profile>_<suite>).")
+        sp.add_argument("--cases", default=None, help="Comma-separated subset of case IDs to process.")
+        sp.add_argument("--sr", type=int, default=None, help="Override sample rate (Hz).")
+
+    p_cap = sub.add_parser("capture", help="Play suite MIDI/CCs to physical hardware and record WAVs.")
+    add_common_suite_args(p_cap)
+    p_cap.add_argument("--midi-out", required=True, help="MIDI output index or substring.")
+    p_cap.add_argument("--audio-in", required=True, help="Audio input index or substring.")
+    p_cap.add_argument("--channels", default="1,2", help="1-based audio input channels, e.g. '1,2' or '1'.")
+    p_cap.add_argument("--cc-pace-ms", type=float, default=2.0, help="Delay between setup CC messages (ms).")
+    p_cap.set_defaults(func=cmd_capture)
+
+    p_ren = sub.add_parser("render", help="Render the suite offline through the VST3 plugin.")
+    add_common_suite_args(p_ren)
+    p_ren.add_argument("--vst3", default=None, help="Override path to .vst3 bundle or binary.")
+    p_ren.set_defaults(func=cmd_render)
+
+    p_cmp = sub.add_parser("compare", help="Compare captured hw/ WAVs against rendered vsti/ WAVs and write report.")
+    add_common_suite_args(p_cmp)
+    p_cmp.add_argument("--no-plots", action="store_true", help="Skip generating PNG diagnostic plots.")
+    p_cmp.set_defaults(func=cmd_compare)
+
+    p_run = sub.add_parser("run", help="Run capture (unless --skip-capture) + render + compare end-to-end.")
+    add_common_suite_args(p_run)
+    p_run.add_argument("--skip-capture", action="store_true", help="Reuse existing hw/ captures; only re-render and compare.")
+    p_run.add_argument("--midi-out", default=None, help="MIDI output index or substring (required unless --skip-capture).")
+    p_run.add_argument("--audio-in", default=None, help="Audio input index or substring (required unless --skip-capture).")
+    p_run.add_argument("--channels", default="1,2", help="1-based audio input channels.")
+    p_run.add_argument("--cc-pace-ms", type=float, default=2.0, help="Delay between setup CC messages (ms).")
+    p_run.add_argument("--vst3", default=None, help="Override path to .vst3 bundle or binary.")
+    p_run.add_argument("--no-plots", action="store_true", help="Skip generating PNG diagnostic plots.")
+    p_run.set_defaults(func=cmd_run)
+
+    p_ins = sub.add_parser("inspect-vst", help="List all parameters exposed by a VST3 plugin.")
+    p_ins.add_argument("vst3", help="Path to .vst3 bundle or binary.")
+    p_ins.set_defaults(func=cmd_inspect_vst)
+
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    if args.cmd == "run" and not args.skip_capture and (not args.midi_out or not args.audio_in):
+        parser.error("`run` requires --midi-out and --audio-in unless --skip-capture is set.")
+    return int(args.func(args))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,236 @@
+{
+  "id": "jp08_core",
+  "name": "Roland JP-08 Core Calibration & DSP Suite",
+  "profile_id": "jp08",
+  "description": "Isolates JP-08 VCO-1/VCO-2 waveforms, PWM, Cross-Mod, Sync, HPF, 24 dB / 12 dB VCF cutoff & resonance, ENV-1/ENV-2 curves, and built-in Delay.",
+  "cases": [
+    {
+      "id": "cal_init_saw_c4",
+      "name": "Calibration: Open VCO1 Saw C4",
+      "category": "calibration",
+      "description": "Open-filter VCO-1 sawtooth at C4 (MIDI 60). Establishes preamp gain trim, latency, and raw saw spectrum.",
+      "is_calibration": true,
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_saw_c2_bass",
+      "name": "Osc: Open Saw C2 (Bass)",
+      "category": "oscillator",
+      "description": "Low-register sawtooth at C2 (MIDI 36) to check low-end weight and harmonic structure.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 36, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_square_c4",
+      "name": "Osc: VCO1 Square Wave",
+      "category": "oscillator",
+      "description": "VCO-1 Square wave to verify odd-harmonic spectrum and level balance vs Saw.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 20, "val": 102, "name": "VCO1 Wave = SQUARE" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_pulse_narrow",
+      "name": "Osc: VCO1 Narrow Pulse (PWM=95)",
+      "category": "oscillator",
+      "description": "VCO-1 Pulse wave with manual PWM=95 to check pulse width depth.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 20, "val": 76, "name": "VCO1 Wave = PULSE" },
+        { "cc": 17, "val": 64, "name": "PWM Source = MANUAL" },
+        { "cc": 16, "val": 95, "name": "PWM = 95" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_dual_saw_detuned",
+      "name": "Osc: VCO1 + VCO2 Detuned Saw (Mix=64, Tune=72)",
+      "category": "oscillator",
+      "description": "50/50 mix of VCO-1 and slightly detuned VCO-2 to verify mixer gain law and VCO-2 fine tune range.",
+      "duration_s": 1.2,
+      "analysis_window": [0.05, 0.85],
+      "setup_ccs": [
+        { "cc": 25, "val": 64, "name": "Source Mix = 50/50" },
+        { "cc": 24, "val": 25, "name": "VCO2 Wave = SAW" },
+        { "cc": 23, "val": 72, "name": "VCO2 Tune = +detune" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.90, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_cross_mod",
+      "name": "Osc: VCO1 Cross Mod (CC18=70)",
+      "category": "oscillator",
+      "description": "Tests Jupiter-8 exponential/linear Cross-Mod depth and sideband spectrum.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 20, "val": 0,  "name": "VCO1 Wave = SINE" },
+        { "cc": 24, "val": 0,  "name": "VCO2 Wave = SINE" },
+        { "cc": 18, "val": 70, "name": "Cross Mod = 70" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_sync_vco2",
+      "name": "Osc: VCO2 Hard Sync (VCO2 Range=90)",
+      "category": "oscillator",
+      "description": "VCO-2 synced to VCO-1 with elevated VCO-2 pitch to match hard-sync harmonics.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 25, "val": 127, "name": "Source Mix = 100% VCO2" },
+        { "cc": 21, "val": 127, "name": "VCO2 Sync = ON" },
+        { "cc": 22, "val": 90,  "name": "VCO2 Range = +up" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "vcf_24db_mid_res0",
+      "name": "VCF: -24 dB Cutoff Mid (CC74=60, Res=0)",
+      "category": "filter",
+      "description": "Checks JP-08 -24 dB low-pass cutoff table and slope.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 27, "val": 0,  "name": "Slope = -24 dB" },
+        { "cc": 74, "val": 60, "name": "Cutoff = 60" },
+        { "cc": 71, "val": 0,  "name": "Res = 0" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "vcf_12db_mid_res0",
+      "name": "VCF: -12 dB Cutoff Mid (CC74=60, Res=0)",
+      "category": "filter",
+      "description": "Checks JP-08 -12 dB low-pass slope vs -24 dB.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 27, "val": 127, "name": "Slope = -12 dB" },
+        { "cc": 74, "val": 60,  "name": "Cutoff = 60" },
+        { "cc": 71, "val": 0,   "name": "Res = 0" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "vcf_24db_res85",
+      "name": "VCF: -24 dB High Resonance (CC74=60, Res=85)",
+      "category": "filter",
+      "description": "Tests IR3109-style resonance peak and bass behavior at Res=85.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 27, "val": 0,  "name": "Slope = -24 dB" },
+        { "cc": 74, "val": 60, "name": "Cutoff = 60" },
+        { "cc": 71, "val": 85, "name": "Res = 85" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "vcf_hpf_mid",
+      "name": "VCF: High-Pass Filter (HPF=64)",
+      "category": "filter",
+      "description": "Tests JP-08 6 dB/oct HPF cutoff calibration on C2 saw.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 26, "val": 64, "name": "HPF = 64" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 36, "vel": 100 }
+      ]
+    },
+    {
+      "id": "vcf_cutoff_sweep",
+      "name": "VCF: Cutoff Sweep (CC74 30 -> 120, Res=65)",
+      "category": "filter",
+      "description": "Dynamic mid-note filter sweep across the cutoff range.",
+      "duration_s": 1.6,
+      "setup_ccs": [
+        { "cc": 74, "val": 30, "name": "Cutoff = 30" },
+        { "cc": 71, "val": 65, "name": "Res = 65" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 1.35, "note": 48, "vel": 100 },
+        { "type": "cc_ramp", "t": 0.12, "t_end": 1.25, "cc": 74, "start": 30, "end": 120, "steps": 28 }
+      ]
+    },
+    {
+      "id": "env_brass_pluck",
+      "name": "Env: Jupiter Brass/Pluck (ENV1 D=55, VCF Env=90)",
+      "category": "envelope",
+      "description": "Tests ENV-1 decay curve and VCF envelope modulation depth.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        { "cc": 74, "val": 25,  "name": "Cutoff = 25" },
+        { "cc": 71, "val": 40,  "name": "Res = 40" },
+        { "cc": 29, "val": 127, "name": "VCF Env Src = ENV-1" },
+        { "cc": 28, "val": 90,  "name": "VCF Env Mod = 90" },
+        { "cc": 47, "val": 0,   "name": "ENV1 Attack = 0" },
+        { "cc": 52, "val": 55,  "name": "ENV1 Decay = 55" },
+        { "cc": 53, "val": 15,  "name": "ENV1 Sustain = 15" },
+        { "cc": 54, "val": 35,  "name": "ENV1 Release = 35" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.60, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "env_amp_slow_pad",
+      "name": "Env: ENV-2 Slow Attack & Release (A=65, R=70)",
+      "category": "envelope",
+      "description": "Tests VCA envelope (ENV-2) attack and release timing.",
+      "duration_s": 1.8,
+      "setup_ccs": [
+        { "cc": 73, "val": 65,  "name": "ENV2 Attack = 65" },
+        { "cc": 56, "val": 127, "name": "ENV2 Sustain = 127" },
+        { "cc": 72, "val": 70,  "name": "ENV2 Release = 70" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.85, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "fx_delay_repeats",
+      "name": "FX: Built-In Delay (Lvl=80, Time=50, FB=60)",
+      "category": "fx",
+      "description": "Short staccato note into JP-08 delay to match delay time, feedback decay, and wet level.",
+      "duration_s": 1.8,
+      "setup_ccs": [
+        { "cc": 91, "val": 80, "name": "Delay Level = 80" },
+        { "cc": 82, "val": 50, "name": "Delay Time = 50" },
+        { "cc": 83, "val": 60, "name": "Delay Feedback = 60" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.12, "note": 60, "vel": 100 }
+      ]
+    }
+  ]
+}
