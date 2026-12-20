@@ -153,12 +153,14 @@ def _record_case(
         channels=needed_channels,
         samplerate=sample_rate,
         dtype="float32",
+        blocksize=2048,
+        latency="high",
         callback=callback,
     ):
         t_start = time.perf_counter()
         t_zero = t_start + profile.pre_roll_s
         play_scheduled_events(midi_out, case.events, t_zero)
-        sleep_until(t_start + total_s)
+        sleep_until(t_start + total_s + 0.15)
 
     midi_out.all_notes_off(profile.midi_channel)
 
