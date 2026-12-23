@@ -4,9 +4,9 @@ Hardware-in-the-loop (HIL) MIDI/audio differential test harness and cloning tool
 
 | Profile | Hardware Synth | Local VST3 | CC Routing | Built-In Suites |
 |---|---|---|---|---|
-| `sh01a` | Roland SH-01A | `OpenAM-01.vst3` | Official SH-01A CCs → HW MIDI + VST3 param mirror (`vst_param`) | `sh01a_core`, `sh01a_porta_unison`, `sh01a_all64_full` |
-| `nl3` | Clavia Nord Lead 3 | `OpenAM-NL3.vst3` | Native NL3 hardware CCs (`native`) | `nl3_core`, `nl3_porta_unison` (+ `build-suites --kind preset_bank`) |
-| `jp08` | Roland JP-08 | `OpenAM-08.vst3` | Native JP-08 hardware CCs (`native`) | `jp08_core`, `jp08_porta_unison` (+ `build-suites --kind preset_bank`) |
+| `sh01a` | SH-01A | `OpenAM-01.vst3` | Official SH-01A CCs → HW MIDI + VST3 param mirror (`vst_param`) | `sh01a_core`, `sh01a_porta_unison`, `sh01a_all64_full` |
+| `nl3` | Lead 3 | `OpenAM-NL3.vst3` | Native NL3 hardware CCs (`native`) | `nl3_core`, `nl3_porta_unison` (+ `build-suites --kind preset_bank`) |
+| `jp08` | JP-08 | `OpenAM-08.vst3` | Native JP-08 hardware CCs (`native`) | `jp08_core`, `jp08_porta_unison` (+ `build-suites --kind preset_bank`) |
 
 ## Repeatable 4-Stage Hardware-Cloning Playbook
 
@@ -78,7 +78,7 @@ uv run openam-bench preset-summary --profile sh01a --suite sh01a_all64_full
 ## Hardware Setup Notes
 
 - **SH-01A**: Firmware v1.10+ is required for full MIDI CC reception. Mono hardware output (`--channels 2` or `--channels 1` on Focusrite, `--sr 44100`). Set MIDI Rx channel to `1`.
-- **Nord Lead 3**: Select Slot A on MIDI Channel `1`, initialize the slot (clear Morphs), and disable Local Control if looping through a DAW/interface. Stereo capture (`--channels 1,2`).
+- **Lead 3**: Select Slot A on MIDI Channel `1`, initialize the slot (clear Morphs), and disable Local Control if looping through a DAW/interface. Stereo capture (`--channels 1,2`).
 - **JP-08**: Set Key Mode to `WHOLE` on MIDI Channel `1` with Chorus off (unless running a chorus case). Stereo capture (`--channels 1,2`).
 
 ## Development & Tests
