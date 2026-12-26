@@ -97,6 +97,9 @@ def _send_case_setup(midi_out: WinMidiOut, profile: SynthProfile, case: TestCase
     if case.program is not None:
         midi_out.send_bytes(bytes([0xC0 | ((ch - 1) & 0xF), case.program & 0x7F]))
         time.sleep(0.05)
+        for setting in profile.post_pc_ccs:
+            midi_out.send_cc(ch, setting.cc, setting.val)
+            time.sleep(cc_pace_ms / 1000.0)
 
     if case.use_init_ccs:
         for setting in profile.init_ccs:

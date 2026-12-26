@@ -75,6 +75,7 @@ class SynthProfile:
     vst_init_params: dict[str, Any] = field(default_factory=dict)
     cc_to_vst_param: dict[int, CcParamMap] = field(default_factory=dict)
     init_ccs: tuple[CcSetting, ...] = ()
+    post_pc_ccs: tuple[CcSetting, ...] = ()
     notes: str = ""
 
 
@@ -234,6 +235,7 @@ def load_profile(path: str | Path) -> SynthProfile:
         vst_init_params=dict(data.get("vst_init_params", {})),
         cc_to_vst_param=cc_map,
         init_ccs=_parse_cc_settings(data.get("init_ccs", [])),
+        post_pc_ccs=_parse_cc_settings(data.get("post_pc_ccs", [])),
         notes=str(data.get("notes", "")),
     )
 

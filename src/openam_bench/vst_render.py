@@ -60,6 +60,13 @@ def _apply_cc_as_vst_param(plugin: Any, mapping: CcParamMap, cc_val: int) -> Non
         setattr(plugin, mapping.param, bool(v >= 64 if not mapping.invert else v < 64))
         return
 
+    if mapping.mode == "int_raw":
+        lo, hi, _ = param.range
+        lo_i = int(lo) if lo is not None else 0
+        hi_i = int(hi) if hi is not None else 127
+        setattr(plugin, mapping.param, float(max(lo_i, min(hi_i, v))))
+        return
+
     if mapping.mode == "choice_raw":
         choices = mapping.choices if mapping.choices else tuple(param.valid_values)
         n = len(choices)
@@ -157,6 +164,87 @@ def _apply_sh01a_prm_patch(plugin: Any, patch_dir: Path, program_idx: int) -> bo
     return True
 
 
+# Maps JP-08 .PRM field names to OpenAM-08 UPPER VST3 parameter names & choice/int tables
+_JP08_PRM_MAP: dict[str, tuple[str, str, tuple[Any, ...] | None]] = {
+    "LFO RATE":         ("upper_lfo_rate", "cont", None),
+    "LFO DELAY TIME":   ("upper_lfo_delay_time", "cont", None),
+    "LFO WAVE":         ("upper_lfo_wave", "choice", ("SINE", "TRIANGLE", "SAW", "SQUARE", "RANDOM", "NOISE")),
+    "OSC LFO MOD":      ("upper_vco_lfo_mod", "cont", None),
+    "OSC ENV MOD":      ("upper_vco_env_mod", "cont", None),
+    "OSC FREQ MOD DST": ("upper_freq_mod", "choice", ("VCO-2", "VCO-1+2", "VCO-1")),
+    "PWM":              ("upper_pulse_width_mod", "cont", None),
+    "PWM SOURCE":       ("upper_pwm_source", "choice", ("ENV-1", "MANUAL", "LFO")),
+    "OSC1 CROSS MOD":   ("upper_cross_mod", "cont", None),
+    "OSC1 RANGE":       ("upper_vco_1_range", "choice", ("64'", "32'", "16'", "8'", "4'", "2'")),
+    "OSC1 WAVE":        ("upper_vco_1_wave", "choice", ("SINE", "TRIANGLE", "SAW", "PULSE", "SQUARE", "NOISE")),
+    "OSC2 SYNC":        ("upper_sync", "choice", (False, True)),
+    "OSC2 RANGE":       ("upper_vco_2_range", "cont", None),
+    "OSC2 TUNE":        ("upper_vco_2_tune", "cont", None),
+    "OSC2 WAVE":        ("upper_vco_2_wave", "choice", ("SINE", "SAW", "PULSE", "LO SINE", "LO SAW", "LO PULSE")),
+    "MIX BALANCE":      ("upper_source_mix", "cont", None),
+    "HPF":              ("upper_hpf_cutoff", "cont", None),
+    "CUTOFF":           ("upper_vcf_cutoff", "cont", None),
+    "RESONANCE":        ("upper_vcf_resonance", "cont", None),
+    "FLT LPF SLOPE":    ("upper_vcf_slope", "choice", (-24.0, -12.0)),
+    "FLT ENV MOD":      ("upper_vcf_env_mod", "cont", None),
+    "FLT ENV MOD SRC":  ("upper_vcf_env_source", "choice", ("ENV-2", "ENV-1")),
+    "FLT LFO MOD":      ("upper_vcf_lfo_mod", "cont", None),
+    "FLT KEY FOLLOW":   ("upper_vcf_key_follow", "cont", None),
+    "AMP LEVEL":        ("upper_vca_level", "cont", None),
+    "AMP LFO MOD":      ("upper_vca_lfo_mod", "int", None),
+    "ENV1 ATTACK":      ("upper_env_1_attack", "cont", None),
+    "ENV1 DECAY":       ("upper_env_1_decay", "cont", None),
+    "ENV1 SUSTAIN":     ("upper_env_1_sustain", "cont", None),
+    "ENV1 RELEASE":     ("upper_env_1_release", "cont", None),
+    "ENV1 POLARITY":    ("upper_env_1_polarity", "choice", ("INVERT", "NORMAL")),
+    "ENV2 ATTACK":      ("upper_env_2_attack", "cont", None),
+    "ENV2 DECAY":       ("upper_env_2_decay", "cont", None),
+    "ENV2 SUSTAIN":     ("upper_env_2_sustain", "cont", None),
+    "ENV2 RELEASE":     ("upper_env_2_release", "cont", None),
+    "ENV2 KEY FOLLOW":  ("upper_env_key_follow", "choice", ("OFF", "ENV-1", "ENV-2", "ENV-1+2")),
+    "DELAY LEVEL":      ("upper_delay_level", "int", None),
+    "DELAY TIME":       ("upper_delay_time", "int", None),
+    "DELAY FEEDBACK":   ("upper_delay_feedback", "int", None),
+    "PORTA SW":         ("upper_portamento", "choice", (False, True)),
+    "PORTA TIME":       ("upper_portamento_time", "cont", None),
+    "ASSIGN MODE":      ("upper_assign_mode", "choice", ("POLY1", "POLY2", "SOLO", "UNISON")),
+    "BEND RANGE":       ("upper_bend_range", "int", None),
+}
+
+
+def _apply_jp08_prm_patch(plugin: Any, patch_dir: Path, program_idx: int) -> bool:
+    prm = patch_dir / f"JP08_PATCH{program_idx + 1}.PRM"
+    if not prm.exists():
+        return False
+    for line in prm.read_text(encoding="utf-8", errors="ignore").splitlines():
+        s = line.strip()
+        if "(" not in s or not s.endswith(");"):
+            continue
+        k, rest = s.split("(", 1)
+        k = k.strip()
+        v = rest[:-2].strip()
+        if k not in _JP08_PRM_MAP or not v.lstrip("-").isdigit():
+            continue
+        pname, kind, choices = _JP08_PRM_MAP[k]
+        iv = int(v)
+        if kind == "choice" and choices is not None:
+            setattr(plugin, pname, choices[max(0, min(len(choices) - 1, iv))])
+        elif kind == "int":
+            lo, hi, _ = plugin.parameters[pname].range
+            lo_i = int(lo) if lo is not None else 0
+            hi_i = int(hi) if hi is not None else 255
+            setattr(plugin, pname, float(max(lo_i, min(hi_i, iv))))
+        else:
+            plugin.parameters[pname].raw_value = max(0.0, min(1.0, iv / 255.0))
+    return True
+
+
+_PRM_LOADERS = {
+    "sh01a": _apply_sh01a_prm_patch,
+    "jp08": _apply_jp08_prm_patch,
+}
+
+
 def _render_chunked_vst(
     plugin: Any,
     profile: SynthProfile,
@@ -186,15 +274,6 @@ def _render_chunked_vst(
     if case.bank_lsb is not None:
         setup_midi.append((bytes([0xB0 | ((ch - 1) & 0xF), 32, case.bank_lsb & 0x7F]), 0.0))
 
-    loaded_via_prm = False
-    if case.program is not None:
-        if profile.cc_mode == "vst_param" and profile.patch_dir:
-            loaded_via_prm = _apply_sh01a_prm_patch(plugin, Path(profile.patch_dir), case.program)
-        if not loaded_via_prm:
-            setup_midi.append((bytes([0xC0 | ((ch - 1) & 0xF), case.program & 0x7F]), 0.002))
-            _ = plugin(setup_midi, duration=0.03, sample_rate=sample_rate, num_channels=2, reset=False)
-            setup_midi = []
-
     def _apply_cc_list(cc_items: tuple[Any, ...] | list[Any], msgs_out: list[tuple[bytes, float]]) -> None:
         for idx, setting in enumerate(cc_items):
             if profile.cc_mode == "vst_param" and setting.cc in profile.cc_to_vst_param:
@@ -202,6 +281,18 @@ def _render_chunked_vst(
             else:
                 t_cc = min(0.04, idx * 0.0005)
                 msgs_out.append((bytes([0xB0 | ((ch - 1) & 0xF), setting.cc & 0x7F, setting.val & 0x7F]), t_cc))
+
+    loaded_via_prm = False
+    if case.program is not None:
+        if profile.cc_mode == "vst_param" and profile.patch_dir:
+            loader = _PRM_LOADERS.get(profile.id, _apply_sh01a_prm_patch)
+            loaded_via_prm = loader(plugin, Path(profile.patch_dir), case.program)
+        if not loaded_via_prm:
+            setup_midi.append((bytes([0xC0 | ((ch - 1) & 0xF), case.program & 0x7F]), 0.002))
+            _ = plugin(setup_midi, duration=0.03, sample_rate=sample_rate, num_channels=2, reset=False)
+            setup_midi = []
+        if profile.post_pc_ccs:
+            _apply_cc_list(profile.post_pc_ccs, setup_midi)
 
     if case.anchor_note is not None:
         # Mirror hardware capture ordering: init_ccs (Porta OFF) -> anchor tap -> setup_ccs (Porta ON)

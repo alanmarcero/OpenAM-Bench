@@ -1,6 +1,6 @@
 {
   "id": "jp08_porta_unison",
-  "name": "Roland JP-08 Portamento & Custom-CC Unison Suite",
+  "name": "JP-08 Portamento & Custom-CC Unison Suite",
   "profile_id": "jp08",
   "description": "24 pure-MIDI-CC diagnostic cases isolating JP-08 Portamento (OFF/ON, SOLO vs POLY1, time 16..120, interval scaling, up/down symmetry) and 13 custom CC-built UNISON patches (detune across octaves, Square/Pulse/LFO PWM, dual VCO, VCF drive, plucks, pads).",
   "cases": [
@@ -37,8 +37,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 85,
-          "name": "Assign = SOLO"
+          "val": 2,
+          "name": "Assign = SOLO (2)"
         },
         {
           "cc": 74,
@@ -116,8 +116,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 85,
-          "name": "Assign = SOLO"
+          "val": 2,
+          "name": "Assign = SOLO (2)"
         },
         {
           "cc": 74,
@@ -195,8 +195,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 85,
-          "name": "Assign = SOLO"
+          "val": 2,
+          "name": "Assign = SOLO (2)"
         },
         {
           "cc": 74,
@@ -274,8 +274,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 85,
-          "name": "Assign = SOLO"
+          "val": 2,
+          "name": "Assign = SOLO (2)"
         },
         {
           "cc": 74,
@@ -353,8 +353,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 85,
-          "name": "Assign = SOLO"
+          "val": 2,
+          "name": "Assign = SOLO (2)"
         },
         {
           "cc": 74,
@@ -432,8 +432,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 85,
-          "name": "Assign = SOLO"
+          "val": 2,
+          "name": "Assign = SOLO (2)"
         },
         {
           "cc": 74,
@@ -499,8 +499,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 85,
-          "name": "Assign = SOLO"
+          "val": 2,
+          "name": "Assign = SOLO (2)"
         },
         {
           "cc": 74,
@@ -578,8 +578,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 85,
-          "name": "Assign = SOLO"
+          "val": 2,
+          "name": "Assign = SOLO (2)"
         },
         {
           "cc": 74,
@@ -657,8 +657,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 85,
-          "name": "Assign = SOLO"
+          "val": 2,
+          "name": "Assign = SOLO (2)"
         },
         {
           "cc": 74,
@@ -810,8 +810,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         }
       ],
       "duration_s": 2.75,
@@ -839,8 +839,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         }
       ],
       "duration_s": 2.15,
@@ -868,8 +868,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         }
       ],
       "duration_s": 2.15,
@@ -897,13 +897,13 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         },
         {
           "cc": 20,
-          "val": 102,
-          "name": "VCO1 SQUARE"
+          "val": 4,
+          "name": "VCO1 SQUARE (4)"
         }
       ],
       "duration_s": 1.54,
@@ -943,18 +943,18 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         },
         {
           "cc": 20,
-          "val": 76,
-          "name": "VCO1 PULSE"
+          "val": 3,
+          "name": "VCO1 PULSE (3)"
         },
         {
           "cc": 17,
-          "val": 64,
-          "name": "PWM MAN"
+          "val": 1,
+          "name": "PWM MAN (1)"
         },
         {
           "cc": 16,
@@ -998,18 +998,18 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         },
         {
           "cc": 20,
-          "val": 76,
-          "name": "VCO1 PULSE"
+          "val": 3,
+          "name": "VCO1 PULSE (3)"
         },
         {
           "cc": 17,
-          "val": 127,
-          "name": "PWM LFO"
+          "val": 2,
+          "name": "PWM LFO (2)"
         },
         {
           "cc": 16,
@@ -1017,8 +1017,8 @@
         },
         {
           "cc": 12,
-          "val": 25,
-          "name": "LFO Tri"
+          "val": 1,
+          "name": "LFO Tri (1)"
         },
         {
           "cc": 3,
@@ -1062,8 +1062,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         },
         {
           "cc": 25,
@@ -1072,8 +1072,8 @@
         },
         {
           "cc": 24,
-          "val": 25,
-          "name": "VCO2 SAW"
+          "val": 1,
+          "name": "VCO2 SAW (1)"
         },
         {
           "cc": 23,
@@ -1118,8 +1118,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         },
         {
           "cc": 25,
@@ -1128,13 +1128,13 @@
         },
         {
           "cc": 24,
-          "val": 25,
-          "name": "VCO2 SAW"
+          "val": 1,
+          "name": "VCO2 SAW (1)"
         },
         {
           "cc": 22,
-          "val": 42,
-          "name": "VCO2 Range -12st"
+          "val": 46,
+          "name": "VCO2 Range -12st (46)"
         }
       ],
       "duration_s": 1.54,
@@ -1174,8 +1174,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         },
         {
           "cc": 27,
@@ -1195,7 +1195,7 @@
         },
         {
           "cc": 29,
-          "val": 127
+          "val": 1
         },
         {
           "cc": 52,
@@ -1243,8 +1243,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         },
         {
           "cc": 27,
@@ -1264,7 +1264,7 @@
         },
         {
           "cc": 29,
-          "val": 127
+          "val": 1
         },
         {
           "cc": 52,
@@ -1307,13 +1307,13 @@
       "id": "uni_pluck_fast",
       "name": "Unison: Percussive Bass Pluck (4 hits)",
       "category": "unison",
-      "description": "Custom CC JP-08 UNISON Jupiter bass pluck.",
+      "description": "Custom CC JP-08 UNISON bass pluck.",
       "use_init_ccs": true,
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         },
         {
           "cc": 25,
@@ -1321,11 +1321,11 @@
         },
         {
           "cc": 24,
-          "val": 25
+          "val": 1
         },
         {
           "cc": 22,
-          "val": 42
+          "val": 46
         },
         {
           "cc": 74,
@@ -1341,7 +1341,7 @@
         },
         {
           "cc": 29,
-          "val": 127
+          "val": 1
         },
         {
           "cc": 47,
@@ -1430,23 +1430,23 @@
     },
     {
       "id": "uni_pad_slow_mod",
-      "name": "Unison: Lush Jupiter Pad (C3, long release)",
+      "name": "Unison: Lush Pad (C3, long release)",
       "category": "unison",
       "description": "Custom CC JP-08 UNISON dual-VCO pad with slow ENV-2 attack/release and LFO PWM.",
       "use_init_ccs": true,
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         },
         {
           "cc": 20,
-          "val": 76
+          "val": 3
         },
         {
           "cc": 17,
-          "val": 127
+          "val": 2
         },
         {
           "cc": 16,
@@ -1458,7 +1458,7 @@
         },
         {
           "cc": 24,
-          "val": 25
+          "val": 1
         },
         {
           "cc": 23,
@@ -1466,7 +1466,7 @@
         },
         {
           "cc": 12,
-          "val": 25
+          "val": 1
         },
         {
           "cc": 3,
@@ -1486,7 +1486,7 @@
         },
         {
           "cc": 29,
-          "val": 127
+          "val": 1
         },
         {
           "cc": 47,
@@ -1542,8 +1542,8 @@
       "setup_ccs": [
         {
           "cc": 86,
-          "val": 127,
-          "name": "Assign = UNISON"
+          "val": 3,
+          "name": "Assign = UNISON (3)"
         },
         {
           "cc": 74,

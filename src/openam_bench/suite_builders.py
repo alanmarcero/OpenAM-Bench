@@ -671,12 +671,13 @@ def build_nl3_porta_unison_suite() -> dict[str, Any]:
 
 
 def build_jp08_porta_unison_suite() -> dict[str, Any]:
-    """24 pure-MIDI-CC Portamento & Unison diagnostic cases for Roland JP-08 vs OpenAM-08."""
-    # JP-08 native UPPER CCs (OpenAM08/src/PluginProcessor.cpp):
-    # CC 86=Assign(0=POLY1, 42=POLY2, 85=SOLO, 127=UNISON), CC 65=PortaSw(0=OFF,127=ON), CC 5=PortaTime
-    # CC 20=VCO1Wave(51=SAW,76=PULSE,102=SQUARE), CC 24=VCO2Wave(25=SAW), CC 25=Mix, CC 16=PWM, CC 17=PWMSrc(64=MAN,127=LFO)
+    """24 pure-MIDI-CC Portamento & Unison diagnostic cases for JP-08 vs OpenAM-08."""
+    # Hardware-verified JP-08 raw discrete switch CCs:
+    # CC 86=Assign(0=POLY1, 1=POLY2, 2=SOLO, 3=UNISON), CC 65=PortaSw(0=OFF, 127=ON), CC 5=PortaTime
+    # CC 20=VCO1Wave(2=SAW, 3=PULSE, 4=SQUARE), CC 24=VCO2Wave(1=SAW), CC 25=Mix, CC 16=PWM, CC 17=PWMSrc(1=MAN, 2=LFO)
+    # CC 12=LFOWave(1=TRI), CC 27=Slope(0=-24dB), CC 29=VcfEnvSrc(1=ENV-1)
     porta_clean_ccs = [
-        _cc(86, 85, "Assign = SOLO"),
+        _cc(86, 2, "Assign = SOLO (2)"),
         _cc(74, 62, "VCF Cutoff = 62 (clean fundamental)"),
         _cc(31, 127, "VCF Key Follow = 127"),
         _cc(72, 6, "ENV-2 Release = 6 (fast)"),
@@ -786,7 +787,7 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
     })
 
     # Part B: Custom MIDI-CC JP-08 Unison Patches (13 cases)
-    uni = [_cc(86, 127, "Assign = UNISON")]
+    uni = [_cc(86, 3, "Assign = UNISON (3)")]
     for cid, note, nname, hold in [
         ("uni_saw_c4_long", 60, "C4", 2.40),
         ("uni_saw_c2_bass", 36, "C2", 1.80),
@@ -812,7 +813,7 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
         "category": "unison",
         "description": "Custom CC JP-08 UNISON VCO-1 Square wave.",
         "use_init_ccs": True,
-        "setup_ccs": uni + [_cc(20, 102, "VCO1 SQUARE")],
+        "setup_ccs": uni + [_cc(20, 4, "VCO1 SQUARE (4)")],
         "duration_s": dur,
         "events": evs,
     })
@@ -822,7 +823,7 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
         "category": "unison",
         "description": "Custom CC JP-08 UNISON VCO-1 narrow pulse (PWM=90 MANUAL).",
         "use_init_ccs": True,
-        "setup_ccs": uni + [_cc(20, 76, "VCO1 PULSE"), _cc(17, 64, "PWM MAN"), _cc(16, 90)],
+        "setup_ccs": uni + [_cc(20, 3, "VCO1 PULSE (3)"), _cc(17, 1, "PWM MAN (1)"), _cc(16, 90)],
         "duration_s": dur,
         "events": evs,
     })
@@ -832,7 +833,7 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
         "category": "unison",
         "description": "Custom CC JP-08 UNISON VCO-1 LFO-modulated PWM.",
         "use_init_ccs": True,
-        "setup_ccs": uni + [_cc(20, 76, "VCO1 PULSE"), _cc(17, 127, "PWM LFO"), _cc(16, 95), _cc(12, 25, "LFO Tri"), _cc(3, 55)],
+        "setup_ccs": uni + [_cc(20, 3, "VCO1 PULSE (3)"), _cc(17, 2, "PWM LFO (2)"), _cc(16, 95), _cc(12, 1, "LFO Tri (1)"), _cc(3, 55)],
         "duration_s": dur,
         "events": evs,
     })
@@ -842,7 +843,7 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
         "category": "unison",
         "description": "Custom CC JP-08 UNISON 50/50 VCO-1 + slightly detuned VCO-2 Saw.",
         "use_init_ccs": True,
-        "setup_ccs": uni + [_cc(25, 64, "Mix 50/50"), _cc(24, 25, "VCO2 SAW"), _cc(23, 70, "VCO2 Tune +")],
+        "setup_ccs": uni + [_cc(25, 64, "Mix 50/50"), _cc(24, 1, "VCO2 SAW (1)"), _cc(23, 70, "VCO2 Tune +")],
         "duration_s": dur,
         "events": evs,
     })
@@ -854,7 +855,7 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
         "category": "unison",
         "description": "Custom CC JP-08 UNISON VCO-1 Saw + VCO-2 -1 octave Saw bass stack.",
         "use_init_ccs": True,
-        "setup_ccs": uni + [_cc(25, 64, "Mix 50/50"), _cc(24, 25, "VCO2 SAW"), _cc(22, 42, "VCO2 Range -12st")],
+        "setup_ccs": uni + [_cc(25, 64, "Mix 50/50"), _cc(24, 1, "VCO2 SAW (1)"), _cc(22, 46, "VCO2 Range -12st (46)")],
         "duration_s": dur_low,
         "events": evs_low,
     })
@@ -869,7 +870,7 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
             "category": "unison",
             "description": f"Custom CC JP-08 UNISON Saw through -24 dB VCF (Cutoff={cut}, Res={res}, Env={env_d}).",
             "use_init_ccs": True,
-            "setup_ccs": uni + [_cc(27, 0), _cc(74, cut), _cc(71, res), _cc(28, env_d), _cc(29, 127), _cc(52, 45), _cc(53, 80)],
+            "setup_ccs": uni + [_cc(27, 0), _cc(74, cut), _cc(71, res), _cc(28, env_d), _cc(29, 1), _cc(52, 45), _cc(53, 80)],
             "duration_s": dur,
             "events": evs,
         })
@@ -878,11 +879,11 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
         "id": "uni_pluck_fast",
         "name": "Unison: Percussive Bass Pluck (4 hits)",
         "category": "unison",
-        "description": "Custom CC JP-08 UNISON Jupiter bass pluck.",
+        "description": "Custom CC JP-08 UNISON bass pluck.",
         "use_init_ccs": True,
         "setup_ccs": uni + [
-            _cc(25, 64), _cc(24, 25), _cc(22, 42),
-            _cc(74, 38), _cc(71, 45), _cc(28, 105), _cc(29, 127),
+            _cc(25, 64), _cc(24, 1), _cc(22, 46),
+            _cc(74, 38), _cc(71, 45), _cc(28, 105), _cc(29, 1),
             _cc(47, 0), _cc(52, 36), _cc(53, 0), _cc(54, 20),
             _cc(73, 0), _cc(75, 36), _cc(56, 0), _cc(72, 20),
         ],
@@ -892,13 +893,13 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
 
     cases.append({
         "id": "uni_pad_slow_mod",
-        "name": "Unison: Lush Jupiter Pad (C3, long release)",
+        "name": "Unison: Lush Pad (C3, long release)",
         "category": "unison",
         "description": "Custom CC JP-08 UNISON dual-VCO pad with slow ENV-2 attack/release and LFO PWM.",
         "use_init_ccs": True,
         "setup_ccs": uni + [
-            _cc(20, 76), _cc(17, 127), _cc(16, 75), _cc(25, 60), _cc(24, 25), _cc(23, 68),
-            _cc(12, 25), _cc(3, 50), _cc(74, 60), _cc(71, 25), _cc(28, 70), _cc(29, 127),
+            _cc(20, 3), _cc(17, 2), _cc(16, 75), _cc(25, 60), _cc(24, 1), _cc(23, 68),
+            _cc(12, 1), _cc(3, 50), _cc(74, 60), _cc(71, 25), _cc(28, 70), _cc(29, 1),
             _cc(47, 45), _cc(52, 70), _cc(53, 85), _cc(54, 70),
             _cc(73, 45), _cc(75, 70), _cc(56, 95), _cc(72, 70),
         ],
@@ -921,7 +922,7 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
 
     return {
         "id": "jp08_porta_unison",
-        "name": "Roland JP-08 Portamento & Custom-CC Unison Suite",
+        "name": "JP-08 Portamento & Custom-CC Unison Suite",
         "profile_id": "jp08",
         "description": (
             "24 pure-MIDI-CC diagnostic cases isolating JP-08 Portamento (OFF/ON, SOLO vs POLY1, time 16..120, "
@@ -951,6 +952,55 @@ _SH01A_ASSIGN = {0: "MONO", 1: "UNISON", 2: "POLY", 3: "CHORD"}
 _SH01A_VCA = {0: "GATE", 1: "ENV"}
 _SH01A_PWM = {0: "ENV", 1: "MAN", 2: "LFO"}
 _SH01A_PORTA = {0: "OFF", 1: "ON", 2: "AUTO"}
+_JP08_ASSIGN = {0: "POLY1", 1: "POLY2", 2: "SOLO", 3: "UNISON"}
+_JP08_PWM = {0: "ENV1", 1: "MAN", 2: "LFO"}
+
+
+def _parse_jp08_prm(path: Path) -> dict[str, int]:
+    kv: dict[str, int] = {}
+    if not path.exists():
+        return kv
+    for line in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        s = line.strip()
+        if "(" not in s or not s.endswith(");"):
+            continue
+        k, rest = s.split("(", 1)
+        k, v = k.strip(), rest[:-2].strip()
+        if v.lstrip("-").isdigit():
+            kv[k] = int(v)
+    return kv
+
+
+def _jp08_release_room_s(kv: dict[str, int], max_room: float = 4.0) -> float:
+    x = kv.get("ENV2 RELEASE", 0) / 255.0
+    tau = 0.0023 + 0.9 * (x ** 2.3) * 4.5
+    return round(max(0.55, min(max_room, 3.0 * tau)), 2)
+
+
+def _jp08_feature_tags(kv: dict[str, int]) -> list[str]:
+    tags = [
+        f"assign:{_JP08_ASSIGN.get(kv.get('ASSIGN MODE', 0), '?')}",
+        f"slope:{'-12dB' if kv.get('FLT LPF SLOPE', 0) else '-24dB'}",
+        f"pwm:{_JP08_PWM.get(kv.get('PWM SOURCE', 1), '?')}",
+        f"porta:{'ON' if kv.get('PORTA SW', 0) else 'OFF'}",
+    ]
+    for k, tag in [
+        ("OSC1 CROSS MOD", "has_xmod"),
+        ("OSC2 SYNC", "has_sync"),
+        ("OSC LFO MOD", "has_vco_lfo"),
+        ("OSC ENV MOD", "has_vco_env"),
+        ("FLT LFO MOD", "has_vcf_lfo"),
+        ("FLT KEY FOLLOW", "has_vcf_kybd"),
+        ("HPF", "has_hpf"),
+        ("RESONANCE", "has_res"),
+    ]:
+        if kv.get(k, 0) > 0:
+            tags.append(tag)
+    if kv.get("MIX BALANCE", 0) > 0:
+        tags.append("has_vco2")
+    if kv.get("ENV2 RELEASE", 0) >= 110:
+        tags.append("long_release")
+    return tags
 
 
 def _parse_sh01a_prm(path: Path) -> dict[str, int]:
@@ -1026,7 +1076,11 @@ def build_preset_bank_suite(
         raise ValueError(f"Unsupported profile {profile_id!r}")
 
     count = int(num_presets or (64 if profile_id in ("sh01a", "jp08") else 32))
-    pdir = Path(patch_dir) if patch_dir else (Path(r"C:\Users\Alan\Development\OpenAM01\patches") if profile_id == "sh01a" else None)
+    default_patch_dirs = {
+        "sh01a": Path(r"C:\Users\Alan\Development\OpenAM01\patches"),
+        "jp08": Path(r"C:\Users\Alan\Development\OpenAM08\patches"),
+    }
+    pdir = Path(patch_dir) if patch_dir else default_patch_dirs.get(profile_id)
 
     # Synth-specific CCs for filter_sweep & env_tweak variations
     if profile_id == "sh01a":
@@ -1073,6 +1127,13 @@ def build_preset_bank_suite(
                 r_full = _sh01a_release_room_s(kv, max_room=4.0)
                 r_var = _sh01a_release_room_s(kv, max_room=2.0)
                 label_extra = f" ({_SH01A_ASSIGN.get(kv.get('AsgnMode', 0), 'MONO')})"
+        elif profile_id == "jp08" and pdir is not None:
+            kv = _parse_jp08_prm(pdir / f"JP08_PATCH{pc + 1}.PRM")
+            if kv:
+                tags = _jp08_feature_tags(kv)
+                r_full = _jp08_release_room_s(kv, max_room=3.2)
+                r_var = _jp08_release_room_s(kv, max_room=1.8)
+                label_extra = f" ({_JP08_ASSIGN.get(kv.get('ASSIGN MODE', 0), 'POLY1')})"
         if not tags:
             tags = [f"bank:{bank_lsb if bank_lsb is not None else 0}"]
 

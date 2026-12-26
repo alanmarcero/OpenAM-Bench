@@ -1,8 +1,8 @@
 {
   "id": "jp08_core",
-  "name": "Roland JP-08 Core Calibration & DSP Suite",
+  "name": "JP-08 Core Calibration & DSP Suite",
   "profile_id": "jp08",
-  "description": "Isolates JP-08 VCO-1/VCO-2 waveforms, PWM, Cross-Mod, Sync, HPF, 24 dB / 12 dB VCF cutoff & resonance, ENV-1/ENV-2 curves, and built-in Delay.",
+  "description": "Isolates JP-08 VCO-1/VCO-2 waveforms, PWM, Cross-Mod, Sync, HPF, 24 dB / 12 dB VCF cutoff & resonance, ENV-1/ENV-2 curves, LFO, and built-in Delay using hardware-verified raw JP-08 CCs.",
   "cases": [
     {
       "id": "cal_init_saw_c4",
@@ -31,11 +31,11 @@
       "id": "osc_square_c4",
       "name": "Osc: VCO1 Square Wave",
       "category": "oscillator",
-      "description": "VCO-1 Square wave to verify odd-harmonic spectrum and level balance vs Saw.",
+      "description": "VCO-1 Square wave (CC20=4) to verify odd-harmonic spectrum and level balance vs Saw.",
       "duration_s": 1.0,
       "analysis_window": [0.05, 0.65],
       "setup_ccs": [
-        { "cc": 20, "val": 102, "name": "VCO1 Wave = SQUARE" }
+        { "cc": 20, "val": 4, "name": "VCO1 Wave = SQUARE (4)" }
       ],
       "events": [
         { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
@@ -45,12 +45,12 @@
       "id": "osc_pulse_narrow",
       "name": "Osc: VCO1 Narrow Pulse (PWM=95)",
       "category": "oscillator",
-      "description": "VCO-1 Pulse wave with manual PWM=95 to check pulse width depth.",
+      "description": "VCO-1 Pulse wave (CC20=3) with manual PWM=95 to check pulse width depth.",
       "duration_s": 1.0,
       "analysis_window": [0.05, 0.65],
       "setup_ccs": [
-        { "cc": 20, "val": 76, "name": "VCO1 Wave = PULSE" },
-        { "cc": 17, "val": 64, "name": "PWM Source = MANUAL" },
+        { "cc": 20, "val": 3, "name": "VCO1 Wave = PULSE (3)" },
+        { "cc": 17, "val": 1, "name": "PWM Source = MANUAL (1)" },
         { "cc": 16, "val": 95, "name": "PWM = 95" }
       ],
       "events": [
@@ -66,7 +66,7 @@
       "analysis_window": [0.05, 0.85],
       "setup_ccs": [
         { "cc": 25, "val": 64, "name": "Source Mix = 50/50" },
-        { "cc": 24, "val": 25, "name": "VCO2 Wave = SAW" },
+        { "cc": 24, "val": 1, "name": "VCO2 Wave = SAW (1)" },
         { "cc": 23, "val": 72, "name": "VCO2 Tune = +detune" }
       ],
       "events": [
@@ -77,12 +77,12 @@
       "id": "osc_cross_mod",
       "name": "Osc: VCO1 Cross Mod (CC18=70)",
       "category": "oscillator",
-      "description": "Tests Jupiter-8 exponential/linear Cross-Mod depth and sideband spectrum.",
+      "description": "Tests exponential Cross-Mod depth and sideband spectrum (Sine VCO1 + Sine VCO2).",
       "duration_s": 1.0,
       "analysis_window": [0.05, 0.65],
       "setup_ccs": [
-        { "cc": 20, "val": 0,  "name": "VCO1 Wave = SINE" },
-        { "cc": 24, "val": 0,  "name": "VCO2 Wave = SINE" },
+        { "cc": 20, "val": 0, "name": "VCO1 Wave = SINE (0)" },
+        { "cc": 24, "val": 0, "name": "VCO2 Wave = SINE (0)" },
         { "cc": 18, "val": 70, "name": "Cross Mod = 70" }
       ],
       "events": [
@@ -91,18 +91,32 @@
     },
     {
       "id": "osc_sync_vco2",
-      "name": "Osc: VCO2 Hard Sync (VCO2 Range=90)",
+      "name": "Osc: VCO2 Hard Sync (VCO2 Range=100)",
       "category": "oscillator",
       "description": "VCO-2 synced to VCO-1 with elevated VCO-2 pitch to match hard-sync harmonics.",
       "duration_s": 1.0,
       "analysis_window": [0.05, 0.65],
       "setup_ccs": [
         { "cc": 25, "val": 127, "name": "Source Mix = 100% VCO2" },
-        { "cc": 21, "val": 127, "name": "VCO2 Sync = ON" },
-        { "cc": 22, "val": 90,  "name": "VCO2 Range = +up" }
+        { "cc": 21, "val": 1,   "name": "VCO2 Sync = ON (1)" },
+        { "cc": 22, "val": 100, "name": "VCO2 Range = +7 st" }
       ],
       "events": [
         { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_noise_white",
+      "name": "Osc: VCO1 Noise Generator",
+      "category": "oscillator",
+      "description": "Open-filter VCO-1 Noise (CC20=5) to match noise spectral tilt and level vs Saw.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 20, "val": 5, "name": "VCO1 Wave = NOISE (5)" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
       ]
     },
     {
@@ -113,7 +127,7 @@
       "duration_s": 1.0,
       "analysis_window": [0.05, 0.65],
       "setup_ccs": [
-        { "cc": 27, "val": 0,  "name": "Slope = -24 dB" },
+        { "cc": 27, "val": 0,  "name": "Slope = -24 dB (0)" },
         { "cc": 74, "val": 60, "name": "Cutoff = 60" },
         { "cc": 71, "val": 0,  "name": "Res = 0" }
       ],
@@ -125,13 +139,13 @@
       "id": "vcf_12db_mid_res0",
       "name": "VCF: -12 dB Cutoff Mid (CC74=60, Res=0)",
       "category": "filter",
-      "description": "Checks JP-08 -12 dB low-pass slope vs -24 dB.",
+      "description": "Checks JP-08 -12 dB low-pass slope (CC27=1) vs -24 dB.",
       "duration_s": 1.0,
       "analysis_window": [0.05, 0.65],
       "setup_ccs": [
-        { "cc": 27, "val": 127, "name": "Slope = -12 dB" },
-        { "cc": 74, "val": 60,  "name": "Cutoff = 60" },
-        { "cc": 71, "val": 0,   "name": "Res = 0" }
+        { "cc": 27, "val": 1,  "name": "Slope = -12 dB (1)" },
+        { "cc": 74, "val": 60, "name": "Cutoff = 60" },
+        { "cc": 71, "val": 0,  "name": "Res = 0" }
       ],
       "events": [
         { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
@@ -141,13 +155,29 @@
       "id": "vcf_24db_res85",
       "name": "VCF: -24 dB High Resonance (CC74=60, Res=85)",
       "category": "filter",
-      "description": "Tests IR3109-style resonance peak and bass behavior at Res=85.",
+      "description": "Tests IR3109-style resonance peak and passband compensation at Res=85.",
       "duration_s": 1.0,
       "analysis_window": [0.05, 0.65],
       "setup_ccs": [
-        { "cc": 27, "val": 0,  "name": "Slope = -24 dB" },
+        { "cc": 27, "val": 0,  "name": "Slope = -24 dB (0)" },
         { "cc": 74, "val": 60, "name": "Cutoff = 60" },
         { "cc": 71, "val": 85, "name": "Res = 85" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "vcf_24db_res127",
+      "name": "VCF: -24 dB Max Resonance (CC74=70, Res=127)",
+      "category": "filter",
+      "description": "Checks top-end loop gain and whether hardware self-oscillates or saturates at Res=127.",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 27, "val": 0,   "name": "Slope = -24 dB (0)" },
+        { "cc": 74, "val": 70,  "name": "Cutoff = 70" },
+        { "cc": 71, "val": 127, "name": "Res = 127" }
       ],
       "events": [
         { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
@@ -184,19 +214,19 @@
     },
     {
       "id": "env_brass_pluck",
-      "name": "Env: Jupiter Brass/Pluck (ENV1 D=55, VCF Env=90)",
+      "name": "Env: Brass/Pluck (ENV1 D=55, VCF Env=90)",
       "category": "envelope",
       "description": "Tests ENV-1 decay curve and VCF envelope modulation depth.",
       "duration_s": 1.2,
       "setup_ccs": [
-        { "cc": 74, "val": 25,  "name": "Cutoff = 25" },
-        { "cc": 71, "val": 40,  "name": "Res = 40" },
-        { "cc": 29, "val": 127, "name": "VCF Env Src = ENV-1" },
-        { "cc": 28, "val": 90,  "name": "VCF Env Mod = 90" },
-        { "cc": 47, "val": 0,   "name": "ENV1 Attack = 0" },
-        { "cc": 52, "val": 55,  "name": "ENV1 Decay = 55" },
-        { "cc": 53, "val": 15,  "name": "ENV1 Sustain = 15" },
-        { "cc": 54, "val": 35,  "name": "ENV1 Release = 35" }
+        { "cc": 74, "val": 25, "name": "Cutoff = 25" },
+        { "cc": 71, "val": 40, "name": "Res = 40" },
+        { "cc": 29, "val": 1,  "name": "VCF Env Src = ENV-1 (1)" },
+        { "cc": 28, "val": 90, "name": "VCF Env Mod = 90" },
+        { "cc": 47, "val": 0,  "name": "ENV1 Attack = 0" },
+        { "cc": 52, "val": 55, "name": "ENV1 Decay = 55" },
+        { "cc": 53, "val": 15, "name": "ENV1 Sustain = 15" },
+        { "cc": 54, "val": 35, "name": "ENV1 Release = 35" }
       ],
       "events": [
         { "type": "note", "t": 0.02, "dur": 0.60, "note": 48, "vel": 100 }
@@ -219,14 +249,14 @@
     },
     {
       "id": "fx_delay_repeats",
-      "name": "FX: Built-In Delay (Lvl=80, Time=50, FB=60)",
+      "name": "FX: Built-In Delay (Lvl=12, Time=7, FB=9)",
       "category": "fx",
-      "description": "Short staccato note into JP-08 delay to match delay time, feedback decay, and wet level.",
+      "description": "Short staccato note into JP-08 delay (raw 0..15 CCs) to match delay time, feedback decay, and wet level.",
       "duration_s": 1.8,
       "setup_ccs": [
-        { "cc": 91, "val": 80, "name": "Delay Level = 80" },
-        { "cc": 82, "val": 50, "name": "Delay Time = 50" },
-        { "cc": 83, "val": 60, "name": "Delay Feedback = 60" }
+        { "cc": 91, "val": 12, "name": "Delay Level = 12/15" },
+        { "cc": 82, "val": 7,  "name": "Delay Time = 7/15" },
+        { "cc": 83, "val": 9,  "name": "Delay Feedback = 9/15" }
       ],
       "events": [
         { "type": "note", "t": 0.02, "dur": 0.12, "note": 60, "vel": 100 }
