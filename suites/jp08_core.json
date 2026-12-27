@@ -261,6 +261,107 @@
       "events": [
         { "type": "note", "t": 0.02, "dur": 0.12, "note": 60, "vel": 100 }
       ]
+    },
+    {
+      "id": "osc_noise_64_white",
+      "name": "Osc: VCO1 Noise 64' (White Color)",
+      "category": "oscillator",
+      "description": "Verifies note-independent JP-08 VCO-1 noise color at 64' (flat white).",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 19, "val": 0, "name": "VCO1 Range = 64' (0)" },
+        { "cc": 20, "val": 5, "name": "VCO1 Wave = NOISE (5)" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_noise_2_red",
+      "name": "Osc: VCO1 Noise 2' (Red/Brown Color)",
+      "category": "oscillator",
+      "description": "Verifies note-independent JP-08 VCO-1 noise color at 2' (deep low-pass).",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 19, "val": 5, "name": "VCO1 Range = 2' (5)" },
+        { "cc": 20, "val": 5, "name": "VCO1 Wave = NOISE (5)" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "osc_noise_sync_bypass",
+      "name": "Osc: VCO1 Noise + VCO2 Sync Bypass",
+      "category": "oscillator",
+      "description": "Verifies VCO-2 hard sync is inactive while VCO-1 is on NOISE (no subharmonic rumble).",
+      "duration_s": 1.0,
+      "analysis_window": [0.05, 0.65],
+      "setup_ccs": [
+        { "cc": 19, "val": 0, "name": "VCO1 Range = 64' (0)" },
+        { "cc": 20, "val": 5, "name": "VCO1 Wave = NOISE (5)" },
+        { "cc": 21, "val": 1, "name": "VCO2 Sync = ON (1)" },
+        { "cc": 25, "val": 64, "name": "Mix 50/50" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.70, "note": 48, "vel": 100 }
+      ]
+    },
+    {
+      "id": "lfo_noise_smooth_r0",
+      "name": "LFO: NOISE Smooth Rate=0 into -12 dB Resonant VCF",
+      "category": "modulation",
+      "description": "Guards against audio-rate LFO NOISE grit: JP-08 LFO NOISE is smooth ~25 Hz and scales with LFO RATE.",
+      "duration_s": 1.4,
+      "analysis_window": [0.10, 1.00],
+      "setup_ccs": [
+        { "cc": 12, "val": 5, "name": "LFO Wave = NOISE (5)" },
+        { "cc": 3,  "val": 0, "name": "LFO Rate = 0" },
+        { "cc": 27, "val": 1, "name": "Slope = -12 dB (1)" },
+        { "cc": 74, "val": 58, "name": "Cutoff = 58" },
+        { "cc": 71, "val": 65, "name": "Resonance = 65" },
+        { "cc": 30, "val": 52, "name": "VCF LFO Mod = 52" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 1.05, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "lfo_delay_rise",
+      "name": "LFO: Delay Time Quadratic Rise (CC9=48)",
+      "category": "modulation",
+      "description": "Verifies JP-08 LFO DELAY flat hold followed by quadratic fade-in to vibrato.",
+      "duration_s": 1.6,
+      "setup_ccs": [
+        { "cc": 12, "val": 0, "name": "LFO Wave = SINE (0)" },
+        { "cc": 3,  "val": 96, "name": "LFO Rate = 96" },
+        { "cc": 9,  "val": 48, "name": "LFO Delay = 48" },
+        { "cc": 13, "val": 24, "name": "VCO LFO Mod = 24" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 1.35, "note": 60, "vel": 100 }
+      ]
+    },
+    {
+      "id": "vcf_env1_low_sustain_toe",
+      "name": "VCF: ENV-1 Low-Sustain Diode Toe (S=25)",
+      "category": "envelope",
+      "description": "Verifies JP-08 VCF ENV-1 diode toe attenuation at low sustain levels.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        { "cc": 74, "val": 20, "name": "Cutoff = 20" },
+        { "cc": 71, "val": 20, "name": "Resonance = 20" },
+        { "cc": 29, "val": 1,  "name": "VCF Env Src = ENV-1 (1)" },
+        { "cc": 28, "val": 95, "name": "VCF Env Mod = 95" },
+        { "cc": 47, "val": 0,  "name": "ENV1 Attack = 0" },
+        { "cc": 52, "val": 40, "name": "ENV1 Decay = 40" },
+        { "cc": 53, "val": 25, "name": "ENV1 Sustain = 25" }
+      ],
+      "events": [
+        { "type": "note", "t": 0.02, "dur": 0.90, "note": 48, "vel": 100 }
+      ]
     }
   ]
 }

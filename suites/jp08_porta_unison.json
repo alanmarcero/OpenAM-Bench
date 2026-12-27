@@ -1533,6 +1533,93 @@
       ]
     },
     {
+      "id": "uni_split_chord",
+      "name": "Unison: Dynamic Voice-Split Chord (C3 -> G3 -> Triad)",
+      "category": "unison",
+      "description": "Custom CC JP-08 UNISON dynamic voice-splitting across 1, 2, and 3 simultaneous keys (4 -> 2+2 -> 2+1+1).",
+      "use_init_ccs": true,
+      "setup_ccs": [
+        {
+          "cc": 86,
+          "val": 3,
+          "name": "Assign = UNISON (3)"
+        },
+        {
+          "cc": 74,
+          "val": 90,
+          "name": "Cutoff 90"
+        },
+        {
+          "cc": 72,
+          "val": 24,
+          "name": "ENV2 Release 24"
+        }
+      ],
+      "duration_s": 2.15,
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.02,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.38,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.44,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 0.84,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.98,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.48,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
       "id": "uni_porta_on_t56",
       "name": "Unison + Porta: ON Time=56 Legato (C3->C5->C3)",
       "category": "portamento",

@@ -33,20 +33,27 @@ def _apply_vst_param_value(plugin: Any, param_name: str, value: Any) -> None:
     if param_name not in plugin.parameters:
         raise KeyError(f"VST3 parameter {param_name!r} not found in plugin (available: {list(plugin.parameters)[:12]}...)")
     param = plugin.parameters[param_name]
-    if isinstance(value, str) or isinstance(value, bool):
+    lo, hi, _ = param.range
+    valid_values = tuple(getattr(param, "valid_values", ()) or ())
+    if isinstance(value, bool):
         setattr(plugin, param_name, value)
-    elif isinstance(value, (int, float)):
-        # If range is present and value is outside 0..1 or param has discrete numeric valid_values, set via attribute or raw_value
-        lo, hi, _ = param.range
-        if lo is not None and hi is not None:
-            if value < 0.0 or value > 1.0 or (hi > 1.0 and isinstance(value, int)):
-                setattr(plugin, param_name, value)
-            else:
-                param.raw_value = float(value)
-        else:
-            param.raw_value = float(value)
-    else:
+        return
+    if isinstance(value, str):
+        if valid_values and value not in valid_values:
+            raise ValueError(f"Invalid choice {value!r} for {param_name!r}; expected one of {valid_values[:8]}")
         setattr(plugin, param_name, value)
+        return
+    # Guard against passing an int (e.g. 1 instead of '1 CT') or out-of-range float to a string-choice param;
+    # normalized floats in [0.0, 1.0] (e.g. tune=0.5) remain valid raw_value assignments.
+    if lo is None and hi is None and valid_values and (isinstance(value, int) or value < 0.0 or value > 1.0):
+        raise ValueError(f"Parameter {param_name!r} requires a choice string (e.g. {valid_values[0]!r}), got {value!r}")
+    if isinstance(value, (int, float)):
+        if lo is not None and hi is not None and (value < 0.0 or value > 1.0 or (hi > 1.0 and isinstance(value, int))):
+            setattr(plugin, param_name, value)
+            return
+        param.raw_value = float(value)
+        return
+    setattr(plugin, param_name, value)
 
 
 def _apply_cc_as_vst_param(plugin: Any, mapping: CcParamMap, cc_val: int) -> None:

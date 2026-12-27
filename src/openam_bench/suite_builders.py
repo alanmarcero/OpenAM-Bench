@@ -907,6 +907,17 @@ def build_jp08_porta_unison_suite() -> dict[str, Any]:
         "events": [{"type": "note", "t": 0.02, "note": 48, "vel": 100, "dur": 1.50}],
     })
 
+    cases.append({
+        "id": "uni_split_chord",
+        "name": "Unison: Dynamic Voice-Split Chord (C3 -> G3 -> Triad)",
+        "category": "unison",
+        "description": "Custom CC JP-08 UNISON dynamic voice-splitting across 1, 2, and 3 simultaneous keys (4 -> 2+2 -> 2+1+1).",
+        "use_init_ccs": True,
+        "setup_ccs": uni + [_cc(74, 90, "Cutoff 90"), _cc(72, 24, "ENV2 Release 24")],
+        "duration_s": 2.15,
+        "events": _standard_preset_phrase(),
+    })
+
     evs, dur = legato_jump(48, 72, t_anchor=0.28, t_hold2=1.20, return_to_n1=True, t_hold3=1.00)
     cases.append({
         "id": "uni_porta_on_t56",

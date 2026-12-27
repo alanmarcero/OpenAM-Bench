@@ -7,7 +7,7 @@ import pytest
 import soundfile as sf
 
 from openam_bench.schema import load_profile, load_suite
-from openam_bench.vst_render import render_suite
+from openam_bench.vst_render import _apply_vst_param_value, render_suite
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -63,3 +63,28 @@ def test_vst3_render_and_filter_response(
     c_early = _spectral_centroid(sweep_wav, t0=0.10, t1=0.35)
     c_late = _spectral_centroid(sweep_wav, t0=1.00, t1=1.30)
     assert c_late > c_early * 1.5, f"{pid}: sweep did not brighten (early={c_early:.1f} Hz, late={c_late:.1f} Hz)"
+
+
+def test_apply_vst_param_value_rejects_numeric_on_string_choice() -> None:
+    class _FakeChoiceParam:
+        range = (None, None, None)
+        valid_values = ("0 CT", "1 CT", "2 CT")
+        raw_value = 0.0
+
+    class _FakePlugin:
+        def __init__(self) -> None:
+            self.parameters = {"unison_detune": _FakeChoiceParam()}
+            self.unison_detune = "0 CT"
+
+    plugin = _FakePlugin()
+    _apply_vst_param_value(plugin, "unison_detune", "1 CT")
+    assert plugin.unison_detune == "1 CT"
+
+    _apply_vst_param_value(plugin, "unison_detune", 0.5)
+    assert plugin.parameters["unison_detune"].raw_value == 0.5
+
+    with pytest.raises(ValueError, match="requires a choice string"):
+        _apply_vst_param_value(plugin, "unison_detune", 1)
+
+    with pytest.raises(ValueError, match="Invalid choice"):
+        _apply_vst_param_value(plugin, "unison_detune", "99 CT")

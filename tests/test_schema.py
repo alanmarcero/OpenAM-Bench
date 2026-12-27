@@ -45,3 +45,11 @@ def test_profile_vst_params_exist_in_local_plugin(pid: str) -> None:
 
     for cc, mapping in profile.cc_to_vst_param.items():
         assert mapping.param in available, f"{pid}: CC {cc} maps to missing param {mapping.param!r}"
+
+    # Prevent stale saved plugin session state from leaking global unison/voice/chorus settings into renders.
+    mapped_params = {m.param for m in profile.cc_to_vst_param.values()} | set(profile.vst_init_params.keys())
+    required_global = [
+        p for p in available
+        if (p.startswith("unison_") or p in ("voices", "chorus", "key_mode")) and p not in mapped_params
+    ]
+    assert not required_global, f"{pid}: unpinned global VST3 params risk saved-state leaks: {required_global}"

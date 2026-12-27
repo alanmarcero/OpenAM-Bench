@@ -387,6 +387,15 @@ def _build_hints(
         hints.append(f"5–15 kHz air band differs by {band_diff['air']:+.1f} dB (check DAC/output LPF or anti-aliasing).")
     if abs(band_diff.get("sub", 0.0)) >= 3.5:
         hints.append(f"30–120 Hz sub band differs by {band_diff['sub']:+.1f} dB (check HPF, resonance bass drop, or sub-osc level).")
+    if (
+        abs(level_diff_db) >= 2.0
+        and abs(band_diff.get("sub", 0.0)) >= 4.0
+        and abs(band_diff.get("mid", 0.0)) < 1.5
+        and abs(band_diff.get("high_mid", 0.0)) < 1.5
+    ):
+        hints.append(
+            "Fundamental/sub diverges while mid/high bands match — likely single-take dual-VCO phase cancellation; verify with multi-take average or single-VCO isolation."
+        )
     if not mono_hardware and abs(stereo_width_diff_db) >= 4.0:
         hints.append(f"Stereo width differs by {stereo_width_diff_db:+.1f} dB (check chorus/delay/unison stereo spread).")
     if not hints:

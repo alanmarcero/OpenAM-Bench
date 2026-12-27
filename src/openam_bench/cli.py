@@ -7,6 +7,7 @@ import json
 import sys
 from pathlib import Path
 
+from .ab_reel import build_ab_reel
 from .diagnostics import diagnose_session, summarize_preset_bank
 from .hw_capture import capture_suite, level_check, list_audio_inputs
 from .midi_io import list_midi_outputs
@@ -75,8 +76,10 @@ def cmd_level_check(args: argparse.Namespace) -> int:
     print(f"  Noise floor: {stats['noise_floor_dbfs']:6.1f} dBFS")
     if stats["clipped"]:
         print("  WARNING: Signal clipped! Lower your interface preamp gain.")
-    elif stats["peak_dbfs"] < -30.0:
+    if not stats["clipped"] and stats["peak_dbfs"] < -30.0:
         print("  WARNING: Signal very quiet or silent. Check MIDI channel, port, and audio cable/channels.")
+    if stats["noise_floor_dbfs"] > -80.0:
+        print("  WARNING: Elevated idle noise floor (> -80 dBFS). Check hidden synth chorus and Windows 'Listen to this device'.")
     return 0
 
 
@@ -183,6 +186,33 @@ def cmd_preset_summary(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_ab_reel(args: argparse.Namespace) -> int:
+    profile = load_profile(_resolve_profile_path(args.profile))
+    suite = load_suite(_resolve_suite_path(args.suite, profile.id), default_channel=profile.midi_channel)
+    session = args.session or str(REPO_ROOT / "sessions" / f"{profile.id}_{suite.id}")
+    res = build_ab_reel(
+        profile=profile,
+        suite=suite,
+        session_dir=session,
+        out_dir=args.out_dir,
+        case_ids=_parse_case_list(args.cases),
+        target_rms_dbfs=args.target_rms,
+        peak_ceiling_dbfs=args.peak_ceiling,
+        cues_dir=args.cues_dir,
+        encode_mp3=args.mp3,
+        ffmpeg_path=args.ffmpeg,
+    )
+    print(
+        f"A/B reel complete ({res['cases_included']} cases, {res['duration_s']:.1f} s, "
+        f"peak {res['overall_peak_dbfs']:.2f} dBFS, max |ΔRMS| {res['max_delta_rms_db']:.4f} dB)\n"
+        f"  WAV       : {res['wav_path']}\n"
+        f"  Tracklist : {res['tracklist_path']}"
+    )
+    if res["mp3_path"]:
+        print(f"  MP3       : {res['mp3_path']}")
+    return 0
+
+
 def cmd_build_suites(args: argparse.Namespace) -> int:
     written = write_suites(
         profile_selector=args.profile,
@@ -269,6 +299,16 @@ def build_parser() -> argparse.ArgumentParser:
     p_psum.add_argument("--session", default=None, help="Override session directory.")
     p_psum.add_argument("--meta", default=None, help="Override preset metadata JSON path.")
     p_psum.set_defaults(func=cmd_preset_summary)
+
+    p_ab = sub.add_parser("ab-reel", help="Build a level-normalized 1:1 Hardware vs Plugin A/B WAV/MP3 reel.")
+    add_common_suite_args(p_ab)
+    p_ab.add_argument("--out-dir", default=None, help="Output directory (default: <session>/ab_comparison).")
+    p_ab.add_argument("--target-rms", type=float, default=-18.0, help="Target integrated RMS in dBFS (default: -18.0).")
+    p_ab.add_argument("--peak-ceiling", type=float, default=-1.0, help="Symmetric peak ceiling in dBFS (default: -1.0).")
+    p_ab.add_argument("--cues-dir", default=None, help="Optional folder of spoken WAV cues (intro.wav, plugin.wav, <case_id>.wav).")
+    p_ab.add_argument("--mp3", action="store_true", help="Also encode a 320 kbps chaptered MP3 via ffmpeg.")
+    p_ab.add_argument("--ffmpeg", default=None, help="Optional path to ffmpeg executable.")
+    p_ab.set_defaults(func=cmd_ab_reel)
 
     p_bld = sub.add_parser("build-suites", help="Generate reproducible Portamento/Unison and Preset-Bank suites for sh01a, nl3, jp08.")
     p_bld.add_argument("--profile", default="all", choices=[*SUPPORTED_PROFILES, "all"], help="Target synth profile or 'all'.")

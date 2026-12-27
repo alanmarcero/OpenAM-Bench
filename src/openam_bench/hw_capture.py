@@ -275,6 +275,8 @@ def capture_suite(
             warn = " [CLIPPED!]" if stats["clipped"] else ""
             if stats["peak"] < 0.005:
                 warn += " [VERY QUIET / SILENT!]"
+            if stats["noise_floor_dbfs"] > -80.0:
+                warn += " [HIGH NOISE FLOOR — check hidden chorus / Windows Listen loopback]"
             if stats["input_overflows"] > 0:
                 warn += f" [OVERFLOW x{stats['input_overflows']}]"
             print(f"peak={stats['peak_dbfs']:6.1f} dBFS, noise={stats['noise_floor_dbfs']:6.1f} dBFS{warn}")

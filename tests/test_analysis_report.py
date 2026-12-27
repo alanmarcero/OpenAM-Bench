@@ -6,6 +6,8 @@ import numpy as np
 import soundfile as sf
 from scipy import signal
 
+from openam_bench.ab_reel import build_ab_reel
+from openam_bench.audio_analysis import _build_hints
 from openam_bench.report import compare_session
 from openam_bench.schema import load_profile, load_suite
 
@@ -99,3 +101,30 @@ def test_compare_session_aligns_calibrates_and_ranks_mismatches(tmp_path: Path) 
     assert (tmp_path / "report" / "report.md").exists()
     assert (tmp_path / "report" / "plots" / "overview.png").exists()
     assert (tmp_path / "report" / "plots" / "vcf_cutoff_mid_cc80.png").exists()
+
+    # Level-normalized 1:1 A/B reel matches HW/VSTi RMS symmetrically without clipping
+    reel = build_ab_reel(
+        profile=profile,
+        suite=suite,
+        session_dir=tmp_path,
+        case_ids=["vcf_cutoff_mid_cc80", "osc_saw_c2_bass"],
+    )
+    assert reel["cases_included"] == 2
+    assert reel["max_delta_rms_db"] < 0.01
+    assert reel["overall_peak_dbfs"] <= -0.95
+    assert Path(reel["wav_path"]).exists()
+    assert Path(reel["tracklist_path"]).exists()
+
+
+def test_build_hints_flags_dual_vco_phase_cancellation() -> None:
+    hints = _build_hints(
+        level_diff_db=4.2,
+        env_rmse_db=2.0,
+        env_corr=0.96,
+        centroid_diff_oct=-0.20,
+        f0_diff_cents=0.5,
+        band_diff={"sub": 7.5, "low": -0.5, "mid": 0.2, "high_mid": 0.1, "air": 0.0},
+        stereo_width_diff_db=0.0,
+        mono_hardware=True,
+    )
+    assert any("dual-VCO phase cancellation" in h for h in hints)
