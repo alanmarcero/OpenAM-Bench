@@ -1,0 +1,1618 @@
+{
+  "profile_id": "nl3",
+  "suite_id": "nl3_bank2_nl2_all128",
+  "source_syx": "C:\\Users\\Alan\\Development\\OpenAM-NL3\\presets\\Alan_M_NL2_for_NL3.syx",
+  "num_presets": 128,
+  "presets": [
+    {
+      "program_0based": 0,
+      "preset_number": 1,
+      "bank": 2,
+      "case_id": "b2_p001_ba_bass_1",
+      "name": "BA Bass 1",
+      "tags": [
+        "sync_or_op_fm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 1,
+      "preset_number": 2,
+      "bank": 2,
+      "case_id": "b2_p002_ba_bass_2",
+      "name": "BA Bass 2",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 2,
+      "preset_number": 3,
+      "bank": 2,
+      "case_id": "b2_p003_ba_bass_3",
+      "name": "BA Bass 3",
+      "tags": [
+        "legato",
+        "flt_br_notch",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 3,
+      "preset_number": 4,
+      "bank": 2,
+      "case_id": "b2_p004_ba_bass_4",
+      "name": "BA Bass 4",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_rm",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 4,
+      "preset_number": 5,
+      "bank": 2,
+      "case_id": "b2_p005_ba_bass_5",
+      "name": "BA Bass 5",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_br_notch",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 5,
+      "preset_number": 6,
+      "bank": 2,
+      "case_id": "b2_p006_ba_bass_6",
+      "name": "BA Bass 6",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 6,
+      "preset_number": 7,
+      "bank": 2,
+      "case_id": "b2_p007_ba_bass_7",
+      "name": "BA Bass 7",
+      "tags": [
+        "mono",
+        "sync_or_op_fm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 7,
+      "preset_number": 8,
+      "bank": 2,
+      "case_id": "b2_p008_ba_bass_8",
+      "name": "BA Bass 8",
+      "tags": [
+        "sync_or_op_fm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 8,
+      "preset_number": 9,
+      "bank": 2,
+      "case_id": "b2_p009_ba_bass_9",
+      "name": "BA Bass 9",
+      "tags": [
+        "mono",
+        "sync_or_op_fm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 9,
+      "preset_number": 10,
+      "bank": 2,
+      "case_id": "b2_p010_ba_bass_10",
+      "name": "BA Bass 10",
+      "tags": [
+        "legato",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 10,
+      "preset_number": 11,
+      "bank": 2,
+      "case_id": "b2_p011_ba_bass_11",
+      "name": "BA Bass 11",
+      "tags": [
+        "mono",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 11,
+      "preset_number": 12,
+      "bank": 2,
+      "case_id": "b2_p012_ba_bass_12",
+      "name": "BA Bass 12",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_rm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 12,
+      "preset_number": 13,
+      "bank": 2,
+      "case_id": "b2_p013_ba_bass_13",
+      "name": "BA Bass 13",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 13,
+      "preset_number": 14,
+      "bank": 2,
+      "case_id": "b2_p014_ba_bass_14",
+      "name": "BA Bass 14",
+      "tags": [
+        "mono",
+        "legato",
+        "glide",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 14,
+      "preset_number": 15,
+      "bank": 2,
+      "case_id": "b2_p015_ba_bass_15",
+      "name": "BA Bass 15",
+      "tags": [
+        "mono",
+        "glide",
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 15,
+      "preset_number": 16,
+      "bank": 2,
+      "case_id": "b2_p016_ba_bass_16",
+      "name": "BA Bass 16",
+      "tags": [
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 16,
+      "preset_number": 17,
+      "bank": 2,
+      "case_id": "b2_p017_ba_bass_17",
+      "name": "BA Bass 17",
+      "tags": [
+        "mono",
+        "sync_or_op_fm",
+        "oscmod_rm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 17,
+      "preset_number": 18,
+      "bank": 2,
+      "case_id": "b2_p018_ba_bass_18",
+      "name": "BA Bass 18",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 18,
+      "preset_number": 19,
+      "bank": 2,
+      "case_id": "b2_p019_ba_bass_19",
+      "name": "BA Bass 19",
+      "tags": [
+        "mono",
+        "oscmod_dist",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 19,
+      "preset_number": 20,
+      "bank": 2,
+      "case_id": "b2_p020_ba_bass_20",
+      "name": "BA Bass 20",
+      "tags": [
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "oscmod_rm",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 20,
+      "preset_number": 21,
+      "bank": 2,
+      "case_id": "b2_p021_ba_bass_21",
+      "name": "BA Bass 21",
+      "tags": [
+        "legato",
+        "sync_or_op_fm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 21,
+      "preset_number": 22,
+      "bank": 2,
+      "case_id": "b2_p022_ba_bass_22",
+      "name": "BA Bass 22",
+      "tags": [
+        "mono",
+        "legato",
+        "sync_or_op_fm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 22,
+      "preset_number": 23,
+      "bank": 2,
+      "case_id": "b2_p023_ba_bass_23",
+      "name": "BA Bass 23",
+      "tags": [
+        "mono",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 23,
+      "preset_number": 24,
+      "bank": 2,
+      "case_id": "b2_p024_ba_bass_24",
+      "name": "BA Bass 24",
+      "tags": [
+        "mono",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 24,
+      "preset_number": 25,
+      "bank": 2,
+      "case_id": "b2_p025_ba_bass_25",
+      "name": "BA Bass 25",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 25,
+      "preset_number": 26,
+      "bank": 2,
+      "case_id": "b2_p026_ld_lead_1",
+      "name": "LD Lead 1",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 26,
+      "preset_number": 27,
+      "bank": 2,
+      "case_id": "b2_p027_ld_lead_2",
+      "name": "LD Lead 2",
+      "tags": [
+        "glide",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 27,
+      "preset_number": 28,
+      "bank": 2,
+      "case_id": "b2_p028_ld_lead_3",
+      "name": "LD Lead 3",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 28,
+      "preset_number": 29,
+      "bank": 2,
+      "case_id": "b2_p029_ld_lead_4",
+      "name": "LD Lead 4",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 29,
+      "preset_number": 30,
+      "bank": 2,
+      "case_id": "b2_p030_ld_lead_5",
+      "name": "LD Lead 5",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 30,
+      "preset_number": 31,
+      "bank": 2,
+      "case_id": "b2_p031_ld_lead_6",
+      "name": "LD Lead 6",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 31,
+      "preset_number": 32,
+      "bank": 2,
+      "case_id": "b2_p032_ld_lead_7",
+      "name": "LD Lead 7",
+      "tags": [
+        "sync_or_op_fm",
+        "flt_bp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 32,
+      "preset_number": 33,
+      "bank": 2,
+      "case_id": "b2_p033_ld_lead_8",
+      "name": "LD Lead 8",
+      "tags": [
+        "sync_or_op_fm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 33,
+      "preset_number": 34,
+      "bank": 2,
+      "case_id": "b2_p034_ld_lead_9",
+      "name": "LD Lead 9",
+      "tags": [
+        "mono",
+        "flt_br_notch",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 34,
+      "preset_number": 35,
+      "bank": 2,
+      "case_id": "b2_p035_ld_lead_10",
+      "name": "LD Lead 10",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 35,
+      "preset_number": 36,
+      "bank": 2,
+      "case_id": "b2_p036_ld_lead_11",
+      "name": "LD Lead 11",
+      "tags": [
+        "oscmod_lfm",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 36,
+      "preset_number": 37,
+      "bank": 2,
+      "case_id": "b2_p037_ld_lead_12",
+      "name": "LD Lead 12",
+      "tags": [
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 37,
+      "preset_number": 38,
+      "bank": 2,
+      "case_id": "b2_p038_ld_lead_13",
+      "name": "LD Lead 13",
+      "tags": [
+        "mono",
+        "glide",
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 38,
+      "preset_number": 39,
+      "bank": 2,
+      "case_id": "b2_p039_ld_lead_14",
+      "name": "LD Lead 14",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 39,
+      "preset_number": 40,
+      "bank": 2,
+      "case_id": "b2_p040_ld_lead_15",
+      "name": "LD Lead 15",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_rm",
+        "flt_bp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 40,
+      "preset_number": 41,
+      "bank": 2,
+      "case_id": "b2_p041_ld_lead_16",
+      "name": "LD Lead 16",
+      "tags": [
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 41,
+      "preset_number": 42,
+      "bank": 2,
+      "case_id": "b2_p042_ld_lead_17",
+      "name": "LD Lead 17",
+      "tags": [
+        "oscmod_rm",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 42,
+      "preset_number": 43,
+      "bank": 2,
+      "case_id": "b2_p043_ld_lead_18",
+      "name": "LD Lead 18",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 43,
+      "preset_number": 44,
+      "bank": 2,
+      "case_id": "b2_p044_ld_lead_19",
+      "name": "LD Lead 19",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 44,
+      "preset_number": 45,
+      "bank": 2,
+      "case_id": "b2_p045_ld_lead_20",
+      "name": "LD Lead 20",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 45,
+      "preset_number": 46,
+      "bank": 2,
+      "case_id": "b2_p046_ld_lead_21",
+      "name": "LD Lead 21",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 46,
+      "preset_number": 47,
+      "bank": 2,
+      "case_id": "b2_p047_ld_lead_22",
+      "name": "LD Lead 22",
+      "tags": [
+        "oscmod_rm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 47,
+      "preset_number": 48,
+      "bank": 2,
+      "case_id": "b2_p048_ld_lead_23",
+      "name": "LD Lead 23",
+      "tags": [
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 48,
+      "preset_number": 49,
+      "bank": 2,
+      "case_id": "b2_p049_ld_lead_24",
+      "name": "LD Lead 24",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 49,
+      "preset_number": 50,
+      "bank": 2,
+      "case_id": "b2_p050_ld_lead_25",
+      "name": "LD Lead 25",
+      "tags": [
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 50,
+      "preset_number": 51,
+      "bank": 2,
+      "case_id": "b2_p051_ld_lead_26",
+      "name": "LD Lead 26",
+      "tags": [
+        "mono",
+        "legato",
+        "glide",
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 51,
+      "preset_number": 52,
+      "bank": 2,
+      "case_id": "b2_p052_ld_lead_27",
+      "name": "LD Lead 27",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 52,
+      "preset_number": 53,
+      "bank": 2,
+      "case_id": "b2_p053_ld_lead_28",
+      "name": "LD Lead 28",
+      "tags": [
+        "mono",
+        "legato",
+        "glide",
+        "oscmod_rm",
+        "flt_dist_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 53,
+      "preset_number": 54,
+      "bank": 2,
+      "case_id": "b2_p054_ld_lead_29",
+      "name": "LD Lead 29",
+      "tags": [
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 54,
+      "preset_number": 55,
+      "bank": 2,
+      "case_id": "b2_p055_ld_lead_30",
+      "name": "LD Lead 30",
+      "tags": [
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 55,
+      "preset_number": 56,
+      "bank": 2,
+      "case_id": "b2_p056_ld_lead_31",
+      "name": "LD Lead 31",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 56,
+      "preset_number": 57,
+      "bank": 2,
+      "case_id": "b2_p057_ld_lead_32",
+      "name": "LD Lead 32",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 57,
+      "preset_number": 58,
+      "bank": 2,
+      "case_id": "b2_p058_ld_lead_33",
+      "name": "LD Lead 33",
+      "tags": [
+        "oscmod_rm",
+        "flt_dist_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 58,
+      "preset_number": 59,
+      "bank": 2,
+      "case_id": "b2_p059_ld_lead_34",
+      "name": "LD Lead 34",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 59,
+      "preset_number": 60,
+      "bank": 2,
+      "case_id": "b2_p060_ld_lead_35",
+      "name": "LD Lead 35",
+      "tags": [
+        "oscmod_lfm",
+        "flt_bp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 60,
+      "preset_number": 61,
+      "bank": 2,
+      "case_id": "b2_p061_ld_lead_36",
+      "name": "LD Lead 36",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 61,
+      "preset_number": 62,
+      "bank": 2,
+      "case_id": "b2_p062_ld_lead_37",
+      "name": "LD Lead 37",
+      "tags": [
+        "sync_or_op_fm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 62,
+      "preset_number": 63,
+      "bank": 2,
+      "case_id": "b2_p063_ld_lead_38",
+      "name": "LD Lead 38",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 63,
+      "preset_number": 64,
+      "bank": 2,
+      "case_id": "b2_p064_ld_lead_39",
+      "name": "LD Lead 39",
+      "tags": [
+        "mono",
+        "sync_or_op_fm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 64,
+      "preset_number": 65,
+      "bank": 2,
+      "case_id": "b2_p065_ld_lead_40",
+      "name": "LD Lead 40",
+      "tags": [
+        "mono",
+        "glide",
+        "oscmod_rm",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 65,
+      "preset_number": 66,
+      "bank": 2,
+      "case_id": "b2_p066_ld_lead_41",
+      "name": "LD Lead 41",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 66,
+      "preset_number": 67,
+      "bank": 2,
+      "case_id": "b2_p067_ld_lead_42",
+      "name": "LD Lead 42",
+      "tags": [
+        "mono",
+        "glide",
+        "oscmod_lfm",
+        "flt_dist_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 67,
+      "preset_number": 68,
+      "bank": 2,
+      "case_id": "b2_p068_ld_lead_43",
+      "name": "LD Lead 43",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 68,
+      "preset_number": 69,
+      "bank": 2,
+      "case_id": "b2_p069_ld_lead_44",
+      "name": "LD Lead 44",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 69,
+      "preset_number": 70,
+      "bank": 2,
+      "case_id": "b2_p070_ld_lead_45",
+      "name": "LD Lead 45",
+      "tags": [
+        "sync_or_op_fm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 70,
+      "preset_number": 71,
+      "bank": 2,
+      "case_id": "b2_p071_ld_lead_46",
+      "name": "LD lead 46",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 71,
+      "preset_number": 72,
+      "bank": 2,
+      "case_id": "b2_p072_ld_lead_47",
+      "name": "LD Lead 47",
+      "tags": [
+        "oscmod_lfm",
+        "flt_dist_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 72,
+      "preset_number": 73,
+      "bank": 2,
+      "case_id": "b2_p073_ld_lead_48",
+      "name": "LD Lead 48",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 73,
+      "preset_number": 74,
+      "bank": 2,
+      "case_id": "b2_p074_ld_lead_49",
+      "name": "LD Lead 49",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 74,
+      "preset_number": 75,
+      "bank": 2,
+      "case_id": "b2_p075_pd_pad_1",
+      "name": "PD Pad 1",
+      "tags": [
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 75,
+      "preset_number": 76,
+      "bank": 2,
+      "case_id": "b2_p076_pd_pad_2",
+      "name": "PD Pad 2",
+      "tags": [
+        "oscmod_lfm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 76,
+      "preset_number": 77,
+      "bank": 2,
+      "case_id": "b2_p077_pd_pad_3",
+      "name": "PD Pad 3",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 77,
+      "preset_number": 78,
+      "bank": 2,
+      "case_id": "b2_p078_pd_pad_4",
+      "name": "PD Pad 4",
+      "tags": [
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 78,
+      "preset_number": 79,
+      "bank": 2,
+      "case_id": "b2_p079_pd_pad_5",
+      "name": "PD Pad 5",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 79,
+      "preset_number": 80,
+      "bank": 2,
+      "case_id": "b2_p080_pd_pad_6",
+      "name": "PD Pad 6",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 80,
+      "preset_number": 81,
+      "bank": 2,
+      "case_id": "b2_p081_pd_pad_7",
+      "name": "PD Pad 7",
+      "tags": [
+        "oscmod_rm",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 81,
+      "preset_number": 82,
+      "bank": 2,
+      "case_id": "b2_p082_pd_pad_8",
+      "name": "PD Pad 8",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 82,
+      "preset_number": 83,
+      "bank": 2,
+      "case_id": "b2_p083_pd_pad_9",
+      "name": "PD Pad 9",
+      "tags": [
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 83,
+      "preset_number": 84,
+      "bank": 2,
+      "case_id": "b2_p084_pd_pad_10",
+      "name": "PD Pad 10",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 84,
+      "preset_number": 85,
+      "bank": 2,
+      "case_id": "b2_p085_pd_pad_11",
+      "name": "PD Pad 11",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 85,
+      "preset_number": 86,
+      "bank": 2,
+      "case_id": "b2_p086_pd_pad_12",
+      "name": "PD Pad 12",
+      "tags": [
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 86,
+      "preset_number": 87,
+      "bank": 2,
+      "case_id": "b2_p087_pd_pad_13",
+      "name": "PD Pad 13",
+      "tags": [
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 87,
+      "preset_number": 88,
+      "bank": 2,
+      "case_id": "b2_p088_pd_pad_14",
+      "name": "PD Pad 14",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 88,
+      "preset_number": 89,
+      "bank": 2,
+      "case_id": "b2_p089_pd_pad_15",
+      "name": "PD Pad 15",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 89,
+      "preset_number": 90,
+      "bank": 2,
+      "case_id": "b2_p090_plk_pluck_1",
+      "name": "PLK Pluck 1",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 90,
+      "preset_number": 91,
+      "bank": 2,
+      "case_id": "b2_p091_plk_pluck_2",
+      "name": "PLK Pluck 2",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 91,
+      "preset_number": 92,
+      "bank": 2,
+      "case_id": "b2_p092_plk_pluck_3",
+      "name": "PLK Pluck 3",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 92,
+      "preset_number": 93,
+      "bank": 2,
+      "case_id": "b2_p093_plk_pluck_4",
+      "name": "PLK Pluck 4",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 93,
+      "preset_number": 94,
+      "bank": 2,
+      "case_id": "b2_p094_plk_pluck_5",
+      "name": "PLK Pluck 5",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 94,
+      "preset_number": 95,
+      "bank": 2,
+      "case_id": "b2_p095_plk_pluck_6",
+      "name": "PLK Pluck 6",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 95,
+      "preset_number": 96,
+      "bank": 2,
+      "case_id": "b2_p096_plk_pluck_7",
+      "name": "PLK Pluck 7",
+      "tags": [
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 96,
+      "preset_number": 97,
+      "bank": 2,
+      "case_id": "b2_p097_plk_pluck_8",
+      "name": "PLK Pluck 8",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 97,
+      "preset_number": 98,
+      "bank": 2,
+      "case_id": "b2_p098_plk_pluck_9",
+      "name": "PLK Pluck 9",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 98,
+      "preset_number": 99,
+      "bank": 2,
+      "case_id": "b2_p099_plk_pluck_10",
+      "name": "PLK Pluck 10",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 99,
+      "preset_number": 100,
+      "bank": 2,
+      "case_id": "b2_p100_plk_pluck_11",
+      "name": "PLK Pluck 11",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 100,
+      "preset_number": 101,
+      "bank": 2,
+      "case_id": "b2_p101_plk_pluck_12",
+      "name": "PLK Pluck 12",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 101,
+      "preset_number": 102,
+      "bank": 2,
+      "case_id": "b2_p102_plk_pluck_13",
+      "name": "PLK Pluck 13",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 102,
+      "preset_number": 103,
+      "bank": 2,
+      "case_id": "b2_p103_plk_pluck_14",
+      "name": "PLK Pluck 14",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 103,
+      "preset_number": 104,
+      "bank": 2,
+      "case_id": "b2_p104_plk_pluck_15",
+      "name": "PLK Pluck 15",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 104,
+      "preset_number": 105,
+      "bank": 2,
+      "case_id": "b2_p105_plk_pluck_16",
+      "name": "PLK Pluck 16",
+      "tags": [
+        "oscmod_rm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 105,
+      "preset_number": 106,
+      "bank": 2,
+      "case_id": "b2_p106_plk_pluck_17",
+      "name": "PLK Pluck 17",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 106,
+      "preset_number": 107,
+      "bank": 2,
+      "case_id": "b2_p107_plk_pluck_18",
+      "name": "PLK Pluck 18",
+      "tags": [
+        "oscmod_rm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 107,
+      "preset_number": 108,
+      "bank": 2,
+      "case_id": "b2_p108_plk_pluck_19",
+      "name": "PLK Pluck 19",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 108,
+      "preset_number": 109,
+      "bank": 2,
+      "case_id": "b2_p109_plk_pluck_20",
+      "name": "PLK Pluck 20",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 109,
+      "preset_number": 110,
+      "bank": 2,
+      "case_id": "b2_p110_plk_pluck_21",
+      "name": "PLK Pluck 21",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 110,
+      "preset_number": 111,
+      "bank": 2,
+      "case_id": "b2_p111_plk_pluck_22",
+      "name": "PLK Pluck 22",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 111,
+      "preset_number": 112,
+      "bank": 2,
+      "case_id": "b2_p112_plk_pluck_23",
+      "name": "PLK Pluck 23",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 112,
+      "preset_number": 113,
+      "bank": 2,
+      "case_id": "b2_p113_plk_pluck_24",
+      "name": "PLK Pluck 24",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 113,
+      "preset_number": 114,
+      "bank": 2,
+      "case_id": "b2_p114_plk_pluck_25",
+      "name": "PLK Pluck 25",
+      "tags": [
+        "oscmod_dist",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 114,
+      "preset_number": 115,
+      "bank": 2,
+      "case_id": "b2_p115_plk_pluck_26",
+      "name": "PLK Pluck 26",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 115,
+      "preset_number": 116,
+      "bank": 2,
+      "case_id": "b2_p116_plk_pluck_27",
+      "name": "PLK Pluck 27",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 116,
+      "preset_number": 117,
+      "bank": 2,
+      "case_id": "b2_p117_plk_pluck_28",
+      "name": "PLK Pluck 28",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 117,
+      "preset_number": 118,
+      "bank": 2,
+      "case_id": "b2_p118_plk_pluck_29",
+      "name": "PLK Pluck 29",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 118,
+      "preset_number": 119,
+      "bank": 2,
+      "case_id": "b2_p119_plk_pluck_30",
+      "name": "PLK Pluck 30",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 119,
+      "preset_number": 120,
+      "bank": 2,
+      "case_id": "b2_p120_plk_pluck_31",
+      "name": "PLK Pluck 31",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 120,
+      "preset_number": 121,
+      "bank": 2,
+      "case_id": "b2_p121_plk_pluck_32",
+      "name": "PLK Pluck 32",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 121,
+      "preset_number": 122,
+      "bank": 2,
+      "case_id": "b2_p122_plk_pluck_33",
+      "name": "PLK Pluck 33",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 122,
+      "preset_number": 123,
+      "bank": 2,
+      "case_id": "b2_p123_plk_pluck_34",
+      "name": "PLK Pluck 34",
+      "tags": [
+        "flt_hp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 123,
+      "preset_number": 124,
+      "bank": 2,
+      "case_id": "b2_p124_plk_pluck_35",
+      "name": "PLK Pluck 35",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 124,
+      "preset_number": 125,
+      "bank": 2,
+      "case_id": "b2_p125_303_t0t_1",
+      "name": "303 T0T 1",
+      "tags": [
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 125,
+      "preset_number": 126,
+      "bank": 2,
+      "case_id": "b2_p126_303_t0t_2",
+      "name": "303 T0T 2",
+      "tags": [
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 126,
+      "preset_number": 127,
+      "bank": 2,
+      "case_id": "b2_p127_303_t0t_3",
+      "name": "303 T0T 3",
+      "tags": [
+        "oscmod_dist",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 127,
+      "preset_number": 128,
+      "bank": 2,
+      "case_id": "b2_p128_303_t0t_4",
+      "name": "303 T0T 4",
+      "tags": [
+        "oscmod_dist",
+        "flt_dist_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    }
+  ]
+}

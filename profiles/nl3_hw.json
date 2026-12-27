@@ -1,0 +1,31 @@
+{
+  "id": "nl3_hw",
+  "name": "Lead 3 vs OpenAM-NL3-HW",
+  "vst3_path": "C:\\Users\\Alan\\Development\\OpenNL3\\build\\OpenNL3_artefacts\\Release\\VST3\\OpenAM-NL3-HW.vst3",
+  "midi_channel": 1,
+  "cc_mode": "native",
+  "sample_rate": 44100,
+  "settle_ms": 380,
+  "pre_roll_s": 0.15,
+  "post_roll_s": 0.25,
+  "mono_hardware": true,
+  "vsti_channel_mode": "left",
+  "appdata_state_dir": "OpenAM-NL3-HW",
+  "default_midi_port_hint": "Focusrite",
+  "notes": "Compares physical Lead 3 Left output (OUT A, Focusrite In 2 @ 44.1 kHz) against OpenAM-NL3-HW silicon emulation (MC68331 + 6x DSP56362 running OS v1.20) with Unison (CC 16) forced OFF everywhere.",
+  "vst_init_params": {
+    "analog_unison": false,
+    "unison_detune": 0.5,
+    "active_slot": "Slot A",
+    "master_level": 1.0,
+    "pitch_stick": 0.0,
+    "mod_wheel": 0.0,
+    "aftertouch": 0.0
+  },
+  "post_pc_ccs": [
+    { "cc": 16, "val": 0, "name": "Unison = Off" }
+  ],
+  "init_ccs": [
+    { "cc": 16, "val": 0, "name": "Unison = Off" }
+  ]
+}

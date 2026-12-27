@@ -128,3 +128,33 @@ def test_build_hints_flags_dual_vco_phase_cancellation() -> None:
         mono_hardware=True,
     )
     assert any("dual-VCO phase cancellation" in h for h in hints)
+
+
+def test_mutual_silence_scores_clean_match(tmp_path: Path) -> None:
+    repo_root = Path(__file__).resolve().parents[1]
+    profile = load_profile(repo_root / "profiles" / "nl3.json")
+    suite = load_suite(repo_root / "suites" / "nl3_osc_waves.json")
+    sr = 44100
+    hw_dir = tmp_path / "hw"
+    vsti_dir = tmp_path / "vsti"
+    hw_dir.mkdir()
+    vsti_dir.mkdir()
+
+    # Low-level hardware ADC noise floor (-82 dBFS) vs digital VST3 silence (0.0)
+    rng = np.random.default_rng(42)
+    hw_noise = (rng.standard_normal((sr, 2)) * 8e-5).astype(np.float32)
+    vs_zero = np.zeros((sr, 2), dtype=np.float32)
+    sf.write(hw_dir / "o1_tri_clip_127.wav", hw_noise, sr, subtype="PCM_24")
+    sf.write(vsti_dir / "o1_tri_clip_127.wav", vs_zero, sr, subtype="PCM_24")
+
+    summary = compare_session(
+        profile=profile,
+        suite=suite,
+        session_dir=tmp_path,
+        case_ids=["o1_tri_clip_127"],
+        make_plots=False,
+    )
+    case_res = summary["cases"][0]
+    assert case_res["level_diff_db"] == 0.0
+    assert case_res["env_rmse_db"] == 0.0
+    assert case_res["match_score"] >= 99.0

@@ -68,10 +68,11 @@ def build_ab_reel(
     cues_dir: str | Path | None = None,
     encode_mp3: bool = False,
     ffmpeg_path: str | Path | None = None,
+    hw_dir_override: str | Path | None = None,
 ) -> dict[str, Any]:
     """Assemble onset-aligned, symmetric-RMS-matched 1:1 HW vs Plugin WAV (and optional MP3) + tracklist."""
     sdir = Path(session_dir)
-    hw_dir = sdir / "hw"
+    hw_dir = Path(hw_dir_override) if hw_dir_override else (sdir / "hw")
     vsti_dir = sdir / "vsti"
     dest_dir = Path(out_dir) if out_dir else (sdir / "ab_comparison")
     dest_dir.mkdir(parents=True, exist_ok=True)

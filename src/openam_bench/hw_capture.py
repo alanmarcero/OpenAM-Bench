@@ -78,15 +78,34 @@ def parse_channel_map(spec: str | None) -> tuple[int, ...]:
     return chans
 
 
-def _send_case_setup(midi_out: WinMidiOut, profile: SynthProfile, case: TestCase, cc_pace_ms: float = 2.0) -> None:
+def _send_case_setup(
+    midi_out: WinMidiOut,
+    profile: SynthProfile,
+    case: TestCase,
+    cc_pace_ms: float = 2.0,
+    prev_notes: set[int] | None = None,
+) -> None:
     ch = profile.midi_channel
-    # Force-kill any long release tail from the previous preset before switching patches
-    midi_out.send_cc(ch, 72, 0)  # Env Release = 0 so any decaying tail stops instantly
+    ch0 = (ch - 1) & 0xF
+    # Force-kill any long or infinite release tail from the previous case (Lead 3 ignores CC 123 alone)
+    midi_out.send_cc(ch, 72, 0)
+    midi_out.send_cc(ch, 64, 0)
+    for n in sorted(prev_notes or ()):
+        midi_out.send_bytes(bytes([0x80 | ch0, n & 0x7F, 0]))
     midi_out.all_notes_off(ch)
     time.sleep(0.06)
-    # Reset pitch bend to center & mod wheel to 0
-    midi_out.send_bytes(bytes([0xE0 | ((ch - 1) & 0xF), 0x00, 0x40]))
+    # Reset pitch bend, mod wheel, channel aftertouch, and pan to neutral
+    midi_out.send_bytes(bytes([0xE0 | ch0, 0x00, 0x40]))
     midi_out.send_cc(ch, 1, 0)
+    midi_out.send_bytes(bytes([0xD0 | ch0, 0]))
+    midi_out.send_cc(ch, 10, 64)
+
+    if case.setup_sysex:
+        midi_out.send_bytes(case.setup_sysex[:261])
+        time.sleep(profile.settle_ms / 1000.0)
+        for setting in profile.post_pc_ccs:
+            midi_out.send_cc(ch, setting.cc, setting.val)
+            time.sleep(cc_pace_ms / 1000.0)
 
     if case.bank_msb is not None:
         midi_out.send_cc(ch, 0, case.bank_msb)
@@ -95,7 +114,7 @@ def _send_case_setup(midi_out: WinMidiOut, profile: SynthProfile, case: TestCase
         midi_out.send_cc(ch, 32, case.bank_lsb)
         time.sleep(cc_pace_ms / 1000.0)
     if case.program is not None:
-        midi_out.send_bytes(bytes([0xC0 | ((ch - 1) & 0xF), case.program & 0x7F]))
+        midi_out.send_bytes(bytes([0xC0 | ch0, case.program & 0x7F]))
         time.sleep(0.05)
         for setting in profile.post_pc_ccs:
             midi_out.send_cc(ch, setting.cc, setting.val)
@@ -110,9 +129,9 @@ def _send_case_setup(midi_out: WinMidiOut, profile: SynthProfile, case: TestCase
     # eliminating cross-case pitch bleed on the first note of portamento tests.
     if case.anchor_note is not None:
         note = max(0, min(127, int(case.anchor_note)))
-        midi_out.send_bytes(bytes([0x90 | ((ch - 1) & 0xF), note, 64]))
+        midi_out.send_bytes(bytes([0x90 | ch0, note, 64]))
         time.sleep(0.025)
-        midi_out.send_bytes(bytes([0x80 | ((ch - 1) & 0xF), note, 0]))
+        midi_out.send_bytes(bytes([0x80 | ch0, note, 0]))
         midi_out.all_notes_off(ch)
         time.sleep(0.06)
 
@@ -129,9 +148,10 @@ def _record_case(
     profile: SynthProfile,
     case: TestCase,
     cc_pace_ms: float = 2.0,
+    prev_notes: set[int] | None = None,
 ) -> tuple[np.ndarray, dict[str, float]]:
-    _send_case_setup(midi_out, profile, case, cc_pace_ms=cc_pace_ms)
-    time.sleep(profile.settle_ms / 1000.0)
+    _send_case_setup(midi_out, profile, case, cc_pace_ms=cc_pace_ms, prev_notes=prev_notes)
+    time.sleep(0.08 if case.setup_sysex else (profile.settle_ms / 1000.0))
 
     needed_channels = max(channels_0based) + 1
     if needed_channels > audio_dev.max_input_channels:
@@ -165,6 +185,11 @@ def _record_case(
         play_scheduled_events(midi_out, case.events, t_zero)
         sleep_until(t_start + total_s + 0.15)
 
+    ch0 = (profile.midi_channel - 1) & 0xF
+    case_notes = {ev.note for ev in case.events if ev.kind == "note_on"}
+    midi_out.send_cc(profile.midi_channel, 64, 0)
+    for n in sorted(case_notes):
+        midi_out.send_bytes(bytes([0x80 | ch0, n & 0x7F, 0]))
     midi_out.all_notes_off(profile.midi_channel)
 
     raw = np.concatenate(chunks, axis=0) if chunks else np.zeros((total_frames, needed_channels), dtype=np.float32)
@@ -234,6 +259,7 @@ def capture_suite(
     )
 
     with WinMidiOut(midi_info) as midi_out:
+        prev_notes: set[int] = set()
         for i, case in enumerate(cases, start=1):
             wav_path = hw_dir / f"{case.id}.wav"
             if resume and wav_path.exists() and case.id in case_records:
@@ -248,7 +274,9 @@ def capture_suite(
                 profile=profile,
                 case=case,
                 cc_pace_ms=cc_pace_ms,
+                prev_notes=prev_notes,
             )
+            prev_notes = {ev.note for ev in case.events if ev.kind == "note_on"}
             sf.write(wav_path, audio, sr, subtype="PCM_24")
             case_records[case.id] = {
                 "wav": wav_path.name,

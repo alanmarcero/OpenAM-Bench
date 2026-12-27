@@ -36,6 +36,10 @@ class MidiMessageSpec:
         if self.kind == "pitch_bend":
             v = max(0, min(16383, self.value))
             return bytes([0xE0 | ch, v & 0x7F, (v >> 7) & 0x7F])
+        if self.kind == "aftertouch":
+            return bytes([0xD0 | ch, self.val & 0x7F])
+        if self.kind == "realtime":
+            return bytes([self.val & 0xFF])
         if self.kind == "sysex":
             return self.sysex
         raise ValueError(f"Unsupported MIDI event kind: {self.kind!r}")
@@ -70,6 +74,8 @@ class SynthProfile:
     pre_roll_s: float = 0.15
     post_roll_s: float = 0.25
     mono_hardware: bool = False
+    vsti_channel_mode: str = "stereo"  # "stereo" | "left" | "right"
+    appdata_state_dir: str = ""
     default_midi_port_hint: str = ""
     patch_dir: str = ""
     vst_init_params: dict[str, Any] = field(default_factory=dict)
@@ -88,6 +94,7 @@ class TestCase:
     duration_s: float
     events: tuple[MidiMessageSpec, ...]
     setup_ccs: tuple[CcSetting, ...] = ()
+    setup_sysex: bytes = b""
     use_init_ccs: bool = True
     is_calibration: bool = False
     program: int | None = None
@@ -185,6 +192,40 @@ def _expand_events(raw_events: list[dict[str, Any]], default_channel: int) -> tu
                 expanded.append(MidiMessageSpec(t=ti, kind="cc", channel=ch, cc=cc, val=max(0, min(127, vi))))
         elif kind == "pitch_bend":
             expanded.append(MidiMessageSpec(t=t, kind="pitch_bend", channel=ch, value=int(ev["value"])))
+        elif kind == "pitch_bend_ramp":
+            t_end = float(ev["t_end"])
+            start = int(ev["start"])
+            end = int(ev["end"])
+            steps = max(2, int(ev.get("steps", 32)))
+            for i in range(steps):
+                frac = i / (steps - 1)
+                ti = t + (t_end - t) * frac
+                vi = int(round(start + (end - start) * frac))
+                expanded.append(MidiMessageSpec(t=ti, kind="pitch_bend", channel=ch, value=max(0, min(16383, vi))))
+        elif kind == "aftertouch":
+            expanded.append(MidiMessageSpec(t=t, kind="aftertouch", channel=ch, val=max(0, min(127, int(ev["val"])))))
+        elif kind == "aftertouch_ramp":
+            t_end = float(ev["t_end"])
+            start = int(ev["start"])
+            end = int(ev["end"])
+            steps = max(2, int(ev.get("steps", 24)))
+            for i in range(steps):
+                frac = i / (steps - 1)
+                ti = t + (t_end - t) * frac
+                vi = int(round(start + (end - start) * frac))
+                expanded.append(MidiMessageSpec(t=ti, kind="aftertouch", channel=ch, val=max(0, min(127, vi))))
+        elif kind == "midi_clock":
+            t_end = float(ev["t_end"])
+            bpm = float(ev.get("bpm", 120.0))
+            dt = 60.0 / (max(20.0, min(300.0, bpm)) * 24.0)
+            if ev.get("send_start", True):
+                expanded.append(MidiMessageSpec(t=t, kind="realtime", val=0xFA))
+            tc = t
+            while tc <= t_end + 1e-9:
+                expanded.append(MidiMessageSpec(t=tc, kind="realtime", val=0xF8))
+                tc += dt
+            if ev.get("send_stop", True):
+                expanded.append(MidiMessageSpec(t=t_end, kind="realtime", val=0xFC))
         elif kind == "program_change":
             if ev.get("bank_msb") is not None:
                 expanded.append(MidiMessageSpec(t=t, kind="cc", channel=ch, cc=0, val=int(ev["bank_msb"])))
@@ -230,6 +271,8 @@ def load_profile(path: str | Path) -> SynthProfile:
         pre_roll_s=float(data.get("pre_roll_s", 0.15)),
         post_roll_s=float(data.get("post_roll_s", 0.25)),
         mono_hardware=bool(data.get("mono_hardware", False)),
+        vsti_channel_mode=str(data.get("vsti_channel_mode", "stereo")),
+        appdata_state_dir=str(data.get("appdata_state_dir", "")),
         default_midi_port_hint=str(data.get("default_midi_port_hint", "")),
         patch_dir=str(data.get("patch_dir", "")),
         vst_init_params=dict(data.get("vst_init_params", {})),
@@ -262,6 +305,7 @@ def load_suite(path: str | Path, default_channel: int = 1) -> TestSuite:
                     expected_note = e.note
                     break
 
+        setup_sysex = _parse_sysex(raw["setup_sysex"]) if raw.get("setup_sysex") else b""
         cases.append(
             TestCase(
                 id=cid,
@@ -271,7 +315,8 @@ def load_suite(path: str | Path, default_channel: int = 1) -> TestSuite:
                 duration_s=float(raw["duration_s"]),
                 events=events,
                 setup_ccs=_parse_cc_settings(raw.get("setup_ccs", [])),
-                use_init_ccs=bool(raw.get("use_init_ccs", True)),
+                setup_sysex=setup_sysex,
+                use_init_ccs=bool(raw.get("use_init_ccs", not bool(setup_sysex))),
                 is_calibration=bool(raw.get("is_calibration", False)),
                 program=int(raw["program"]) if raw.get("program") is not None else None,
                 bank_msb=int(raw["bank_msb"]) if raw.get("bank_msb") is not None else None,

@@ -141,6 +141,10 @@ def align_pair(
     gain_trim_linear: float = 1.0,
 ) -> AlignedPair:
     vsti_raw, sr = _load_stereo(vsti_path)
+    if profile.vsti_channel_mode == "left":
+        vsti_raw = np.repeat(vsti_raw[:, 0:1], 2, axis=1)
+    elif profile.vsti_channel_mode == "right":
+        vsti_raw = np.repeat(vsti_raw[:, 1:2], 2, axis=1)
     hw_raw, _ = _load_stereo(hw_path, target_sr=sr)
 
     # Remove small DC bias from hardware ADC using pre-roll noise window
@@ -413,10 +417,12 @@ def compare_case(
     pair = align_pair(hw_path, vsti_path, case, profile, gain_trim_linear=gain_trim_linear)
     hw_win, vs_win = _slice_analysis_window(pair.hw_mono, pair.vsti_mono, pair.sr, case.analysis_window)
 
-    # Relative RMS level diff over analysis window
+    # Relative RMS level diff over analysis window (-62 dBFS floor treats ADC noise vs digital silence as mutual mute)
+    silence_floor = 8e-4
     hw_rms = float(np.sqrt(np.mean(hw_win.astype(np.float64) ** 2)))
     vs_rms = float(np.sqrt(np.mean(vs_win.astype(np.float64) ** 2)))
-    level_diff_db = float(20.0 * np.log10(max(vs_rms, 1e-7) / max(hw_rms, 1e-7)))
+    both_win_silent = max(hw_rms, vs_rms) < silence_floor
+    level_diff_db = 0.0 if both_win_silent else float(20.0 * np.log10(max(vs_rms, silence_floor) / max(hw_rms, silence_floor)))
 
     # Envelope comparison over full aligned duration
     _, env_hw = _rms_envelope(pair.hw_mono, pair.sr, win_ms=10.0, hop_ms=2.5)
@@ -424,10 +430,10 @@ def compare_case(
     m = min(len(env_hw), len(env_vs))
     env_hw, env_vs = env_hw[:m], env_vs[:m]
     e_peak = max(float(np.max(env_hw)), float(np.max(env_vs)), 1e-6)
-    e_active = np.maximum(env_hw, env_vs) >= e_peak * 0.02
+    e_active = np.maximum(env_hw, env_vs) >= max(e_peak * 0.02, silence_floor)
     if not np.any(e_active):
         e_active = np.ones(m, dtype=bool)
-    e_floor = e_peak * 1e-3
+    e_floor = max(e_peak * 1e-3, silence_floor)
     env_rmse_db = float(
         np.sqrt(
             np.mean(
@@ -436,14 +442,16 @@ def compare_case(
             )
         )
     )
-    if np.std(env_hw) > 1e-9 and np.std(env_vs) > 1e-9:
+    env_corr = 1.0
+    if e_peak >= silence_floor and np.std(env_hw) > 1e-9 and np.std(env_vs) > 1e-9:
         env_corr = float(np.corrcoef(env_hw, env_vs)[0, 1])
-    else:
-        env_corr = 1.0
 
     # Spectral metrics over analysis window
-    _, _, _, stft_lsd_db, avg_spec_rmse_db, hw_cent, vs_cent, band_diff = _compute_spectra(hw_win, vs_win, pair.sr)
-    centroid_diff_oct = float(np.log2(max(vs_cent, 1.0) / max(hw_cent, 1.0)))
+    stft_lsd_db, avg_spec_rmse_db, hw_cent, vs_cent, centroid_diff_oct = 0.0, 0.0, 0.0, 0.0, 0.0
+    band_diff = {bname: 0.0 for bname, _, _ in FREQ_BANDS}
+    if not both_win_silent:
+        _, _, _, stft_lsd_db, avg_spec_rmse_db, hw_cent, vs_cent, band_diff = _compute_spectra(hw_win, vs_win, pair.sr)
+        centroid_diff_oct = float(np.log2(max(vs_cent, 1.0) / max(hw_cent, 1.0)))
 
     # Pitch comparison
     hw_f0 = _estimate_f0_hz(hw_win, pair.sr, case.expected_midi_note)

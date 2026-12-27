@@ -1,0 +1,1781 @@
+{
+  "profile_id": "nl3",
+  "suite_id": "nl3_bank1_rev3_all128",
+  "source_syx": "C:\\Users\\Alan\\Development\\OpenAM-NL3\\presets\\Alan_M_NL3_rev3.syx",
+  "num_presets": 128,
+  "presets": [
+    {
+      "program_0based": 0,
+      "preset_number": 1,
+      "bank": 1,
+      "case_id": "b1_p001_ba_andy_moor",
+      "name": "BA Andy Moor",
+      "tags": [
+        "mono",
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_dist_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 1,
+      "preset_number": 2,
+      "bank": 1,
+      "case_id": "b1_p002_ba_anjunadeep_1",
+      "name": "BA Anjunadeep 1",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "sync_or_op_fm",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 2,
+      "preset_number": 3,
+      "bank": 1,
+      "case_id": "b1_p003_ba_anjunadeep_2",
+      "name": "BA Anjunadeep 2",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 3,
+      "preset_number": 4,
+      "bank": 1,
+      "case_id": "b1_p004_ba_anjunadeep_3",
+      "name": "BA Anjunadeep 3",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "oscmod_dist",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 4,
+      "preset_number": 5,
+      "bank": 1,
+      "case_id": "b1_p005_ba_bomber",
+      "name": "BA Bomber",
+      "tags": [
+        "mono",
+        "glide",
+        "oscmod_dist",
+        "flt_dist_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 5,
+      "preset_number": 6,
+      "bank": 1,
+      "case_id": "b1_p006_ba_dysonx",
+      "name": "BA DysonX",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 6,
+      "preset_number": 7,
+      "bank": 1,
+      "case_id": "b1_p007_ba_eat_bass",
+      "name": "BA Eat Bass",
+      "tags": [
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 7,
+      "preset_number": 8,
+      "bank": 1,
+      "case_id": "b1_p008_ba_electronica",
+      "name": "BA Electronica",
+      "tags": [
+        "mono",
+        "glide",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 8,
+      "preset_number": 9,
+      "bank": 1,
+      "case_id": "b1_p009_ba_expedition",
+      "name": "BA Expedition",
+      "tags": [
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 9,
+      "preset_number": 10,
+      "bank": 1,
+      "case_id": "b1_p010_ba_fast_and_hard",
+      "name": "BA Fast and Hard",
+      "tags": [
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 10,
+      "preset_number": 11,
+      "bank": 1,
+      "case_id": "b1_p011_ba_fat_and_wide",
+      "name": "BA Fat and Wide",
+      "tags": [
+        "true_stack",
+        "mono",
+        "sync_or_op_fm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 11,
+      "preset_number": 12,
+      "bank": 1,
+      "case_id": "b1_p012_ba_flashover",
+      "name": "BA Flashover",
+      "tags": [
+        "true_stack",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 12,
+      "preset_number": 13,
+      "bank": 1,
+      "case_id": "b1_p013_ba_get_off",
+      "name": "BA Get Off",
+      "tags": [
+        "mono",
+        "sync_or_op_fm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 13,
+      "preset_number": 14,
+      "bank": 1,
+      "case_id": "b1_p014_ba_hard_sync",
+      "name": "BA Hard Sync",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_lfm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 14,
+      "preset_number": 15,
+      "bank": 1,
+      "case_id": "b1_p015_ba_high_pressure",
+      "name": "BA High Pressure",
+      "tags": [
+        "mono",
+        "legato",
+        "glide",
+        "oscmod_dist",
+        "flt_hp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 15,
+      "preset_number": 16,
+      "bank": 1,
+      "case_id": "b1_p016_ba_icey_hot",
+      "name": "BA Icey Hot",
+      "tags": [
+        "mono",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 16,
+      "preset_number": 17,
+      "bank": 1,
+      "case_id": "b1_p017_ba_mod_me_slow",
+      "name": "BA Mod Me Slow",
+      "tags": [
+        "true_stack",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 17,
+      "preset_number": 18,
+      "bank": 1,
+      "case_id": "b1_p018_ba_not_sine",
+      "name": "BA Not Sine",
+      "tags": [
+        "true_stack",
+        "mono",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 18,
+      "preset_number": 19,
+      "bank": 1,
+      "case_id": "b1_p019_ba_one_more_fm",
+      "name": "BA One More FM",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 19,
+      "preset_number": 20,
+      "bank": 1,
+      "case_id": "b1_p020_ba_pardonme_jerk",
+      "name": "BA PardonMe Jerk",
+      "tags": [
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 20,
+      "preset_number": 21,
+      "bank": 1,
+      "case_id": "b1_p021_ba_phat_saw",
+      "name": "BA Phat Saw",
+      "tags": [
+        "mono",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 21,
+      "preset_number": 22,
+      "bank": 1,
+      "case_id": "b1_p022_ba_plucked_bass",
+      "name": "BA Plucked Bass",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 22,
+      "preset_number": 23,
+      "bank": 1,
+      "case_id": "b1_p023_ba_seventh",
+      "name": "BA Seventh",
+      "tags": [
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 23,
+      "preset_number": 24,
+      "bank": 1,
+      "case_id": "b1_p024_ba_sidechainer_1",
+      "name": "BA Sidechainer 1",
+      "tags": [
+        "mono",
+        "glide",
+        "oscmod_dist",
+        "flt_hp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 24,
+      "preset_number": 25,
+      "bank": 1,
+      "case_id": "b1_p025_ba_sidechainer_2",
+      "name": "BA Sidechainer 2",
+      "tags": [
+        "true_stack",
+        "mono",
+        "glide",
+        "oscmod_dist",
+        "flt_hp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 25,
+      "preset_number": 26,
+      "bank": 1,
+      "case_id": "b1_p026_ba_sidechainer_3",
+      "name": "BA Sidechainer 3",
+      "tags": [
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 26,
+      "preset_number": 27,
+      "bank": 1,
+      "case_id": "b1_p027_ba_sidechainer_4",
+      "name": "BA Sidechainer 4",
+      "tags": [
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "oscmod_lfm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 27,
+      "preset_number": 28,
+      "bank": 1,
+      "case_id": "b1_p028_ba_sidechainer_5",
+      "name": "BA Sidechainer 5",
+      "tags": [
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 28,
+      "preset_number": 29,
+      "bank": 1,
+      "case_id": "b1_p029_ba_sindication",
+      "name": "BA Sindication",
+      "tags": [
+        "oscmod_lfm",
+        "flt_dist_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 29,
+      "preset_number": 30,
+      "bank": 1,
+      "case_id": "b1_p030_ba_so_clean",
+      "name": "BA So Clean",
+      "tags": [
+        "mono",
+        "noise3_or_byp",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 30,
+      "preset_number": 31,
+      "bank": 1,
+      "case_id": "b1_p031_ba_sub_oscs_1",
+      "name": "BA Sub Oscs 1",
+      "tags": [
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 31,
+      "preset_number": 32,
+      "bank": 1,
+      "case_id": "b1_p032_ba_sub_oscs_2",
+      "name": "BA Sub Oscs 2",
+      "tags": [
+        "mono",
+        "glide",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 32,
+      "preset_number": 33,
+      "bank": 1,
+      "case_id": "b1_p033_ba_sub_oscs_3",
+      "name": "BA Sub Oscs 3",
+      "tags": [
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 33,
+      "preset_number": 34,
+      "bank": 1,
+      "case_id": "b1_p034_ba_superbass",
+      "name": "BA Superbass",
+      "tags": [
+        "true_stack",
+        "sync_or_op_fm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 34,
+      "preset_number": 35,
+      "bank": 1,
+      "case_id": "b1_p035_ba_try_this_1",
+      "name": "BA Try This 1",
+      "tags": [
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 35,
+      "preset_number": 36,
+      "bank": 1,
+      "case_id": "b1_p036_ba_try_this_2",
+      "name": "BA Try This 2",
+      "tags": [
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_dist_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 36,
+      "preset_number": 37,
+      "bank": 1,
+      "case_id": "b1_p037_ld_7_cities",
+      "name": "LD 7 Cities",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "multi_lpbp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 37,
+      "preset_number": 38,
+      "bank": 1,
+      "case_id": "b1_p038_ld_8_cities",
+      "name": "LD 8 Cities",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 38,
+      "preset_number": 39,
+      "bank": 1,
+      "case_id": "b1_p039_ld_9_cities",
+      "name": "LD 9 Cities",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 39,
+      "preset_number": 40,
+      "bank": 1,
+      "case_id": "b1_p040_ld_alt_f4",
+      "name": "LD Alt-F4",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 40,
+      "preset_number": 41,
+      "bank": 1,
+      "case_id": "b1_p041_ld_awayfromhere",
+      "name": "LD AwayFromHere",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 41,
+      "preset_number": 42,
+      "bank": 1,
+      "case_id": "b1_p042_ld_c4_sonar",
+      "name": "LD C4 Sonar",
+      "tags": [
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 42,
+      "preset_number": 43,
+      "bank": 1,
+      "case_id": "b1_p043_ld_cleansprsaw_1",
+      "name": "LD CleanSprsaw 1",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 43,
+      "preset_number": 44,
+      "bank": 1,
+      "case_id": "b1_p044_ld_cleansprsaw_2",
+      "name": "LD CleanSprsaw 2",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "flt_hp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 44,
+      "preset_number": 45,
+      "bank": 1,
+      "case_id": "b1_p045_ld_cleansprsaw_3",
+      "name": "LD CleanSprsaw 3",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "flt_classic",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 45,
+      "preset_number": 46,
+      "bank": 1,
+      "case_id": "b1_p046_ld_cleansprsaw_4",
+      "name": "LD CleanSprsaw 4",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 46,
+      "preset_number": 47,
+      "bank": 1,
+      "case_id": "b1_p047_ld_cleansprsaw_5",
+      "name": "LD CleanSprsaw 5",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 47,
+      "preset_number": 48,
+      "bank": 1,
+      "case_id": "b1_p048_ld_contrast",
+      "name": "LD Contrast",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 48,
+      "preset_number": 49,
+      "bank": 1,
+      "case_id": "b1_p049_ld_dfm_bliss",
+      "name": "LD DFM Bliss",
+      "tags": [
+        "sync_or_op_fm",
+        "dual_sine",
+        "oscmod_dfm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 49,
+      "preset_number": 50,
+      "bank": 1,
+      "case_id": "b1_p050_ld_deadra7",
+      "name": "LD Deadra7",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 50,
+      "preset_number": 51,
+      "bank": 1,
+      "case_id": "b1_p051_ld_discover",
+      "name": "LD Discover",
+      "tags": [
+        "mono",
+        "glide",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 51,
+      "preset_number": 52,
+      "bank": 1,
+      "case_id": "b1_p052_ld_disounds",
+      "name": "LD Disounds",
+      "tags": [
+        "oscmod_dist",
+        "flt_dist_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 52,
+      "preset_number": 53,
+      "bank": 1,
+      "case_id": "b1_p053_ld_euphoric",
+      "name": "LD Euphoric",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 53,
+      "preset_number": 54,
+      "bank": 1,
+      "case_id": "b1_p054_ld_fm_goodness_1",
+      "name": "LD FM Goodness 1",
+      "tags": [
+        "sync_or_op_fm",
+        "dual_sine",
+        "oscmod_lfm",
+        "flt_dist_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 54,
+      "preset_number": 55,
+      "bank": 1,
+      "case_id": "b1_p055_ld_fm_goodness_2",
+      "name": "LD FM Goodness 2",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 55,
+      "preset_number": 56,
+      "bank": 1,
+      "case_id": "b1_p056_ld_fm_goodness_3",
+      "name": "LD FM Goodness 3",
+      "tags": [
+        "sync_or_op_fm",
+        "dual_sine",
+        "oscmod_lfm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 56,
+      "preset_number": 57,
+      "bank": 1,
+      "case_id": "b1_p057_ld_fm_goodness_4",
+      "name": "LD FM Goodness 4",
+      "tags": [
+        "sync_or_op_fm",
+        "dual_sine",
+        "oscmod_lfm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 57,
+      "preset_number": 58,
+      "bank": 1,
+      "case_id": "b1_p058_ld_famicom_1",
+      "name": "LD Famicom 1",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "sync_or_op_fm",
+        "oscmod_lfm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 58,
+      "preset_number": 59,
+      "bank": 1,
+      "case_id": "b1_p059_ld_famicom_2",
+      "name": "LD Famicom 2",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_lfm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 59,
+      "preset_number": 60,
+      "bank": 1,
+      "case_id": "b1_p060_ld_in_ya_face",
+      "name": "LD In Ya Face",
+      "tags": [
+        "true_stack",
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_dist_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 60,
+      "preset_number": 61,
+      "bank": 1,
+      "case_id": "b1_p061_ld_intensify",
+      "name": "LD Intensify",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "oscmod_rm",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 61,
+      "preset_number": 62,
+      "bank": 1,
+      "case_id": "b1_p062_ld_j_106_chorus",
+      "name": "LD J-106 Chorus",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 62,
+      "preset_number": 63,
+      "bank": 1,
+      "case_id": "b1_p063_ld_knight_rider",
+      "name": "LD Knight Rider",
+      "tags": [
+        "oscmod_dist",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 63,
+      "preset_number": 64,
+      "bank": 1,
+      "case_id": "b1_p064_ld_led_therblght",
+      "name": "LD LED TherBLght",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_rm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 64,
+      "preset_number": 65,
+      "bank": 1,
+      "case_id": "b1_p065_ld_minor_glider",
+      "name": "LD Minor Glider",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "mono",
+        "legato",
+        "glide",
+        "dual_sine",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 65,
+      "preset_number": 66,
+      "bank": 1,
+      "case_id": "b1_p066_ld_nintendo",
+      "name": "LD Nintendo",
+      "tags": [
+        "mono",
+        "glide",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 66,
+      "preset_number": 67,
+      "bank": 1,
+      "case_id": "b1_p067_ld_outback_fm_1",
+      "name": "LD Outback FM 1",
+      "tags": [
+        "mono",
+        "sync_or_op_fm",
+        "flt_bp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 67,
+      "preset_number": 68,
+      "bank": 1,
+      "case_id": "b1_p068_ld_outback_fm_2",
+      "name": "LD Outback FM 2",
+      "tags": [
+        "mono",
+        "sync_or_op_fm",
+        "flt_bp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 68,
+      "preset_number": 69,
+      "bank": 1,
+      "case_id": "b1_p069_ld_outback_fm_3",
+      "name": "LD Outback FM 3",
+      "tags": [
+        "dual_sine",
+        "oscmod_lfm",
+        "flt_bp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 69,
+      "preset_number": 70,
+      "bank": 1,
+      "case_id": "b1_p070_ld_outback_fm_4",
+      "name": "LD Outback FM 4",
+      "tags": [
+        "chord_mem",
+        "oscmod_lfm",
+        "flt_bp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 70,
+      "preset_number": 71,
+      "bank": 1,
+      "case_id": "b1_p071_ld_performance",
+      "name": "LD Performance",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_filt_fm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 71,
+      "preset_number": 72,
+      "bank": 1,
+      "case_id": "b1_p072_ld_prophet_phat",
+      "name": "LD Prophet Phat",
+      "tags": [
+        "mono",
+        "legato",
+        "sync_or_op_fm",
+        "flt_classic",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 72,
+      "preset_number": 73,
+      "bank": 1,
+      "case_id": "b1_p073_ld_pulsar",
+      "name": "LD Pulsar",
+      "tags": [
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 73,
+      "preset_number": 74,
+      "bank": 1,
+      "case_id": "b1_p074_ld_rain_storm",
+      "name": "LD Rain Storm",
+      "tags": [
+        "oscmod_dist",
+        "flt_bp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 74,
+      "preset_number": 75,
+      "bank": 1,
+      "case_id": "b1_p075_ld_screw_saws",
+      "name": "LD Screw Saws",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 75,
+      "preset_number": 76,
+      "bank": 1,
+      "case_id": "b1_p076_ld_sines_1",
+      "name": "LD Sines 1",
+      "tags": [
+        "legato",
+        "glide",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 76,
+      "preset_number": 77,
+      "bank": 1,
+      "case_id": "b1_p077_ld_sines_2",
+      "name": "LD Sines 2",
+      "tags": [
+        "dual_sine",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 77,
+      "preset_number": 78,
+      "bank": 1,
+      "case_id": "b1_p078_ld_somethingsoft",
+      "name": "LD SomethingSoft",
+      "tags": [
+        "mono",
+        "glide",
+        "oscmod_filt_fm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 78,
+      "preset_number": 79,
+      "bank": 1,
+      "case_id": "b1_p079_ld_square_4_me",
+      "name": "LD Square 4 Me",
+      "tags": [
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 79,
+      "preset_number": 80,
+      "bank": 1,
+      "case_id": "b1_p080_ld_techno_punk_1",
+      "name": "LD Techno Punk 1",
+      "tags": [
+        "sync_or_op_fm",
+        "dual_sine",
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 80,
+      "preset_number": 81,
+      "bank": 1,
+      "case_id": "b1_p081_ld_techno_punk_2",
+      "name": "LD Techno Punk 2",
+      "tags": [
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 81,
+      "preset_number": 82,
+      "bank": 1,
+      "case_id": "b1_p082_ld_techno_punk_3",
+      "name": "LD Techno Punk 3",
+      "tags": [
+        "sync_or_op_fm",
+        "flt_classic",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 82,
+      "preset_number": 83,
+      "bank": 1,
+      "case_id": "b1_p083_ld_try_this_lead",
+      "name": "LD Try This Lead",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "chord_mem",
+        "mono",
+        "glide",
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_dist_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 83,
+      "preset_number": 84,
+      "bank": 1,
+      "case_id": "b1_p084_ld_try_this_too",
+      "name": "LD Try This Too",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "mono",
+        "glide",
+        "oscmod_dist",
+        "flt_dist_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 84,
+      "preset_number": 85,
+      "bank": 1,
+      "case_id": "b1_p085_ld_wippenberg",
+      "name": "LD Wippenberg",
+      "tags": [
+        "oscmod_filt_fm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 85,
+      "preset_number": 86,
+      "bank": 1,
+      "case_id": "b1_p086_pd_abduction",
+      "name": "PD Abduction",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 86,
+      "preset_number": 87,
+      "bank": 1,
+      "case_id": "b1_p087_pd_apocalypse",
+      "name": "PD Apocalypse",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 87,
+      "preset_number": 88,
+      "bank": 1,
+      "case_id": "b1_p088_pd_chamber",
+      "name": "PD Chamber",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 88,
+      "preset_number": 89,
+      "bank": 1,
+      "case_id": "b1_p089_pd_digitalwarmth",
+      "name": "PD DigitalWarmth",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "oscmod_filt_fm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 89,
+      "preset_number": 90,
+      "bank": 1,
+      "case_id": "b1_p090_pd_filtered_saw",
+      "name": "PD Filtered Saw",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "oscmod_dist",
+        "flt_classic",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 90,
+      "preset_number": 91,
+      "bank": 1,
+      "case_id": "b1_p091_pd_ghosts",
+      "name": "PD Ghosts",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "sync_or_op_fm",
+        "dual_sine",
+        "multi_notch",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 91,
+      "preset_number": 92,
+      "bank": 1,
+      "case_id": "b1_p092_pd_glados",
+      "name": "PD GladOS",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "sync_or_op_fm",
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 92,
+      "preset_number": 93,
+      "bank": 1,
+      "case_id": "b1_p093_pd_hidden_evil",
+      "name": "PD Hidden Evil",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "glide",
+        "oscmod_dist",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 93,
+      "preset_number": 94,
+      "bank": 1,
+      "case_id": "b1_p094_pd_into_orbit",
+      "name": "PD Into Orbit",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "sync_or_op_fm",
+        "dual_sine",
+        "flt_bp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 94,
+      "preset_number": 95,
+      "bank": 1,
+      "case_id": "b1_p095_pd_mod_sonnet",
+      "name": "PD Mod Sonnet",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "sync_or_op_fm",
+        "oscmod_dm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 95,
+      "preset_number": 96,
+      "bank": 1,
+      "case_id": "b1_p096_pd_not_there_yet",
+      "name": "PD Not There Yet",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "oscmod_filt_fm",
+        "flt_classic",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 96,
+      "preset_number": 97,
+      "bank": 1,
+      "case_id": "b1_p097_pd_ob_x",
+      "name": "PD OB-X",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 97,
+      "preset_number": 98,
+      "bank": 1,
+      "case_id": "b1_p098_pd_romulus",
+      "name": "PD Romulus",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 98,
+      "preset_number": 99,
+      "bank": 1,
+      "case_id": "b1_p099_pd_sombre",
+      "name": "PD Sombre",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 99,
+      "preset_number": 100,
+      "bank": 1,
+      "case_id": "b1_p100_pd_starscape",
+      "name": "PD StarScape",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 100,
+      "preset_number": 101,
+      "bank": 1,
+      "case_id": "b1_p101_pd_sumation",
+      "name": "PD Sumation",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "legato",
+        "glide",
+        "oscmod_dfm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 101,
+      "preset_number": 102,
+      "bank": 1,
+      "case_id": "b1_p102_pd_tiberious",
+      "name": "PD Tiberious",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "flt_classic",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 102,
+      "preset_number": 103,
+      "bank": 1,
+      "case_id": "b1_p103_plk_detunedpluck",
+      "name": "PLK DetunedPluck",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 103,
+      "preset_number": 104,
+      "bank": 1,
+      "case_id": "b1_p104_plk_finite_sound",
+      "name": "PLK Finite Sound",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 104,
+      "preset_number": 105,
+      "bank": 1,
+      "case_id": "b1_p105_plk_mummy",
+      "name": "PLK Mummy",
+      "tags": [
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 105,
+      "preset_number": 106,
+      "bank": 1,
+      "case_id": "b1_p106_plk_mutes_1",
+      "name": "PLK Mutes 1",
+      "tags": [
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 106,
+      "preset_number": 107,
+      "bank": 1,
+      "case_id": "b1_p107_plk_mutes_2",
+      "name": "PLK Mutes 2",
+      "tags": [
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 107,
+      "preset_number": 108,
+      "bank": 1,
+      "case_id": "b1_p108_plk_mutes_3",
+      "name": "PLK Mutes 3",
+      "tags": [
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 108,
+      "preset_number": 109,
+      "bank": 1,
+      "case_id": "b1_p109_plk_mutes_4",
+      "name": "PLK Mutes 4",
+      "tags": [
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 109,
+      "preset_number": 110,
+      "bank": 1,
+      "case_id": "b1_p110_plk_mutes_5",
+      "name": "PLK Mutes 5",
+      "tags": [
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 110,
+      "preset_number": 111,
+      "bank": 1,
+      "case_id": "b1_p111_plk_mutes_6",
+      "name": "PLK Mutes 6",
+      "tags": [
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 111,
+      "preset_number": 112,
+      "bank": 1,
+      "case_id": "b1_p112_plk_prophetdetun",
+      "name": "PLK ProphetDetun",
+      "tags": [
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 112,
+      "preset_number": 113,
+      "bank": 1,
+      "case_id": "b1_p113_plk_soft_pluck",
+      "name": "PLK Soft Pluck",
+      "tags": [
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 113,
+      "preset_number": 114,
+      "bank": 1,
+      "case_id": "b1_p114_sy_beautiful",
+      "name": "SY Beautiful",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "true_stack",
+        "oscmod_dist",
+        "flt_bp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 114,
+      "preset_number": 115,
+      "bank": 1,
+      "case_id": "b1_p115_sy_castlevania",
+      "name": "SY Castlevania",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "chord_mem",
+        "oscmod_dfm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 115,
+      "preset_number": 116,
+      "bank": 1,
+      "case_id": "b1_p116_sy_clavichord",
+      "name": "SY Clavichord",
+      "tags": [
+        "chord_mem",
+        "oscmod_lfm",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 116,
+      "preset_number": 117,
+      "bank": 1,
+      "case_id": "b1_p117_sy_deusex",
+      "name": "SY DeusEx",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "flt_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 117,
+      "preset_number": 118,
+      "bank": 1,
+      "case_id": "b1_p118_sy_eleni",
+      "name": "SY Eleni",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "chord_mem",
+        "sync_or_op_fm",
+        "dual_sine",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 118,
+      "preset_number": 119,
+      "bank": 1,
+      "case_id": "b1_p119_sy_ghost_in_me",
+      "name": "SY Ghost In Me",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "chord_mem",
+        "oscmod_lfm",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 119,
+      "preset_number": 120,
+      "bank": 1,
+      "case_id": "b1_p120_sy_h4x_saw",
+      "name": "SY H4x Saw",
+      "tags": [
+        "oscmod_dist",
+        "flt_dist_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 120,
+      "preset_number": 121,
+      "bank": 1,
+      "case_id": "b1_p121_sy_iteration",
+      "name": "SY Iteration",
+      "tags": [
+        "mono",
+        "legato",
+        "glide",
+        "sync_or_op_fm",
+        "oscmod_rm",
+        "flt_dist_lp",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 121,
+      "preset_number": 122,
+      "bank": 1,
+      "case_id": "b1_p122_sy_million_miles",
+      "name": "SY Million Miles",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "chord_mem",
+        "sync_or_op_fm",
+        "dual_sine",
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 122,
+      "preset_number": 123,
+      "bank": 1,
+      "case_id": "b1_p123_sy_nocoder",
+      "name": "SY Nocoder",
+      "tags": [
+        "mono",
+        "legato",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 123,
+      "preset_number": 124,
+      "bank": 1,
+      "case_id": "b1_p124_sy_not_so_clean",
+      "name": "SY Not So Clean",
+      "tags": [
+        "true_stack",
+        "mono",
+        "legato",
+        "glide",
+        "oscmod_rm",
+        "flt_classic",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 124,
+      "preset_number": 125,
+      "bank": 1,
+      "case_id": "b1_p125_sy_phrygianbells",
+      "name": "SY PhrygianBells",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "sync_or_op_fm",
+        "dual_sine",
+        "oscmod_dist",
+        "flt_lp",
+        "fenv_vel",
+        "morph_wheel"
+      ]
+    },
+    {
+      "program_0based": 125,
+      "preset_number": 126,
+      "bank": 1,
+      "case_id": "b1_p126_sy_remus",
+      "name": "SY Remus",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "chord_mem",
+        "flt_classic",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 126,
+      "preset_number": 127,
+      "bank": 1,
+      "case_id": "b1_p127_sy_shootingstars",
+      "name": "SY ShootingStars",
+      "tags": [
+        "had_nl3_chorus_disabled",
+        "chord_mem",
+        "sync_or_op_fm",
+        "dual_sine",
+        "flt_lp",
+        "morph_wheel",
+        "morph_velocity"
+      ]
+    },
+    {
+      "program_0based": 127,
+      "preset_number": 128,
+      "bank": 1,
+      "case_id": "b1_p128_sy_skraper",
+      "name": "SY Skraper",
+      "tags": [
+        "mono",
+        "sync_or_op_fm",
+        "dual_sine",
+        "oscmod_dist",
+        "flt_bp",
+        "morph_wheel"
+      ]
+    }
+  ]
+}

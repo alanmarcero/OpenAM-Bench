@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 import json
+import os
 import sys
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterator
 
 import numpy as np
 import pedalboard
@@ -252,6 +254,44 @@ _PRM_LOADERS = {
 }
 
 
+_JUCE_B64 = ".ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+"
+
+
+def _wrap_juce_vst3_raw_state(payload: bytes) -> bytes:
+    """Wrap raw setStateInformation bytes in JUCE VST3PluginInstance's VC2!/<VST3PluginState> envelope."""
+    n_chars = ((len(payload) << 3) + 5) // 6
+    bits = int.from_bytes(payload, "little")
+    b64 = f"{len(payload)}." + "".join(_JUCE_B64[(bits >> (i * 6)) & 0x3F] for i in range(n_chars))
+    xml = (
+        f'<?xml version="1.0" encoding="UTF-8"?> '
+        f"<VST3PluginState><IComponent>{b64}</IComponent></VST3PluginState>"
+    ).encode("utf-8")
+    return b"VC2!" + len(xml).to_bytes(4, "little") + xml + b"\x00"
+
+
+@contextmanager
+def _isolated_plugin_session_state(appdata_state_dir: str) -> Iterator[None]:
+    """Temporarily hide %APPDATA%/<dir>/last-state-plugin.bin so local DAW drift/FX never pollute renders."""
+    if not appdata_state_dir:
+        yield
+        return
+    appdata = os.environ.get("APPDATA")
+    if not appdata:
+        yield
+        return
+    state_bin = Path(appdata) / appdata_state_dir / "last-state-plugin.bin"
+    saved_bytes: bytes | None = state_bin.read_bytes() if state_bin.exists() else None
+    if saved_bytes is not None:
+        state_bin.unlink(missing_ok=True)
+    try:
+        yield
+    finally:
+        state_bin.unlink(missing_ok=True)
+        if saved_bytes is not None:
+            state_bin.parent.mkdir(parents=True, exist_ok=True)
+            state_bin.write_bytes(saved_bytes)
+
+
 def _render_chunked_vst(
     plugin: Any,
     profile: SynthProfile,
@@ -262,24 +302,27 @@ def _render_chunked_vst(
     # 1. Fresh audio engine reset + short warmup to flush any constructor pendingSet
     _ = plugin([], duration=0.02, sample_rate=sample_rate, num_channels=2, reset=True)
 
-    # 2. Apply baseline VST init parameters (e.g., volume, quality)
+    # 2. Apply baseline VST init parameters (e.g., volume, quality) and flush APVTS latch
     for k, v in profile.vst_init_params.items():
         _apply_vst_param_value(plugin, k, v)
     for k, v in case.vst_setup_params.items():
         _apply_vst_param_value(plugin, k, v)
+    if case.setup_sysex:
+        _ = plugin([], duration=0.02, sample_rate=sample_rate, num_channels=2, reset=False)
 
     # 3. Build setup MIDI messages & VST parameter updates
     ch = profile.midi_channel
+    ch0 = (ch - 1) & 0xF
+    settle_s = max(0.06, min(1.0, profile.settle_ms / 1000.0))
     setup_midi: list[tuple[bytes, float]] = [
-        (bytes([0xB0 | ((ch - 1) & 0xF), 64, 0]), 0.0),
-        (bytes([0xB0 | ((ch - 1) & 0xF), 123, 0]), 0.0),
-        (bytes([0xE0 | ((ch - 1) & 0xF), 0x00, 0x40]), 0.0),
-        (bytes([0xB0 | ((ch - 1) & 0xF), 1, 0]), 0.0),
+        (bytes([0xB0 | ch0, 72, 0]), 0.0),
+        (bytes([0xB0 | ch0, 64, 0]), 0.0),
+        (bytes([0xB0 | ch0, 123, 0]), 0.0),
+        (bytes([0xE0 | ch0, 0x00, 0x40]), 0.0),
+        (bytes([0xB0 | ch0, 1, 0]), 0.0),
+        (bytes([0xD0 | ch0, 0]), 0.0),
+        (bytes([0xB0 | ch0, 10, 64]), 0.0),
     ]
-    if case.bank_msb is not None:
-        setup_midi.append((bytes([0xB0 | ((ch - 1) & 0xF), 0, case.bank_msb & 0x7F]), 0.0))
-    if case.bank_lsb is not None:
-        setup_midi.append((bytes([0xB0 | ((ch - 1) & 0xF), 32, case.bank_lsb & 0x7F]), 0.0))
 
     def _apply_cc_list(cc_items: tuple[Any, ...] | list[Any], msgs_out: list[tuple[bytes, float]]) -> None:
         for idx, setting in enumerate(cc_items):
@@ -287,7 +330,19 @@ def _render_chunked_vst(
                 _apply_cc_as_vst_param(plugin, profile.cc_to_vst_param[setting.cc], setting.val)
             else:
                 t_cc = min(0.04, idx * 0.0005)
-                msgs_out.append((bytes([0xB0 | ((ch - 1) & 0xF), setting.cc & 0x7F, setting.val & 0x7F]), t_cc))
+                msgs_out.append((bytes([0xB0 | ch0, setting.cc & 0x7F, setting.val & 0x7F]), t_cc))
+
+    if case.setup_sysex:
+        _ = plugin(setup_midi, duration=0.02, sample_rate=sample_rate, num_channels=2, reset=False)
+        setup_midi = []
+        plugin.raw_state = _wrap_juce_vst3_raw_state(case.setup_sysex)
+        if profile.post_pc_ccs:
+            _apply_cc_list(profile.post_pc_ccs, setup_midi)
+
+    if case.bank_msb is not None:
+        setup_midi.append((bytes([0xB0 | ch0, 0, case.bank_msb & 0x7F]), 0.0))
+    if case.bank_lsb is not None:
+        setup_midi.append((bytes([0xB0 | ch0, 32, case.bank_lsb & 0x7F]), 0.0))
 
     loaded_via_prm = False
     if case.program is not None:
@@ -295,7 +350,7 @@ def _render_chunked_vst(
             loader = _PRM_LOADERS.get(profile.id, _apply_sh01a_prm_patch)
             loaded_via_prm = loader(plugin, Path(profile.patch_dir), case.program)
         if not loaded_via_prm:
-            setup_midi.append((bytes([0xC0 | ((ch - 1) & 0xF), case.program & 0x7F]), 0.002))
+            setup_midi.append((bytes([0xC0 | ch0, case.program & 0x7F]), 0.002))
             _ = plugin(setup_midi, duration=0.03, sample_rate=sample_rate, num_channels=2, reset=False)
             setup_midi = []
         if profile.post_pc_ccs:
@@ -308,9 +363,9 @@ def _render_chunked_vst(
         _ = plugin(setup_midi, duration=0.05, sample_rate=sample_rate, num_channels=2, buffer_size=64, reset=False)
         note = max(0, min(127, int(case.anchor_note)))
         anchor_msgs = [
-            (bytes([0x90 | ((ch - 1) & 0xF), note, 64]), 0.0),
-            (bytes([0x80 | ((ch - 1) & 0xF), note, 0]), 0.02),
-            (bytes([0xB0 | ((ch - 1) & 0xF), 123, 0]), 0.025),
+            (bytes([0x90 | ch0, note, 64]), 0.0),
+            (bytes([0x80 | ch0, note, 0]), 0.02),
+            (bytes([0xB0 | ch0, 123, 0]), 0.025),
         ]
         _ = plugin(anchor_msgs, duration=0.08, sample_rate=sample_rate, num_channels=2, buffer_size=64, reset=False)
         setup_midi = []
@@ -319,9 +374,11 @@ def _render_chunked_vst(
         cc_list = list(profile.init_ccs if case.use_init_ccs else ()) + list(case.setup_ccs)
         _apply_cc_list(cc_list, setup_midi)
 
-    # Let parameter smoothers settle in silence (matching hardware settle_ms, capped for speed)
-    settle_s = max(0.06, min(0.25, profile.settle_ms / 1000.0))
-    _ = plugin(setup_midi, duration=settle_s, sample_rate=sample_rate, num_channels=2, reset=False)
+    # Hardware UART emulators (settle_ms >= 300) need full settle_s to clock 261-byte SysEx at 31,250 baud.
+    post_cc_settle_s = settle_s
+    if case.setup_sysex and profile.settle_ms < 300:
+        post_cc_settle_s = 0.08
+    _ = plugin(setup_midi, duration=post_cc_settle_s, sample_rate=sample_rate, num_channels=2, reset=False)
 
     # 4. Separate timeline into real MIDI events vs parameter-mapped CCs (for vst_param mode)
     total_s = case.duration_s + profile.post_roll_s
@@ -334,11 +391,17 @@ def _render_chunked_vst(
         else:
             midi_events.append((ev.t, ev.to_bytes()))
 
+    case_notes = sorted({ev.note for ev in case.events if ev.kind == "note_on"})
+    cleanup_msgs = [(bytes([0xB0 | ch0, 64, 0]), 0.0)] + [
+        (bytes([0x80 | ch0, n & 0x7F, 0]), 0.0) for n in case_notes
+    ] + [(bytes([0xB0 | ch0, 123, 0]), 0.0)]
+
     # Fast path: no mid-case VST param updates -> single process call!
     # Use buffer_size=64 (1.45 ms @ 44.1 kHz) so VST3 pitch-bend/CC events aren't quantized to 8192-sample (186 ms) blocks.
     if not param_events:
         msgs = [(b, t) for (t, b) in midi_events]
         audio = plugin(msgs, duration=total_s, sample_rate=sample_rate, num_channels=2, buffer_size=64, reset=False)
+        _ = plugin(cleanup_msgs, duration=0.01, sample_rate=sample_rate, num_channels=2, reset=False)
         return audio.T.astype(np.float32)  # (frames, 2)
 
     # Chunked path: split at every unique parameter change timestamp while keeping voices alive (reset=False)
@@ -372,7 +435,7 @@ def _render_chunked_vst(
         rendered_chunks.append(chunk_audio.T.astype(np.float32))
 
     # Release all notes at end of case so state doesn't bleed
-    _ = plugin([(bytes([0xB0 | ((ch - 1) & 0xF), 123, 0]), 0.0)], duration=0.01, sample_rate=sample_rate, num_channels=2, reset=False)
+    _ = plugin(cleanup_msgs, duration=0.01, sample_rate=sample_rate, num_channels=2, reset=False)
 
     return np.concatenate(rendered_chunks, axis=0) if rendered_chunks else np.zeros((int(total_s * sample_rate), 2), dtype=np.float32)
 
@@ -398,36 +461,37 @@ def render_suite(
         f"  CC Mode    : {profile.cc_mode}, sr={sr} Hz"
     )
 
-    plugin = pedalboard.load_plugin(str(binary))
-    case_records: dict[str, dict] = {}
-    meta_path = vsti_dir / "render_meta.json"
-    if meta_path.exists():
-        try:
-            existing = json.loads(meta_path.read_text(encoding="utf-8"))
-            case_records.update(existing.get("cases", {}))
-        except Exception:
-            pass
+    with _isolated_plugin_session_state(profile.appdata_state_dir):
+        plugin = pedalboard.load_plugin(str(binary))
+        case_records: dict[str, dict] = {}
+        meta_path = vsti_dir / "render_meta.json"
+        if meta_path.exists():
+            try:
+                existing = json.loads(meta_path.read_text(encoding="utf-8"))
+                case_records.update(existing.get("cases", {}))
+            except Exception:
+                pass
 
-    for i, case in enumerate(cases, start=1):
-        audio = _render_chunked_vst(plugin, profile, case, sample_rate=sr)
-        wav_path = vsti_dir / f"{case.id}.wav"
-        sf.write(wav_path, audio, sr, subtype="PCM_24")
+        for i, case in enumerate(cases, start=1):
+            audio = _render_chunked_vst(plugin, profile, case, sample_rate=sr)
+            wav_path = vsti_dir / f"{case.id}.wav"
+            sf.write(wav_path, audio, sr, subtype="PCM_24")
 
-        peak = float(np.max(np.abs(audio)))
-        rms = float(np.sqrt(np.mean(audio**2)))
-        case_records[case.id] = {
-            "wav": wav_path.name,
-            "duration_s": case.duration_s,
-            "post_roll_s": profile.post_roll_s,
-            "peak": peak,
-            "peak_dbfs": 20.0 * float(np.log10(max(peak, 1e-9))),
-            "rms": rms,
-            "rms_dbfs": 20.0 * float(np.log10(max(rms, 1e-9))),
-        }
-        print(
-            f"  [{i:02d}/{len(cases):02d}] {case.id:<28s} "
-            f"peak={case_records[case.id]['peak_dbfs']:6.1f} dBFS  rms={case_records[case.id]['rms_dbfs']:6.1f} dBFS"
-        )
+            peak = float(np.max(np.abs(audio)))
+            rms = float(np.sqrt(np.mean(audio**2)))
+            case_records[case.id] = {
+                "wav": wav_path.name,
+                "duration_s": case.duration_s,
+                "post_roll_s": profile.post_roll_s,
+                "peak": peak,
+                "peak_dbfs": 20.0 * float(np.log10(max(peak, 1e-9))),
+                "rms": rms,
+                "rms_dbfs": 20.0 * float(np.log10(max(rms, 1e-9))),
+            }
+            print(
+                f"  [{i:02d}/{len(cases):02d}] {case.id:<28s} "
+                f"peak={case_records[case.id]['peak_dbfs']:6.1f} dBFS  rms={case_records[case.id]['rms_dbfs']:6.1f} dBFS"
+            )
 
     meta = {
         "rendered_at_utc": datetime.now(timezone.utc).isoformat(),

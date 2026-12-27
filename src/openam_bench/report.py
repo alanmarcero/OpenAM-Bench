@@ -139,9 +139,10 @@ def compare_session(
     session_dir: str | Path,
     case_ids: list[str] | None = None,
     make_plots: bool = True,
+    hw_dir_override: str | Path | None = None,
 ) -> dict:
     sdir = Path(session_dir)
-    hw_dir = sdir / "hw"
+    hw_dir = Path(hw_dir_override) if hw_dir_override else (sdir / "hw")
     vsti_dir = sdir / "vsti"
     report_dir = sdir / "report"
     plots_dir = report_dir / "plots"

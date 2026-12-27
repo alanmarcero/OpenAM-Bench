@@ -10,7 +10,7 @@ from pathlib import Path
 from .ab_reel import build_ab_reel
 from .diagnostics import diagnose_session, summarize_preset_bank
 from .hw_capture import capture_suite, level_check, list_audio_inputs
-from .midi_io import list_midi_outputs
+from .midi_io import list_midi_inputs, list_midi_outputs
 from .report import compare_session
 from .schema import load_profile, load_suite
 from .suite_builders import SUPPORTED_PROFILES, write_suites
@@ -53,6 +53,9 @@ def _parse_case_list(raw: str | None) -> list[str] | None:
 def cmd_devices(_: argparse.Namespace) -> int:
     print("=== MIDI Outputs (Windows winmm) ===")
     for p in list_midi_outputs():
+        print(f"  [{p.index}] {p.name}")
+    print("\n=== MIDI Inputs (Windows winmm) ===")
+    for p in list_midi_inputs():
         print(f"  [{p.index}] {p.name}")
     print("\n=== Audio Inputs (sounddevice) ===")
     for d in list_audio_inputs():
@@ -129,6 +132,7 @@ def cmd_compare(args: argparse.Namespace) -> int:
         session_dir=session,
         case_ids=_parse_case_list(args.cases),
         make_plots=not args.no_plots,
+        hw_dir_override=getattr(args, "hw_dir", None),
     )
     print(
         f"\nComparison complete ({summary['cases_compared']} cases, mean match: {summary['mean_match_score']:.1f}/100)\n"
@@ -201,6 +205,7 @@ def cmd_ab_reel(args: argparse.Namespace) -> int:
         cues_dir=args.cues_dir,
         encode_mp3=args.mp3,
         ffmpeg_path=args.ffmpeg,
+        hw_dir_override=getattr(args, "hw_dir", None),
     )
     print(
         f"A/B reel complete ({res['cases_included']} cases, {res['duration_s']:.1f} s, "
@@ -269,12 +274,14 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_cmp = sub.add_parser("compare", help="Compare captured hw/ WAVs against rendered vsti/ WAVs and write report.")
     add_common_suite_args(p_cmp)
+    p_cmp.add_argument("--hw-dir", default=None, help="Optional shared hw/ WAV directory override.")
     p_cmp.add_argument("--no-plots", action="store_true", help="Skip generating PNG diagnostic plots.")
     p_cmp.set_defaults(func=cmd_compare)
 
     p_run = sub.add_parser("run", help="Run capture (unless --skip-capture) + render + compare end-to-end.")
     add_common_suite_args(p_run)
     p_run.add_argument("--skip-capture", action="store_true", help="Reuse existing hw/ captures; only re-render and compare.")
+    p_run.add_argument("--hw-dir", default=None, help="Optional shared hw/ WAV directory override.")
     p_run.add_argument("--midi-out", default=None, help="MIDI output index or substring (required unless --skip-capture).")
     p_run.add_argument("--audio-in", default=None, help="Audio input index or substring (required unless --skip-capture).")
     p_run.add_argument("--channels", default="1,2", help="1-based audio input channels.")
@@ -302,6 +309,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_ab = sub.add_parser("ab-reel", help="Build a level-normalized 1:1 Hardware vs Plugin A/B WAV/MP3 reel.")
     add_common_suite_args(p_ab)
+    p_ab.add_argument("--hw-dir", default=None, help="Optional shared hw/ WAV directory override.")
     p_ab.add_argument("--out-dir", default=None, help="Output directory (default: <session>/ab_comparison).")
     p_ab.add_argument("--target-rms", type=float, default=-18.0, help="Target integrated RMS in dBFS (default: -18.0).")
     p_ab.add_argument("--peak-ceiling", type=float, default=-1.0, help="Symmetric peak ceiling in dBFS (default: -1.0).")
