@@ -1,6 +1,6 @@
 {
   "id": "sh01a",
-  "name": "Roland SH-01A vs OpenAM-01",
+  "name": "SH-01A vs OpenAM-01",
   "vst3_path": "C:\\Users\\Alan\\Development\\OpenAM01\\build\\OpenAm01_artefacts\\Release\\VST3\\OpenAM-01.vst3",
   "midi_channel": 1,
   "cc_mode": "vst_param",
@@ -11,7 +11,7 @@
   "mono_hardware": true,
   "default_midi_port_hint": "Focusrite",
   "patch_dir": "C:\\Users\\Alan\\Development\\OpenAM01\\patches",
-  "notes": "Verified directly against physical Roland SH-01A hardware via Focusrite USB MIDI/Audio @ 44.1 kHz. Discrete switches CC 12/14/16/22/28/29/31/78/79/80 use raw integer indices 0..N-1 on SH-01A (with CC 28: 0=ENV, 1=GATE); CC 77 Transpose uses 0..127 stepped (0=L, 64=M, 127=H). OpenAM-01 receives mirrored VST3 parameters via cc_to_vst_param.",
+  "notes": "Verified directly against physical SH-01A hardware via Focusrite USB MIDI/Audio @ 44.1 kHz. Discrete switches CC 12/14/16/22/28/29/31/78/79/80 use raw integer indices 0..N-1 on SH-01A (with CC 28: 0=ENV, 1=GATE); CC 77 Transpose uses 0..127 stepped (0=L, 64=M, 127=H). OpenAM-01 receives mirrored VST3 parameters via cc_to_vst_param.",
   "vst_init_params": {
     "quality": "HIGH",
     "voices": "4 VOICES",
