@@ -1,0 +1,4165 @@
+{
+  "id": "p800_wave10_hf_q_zap_thump_sync",
+  "name": "Pro-800 Wave 10 HF Sub-Hopf GBW Q, Fast Zap/Chirp Swept Energy, VCA CV Thump & Hard-Sync Transients",
+  "profile_id": "p800",
+  "description": "High-frequency (1..6 kHz) sub-Hopf resonant Q & GBW Hopf shift, VCA-sustained & percussive fast zap-kick/acid-chirp sweeps, zero-input VCA CV thump tomography, and pitch-referenced hard-sync resonant transients.",
+  "cases": [
+    {
+      "id": "cal_saw_c4_w10",
+      "name": "Calibration Open Saw C4",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C4 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut068_res76",
+      "name": "HF Noise Formant Q Cut=68 Res=76",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=68 (R2 108), Res=76 (R2 82) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 108.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut068_res86",
+      "name": "HF Noise Formant Q Cut=68 Res=86",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=68 (R2 108), Res=86 (R2 94) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 86
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 108.0,
+        "a_resonance": 94.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut068_res92",
+      "name": "HF Noise Formant Q Cut=68 Res=92",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=68 (R2 108), Res=92 (R2 101) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 92
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 108.0,
+        "a_resonance": 101.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut076_res76",
+      "name": "HF Noise Formant Q Cut=76 Res=76",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=76 (R2 115), Res=76 (R2 82) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 115.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut076_res86",
+      "name": "HF Noise Formant Q Cut=76 Res=86",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=76 (R2 115), Res=86 (R2 94) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 86
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 115.0,
+        "a_resonance": 94.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut076_res92",
+      "name": "HF Noise Formant Q Cut=76 Res=92",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=76 (R2 115), Res=92 (R2 101) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 92
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 115.0,
+        "a_resonance": 101.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut084_res76",
+      "name": "HF Noise Formant Q Cut=84 Res=76",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=84 (R2 122), Res=76 (R2 82) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 122.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut084_res86",
+      "name": "HF Noise Formant Q Cut=84 Res=86",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=84 (R2 122), Res=86 (R2 94) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 86
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 122.0,
+        "a_resonance": 94.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut084_res92",
+      "name": "HF Noise Formant Q Cut=84 Res=92",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=84 (R2 122), Res=92 (R2 101) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 92
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 122.0,
+        "a_resonance": 101.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut092_res76",
+      "name": "HF Noise Formant Q Cut=92 Res=76",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=92 (R2 130), Res=76 (R2 82) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 92
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 130.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut092_res86",
+      "name": "HF Noise Formant Q Cut=92 Res=86",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=92 (R2 130), Res=86 (R2 94) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 92
+        },
+        {
+          "cc": 16,
+          "val": 86
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 130.0,
+        "a_resonance": 94.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut092_res92",
+      "name": "HF Noise Formant Q Cut=92 Res=92",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=92 (R2 130), Res=92 (R2 101) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 92
+        },
+        {
+          "cc": 16,
+          "val": 92
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 130.0,
+        "a_resonance": 101.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut100_res76",
+      "name": "HF Noise Formant Q Cut=100 Res=76",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=100 (R2 137), Res=76 (R2 82) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 100
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 137.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut100_res86",
+      "name": "HF Noise Formant Q Cut=100 Res=86",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=100 (R2 137), Res=86 (R2 94) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 100
+        },
+        {
+          "cc": 16,
+          "val": 86
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 137.0,
+        "a_resonance": 94.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hf_noise_q_cut100_res92",
+      "name": "HF Noise Formant Q Cut=100 Res=92",
+      "category": "hf_subhopf_q_gbw",
+      "description": "2.1s white-noise transfer at Cut=100 (R2 137), Res=92 (R2 101) measuring V3320 GBW Q boost.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 100
+        },
+        {
+          "cc": 16,
+          "val": 92
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 137.0,
+        "a_resonance": 101.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hopf_shift_cut48_res092",
+      "name": "Zero-Input Hopf Threshold Cut=48 Res=92",
+      "category": "hf_subhopf_q_gbw",
+      "description": "Zero-input self-oscillation check at Cut=48, Res=92 testing GBW phase-lag Hopf shift.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 16,
+          "val": 92
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 90.0,
+        "a_resonance": 101.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hopf_shift_cut48_res096",
+      "name": "Zero-Input Hopf Threshold Cut=48 Res=96",
+      "category": "hf_subhopf_q_gbw",
+      "description": "Zero-input self-oscillation check at Cut=48, Res=96 testing GBW phase-lag Hopf shift.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 90.0,
+        "a_resonance": 106.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hopf_shift_cut48_res100",
+      "name": "Zero-Input Hopf Threshold Cut=48 Res=100",
+      "category": "hf_subhopf_q_gbw",
+      "description": "Zero-input self-oscillation check at Cut=48, Res=100 testing GBW phase-lag Hopf shift.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 16,
+          "val": 100
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 90.0,
+        "a_resonance": 111.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hopf_shift_cut88_res092",
+      "name": "Zero-Input Hopf Threshold Cut=88 Res=92",
+      "category": "hf_subhopf_q_gbw",
+      "description": "Zero-input self-oscillation check at Cut=88, Res=92 testing GBW phase-lag Hopf shift.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 88
+        },
+        {
+          "cc": 16,
+          "val": 92
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 126.0,
+        "a_resonance": 101.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hopf_shift_cut88_res096",
+      "name": "Zero-Input Hopf Threshold Cut=88 Res=96",
+      "category": "hf_subhopf_q_gbw",
+      "description": "Zero-input self-oscillation check at Cut=88, Res=96 testing GBW phase-lag Hopf shift.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 88
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 126.0,
+        "a_resonance": 106.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_hopf_shift_cut88_res100",
+      "name": "Zero-Input Hopf Threshold Cut=88 Res=100",
+      "category": "hf_subhopf_q_gbw",
+      "description": "Zero-input self-oscillation check at Cut=88, Res=100 testing GBW phase-lag Hopf shift.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 88
+        },
+        {
+          "cc": 16,
+          "val": 100
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 126.0,
+        "a_resonance": 111.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_zap_sustvca_res120_dec20",
+      "name": "Pure Ladder Zap Sweep (VCA=100%) Res=120 Dec=20",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "Zero-input self-oscillating downward sweep (Cut=18, EnvAmt=116, VCF Dec=20, VCA Sus=127) at Res=120.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 18
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 20
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 23,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 58.0,
+        "a_resonance": 123.0,
+        "a_lpf_env_amount": 92.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 20.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_sustain": 127.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_zap_sustvca_res120_dec34",
+      "name": "Pure Ladder Zap Sweep (VCA=100%) Res=120 Dec=34",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "Zero-input self-oscillating downward sweep (Cut=18, EnvAmt=116, VCF Dec=34, VCA Sus=127) at Res=120.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 18
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 34
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 23,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 58.0,
+        "a_resonance": 123.0,
+        "a_lpf_env_amount": 92.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 34.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_sustain": 127.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_zap_sustvca_res120_dec48",
+      "name": "Pure Ladder Zap Sweep (VCA=100%) Res=120 Dec=48",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "Zero-input self-oscillating downward sweep (Cut=18, EnvAmt=116, VCF Dec=48, VCA Sus=127) at Res=120.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 18
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 48
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 23,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 58.0,
+        "a_resonance": 123.0,
+        "a_lpf_env_amount": 92.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 46.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_sustain": 127.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_zap_sustvca_res120_dec62",
+      "name": "Pure Ladder Zap Sweep (VCA=100%) Res=120 Dec=62",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "Zero-input self-oscillating downward sweep (Cut=18, EnvAmt=116, VCF Dec=62, VCA Sus=127) at Res=120.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 18
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 62
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 23,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 58.0,
+        "a_resonance": 123.0,
+        "a_lpf_env_amount": 92.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 58.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_sustain": 127.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_zap_sustvca_res127_dec20",
+      "name": "Pure Ladder Zap Sweep (VCA=100%) Res=127 Dec=20",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "Zero-input self-oscillating downward sweep (Cut=18, EnvAmt=116, VCF Dec=20, VCA Sus=127) at Res=127.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 18
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 20
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 23,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 58.0,
+        "a_resonance": 127.0,
+        "a_lpf_env_amount": 92.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 20.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_sustain": 127.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_zap_sustvca_res127_dec34",
+      "name": "Pure Ladder Zap Sweep (VCA=100%) Res=127 Dec=34",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "Zero-input self-oscillating downward sweep (Cut=18, EnvAmt=116, VCF Dec=34, VCA Sus=127) at Res=127.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 18
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 34
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 23,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 58.0,
+        "a_resonance": 127.0,
+        "a_lpf_env_amount": 92.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 34.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_sustain": 127.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_zap_sustvca_res127_dec48",
+      "name": "Pure Ladder Zap Sweep (VCA=100%) Res=127 Dec=48",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "Zero-input self-oscillating downward sweep (Cut=18, EnvAmt=116, VCF Dec=48, VCA Sus=127) at Res=127.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 18
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 48
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 23,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 58.0,
+        "a_resonance": 127.0,
+        "a_lpf_env_amount": 92.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 46.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_sustain": 127.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_zap_sustvca_res127_dec62",
+      "name": "Pure Ladder Zap Sweep (VCA=100%) Res=127 Dec=62",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "Zero-input self-oscillating downward sweep (Cut=18, EnvAmt=116, VCF Dec=62, VCA Sus=127) at Res=127.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 18
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 62
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 23,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 58.0,
+        "a_resonance": 127.0,
+        "a_lpf_env_amount": 92.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 58.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_sustain": 127.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_zap_kick4_vcadec44_vcfdec32",
+      "name": "4-Hit Analog Zap Kick VCA_Dec=44 VCF_Dec=32",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "4-hit percussive 4-pole filter kick (CC23=0, VCA Dec=44, VCF Dec=32, Cut=16, EnvAmt=114, Res=125).",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 16
+        },
+        {
+          "cc": 16,
+          "val": 125
+        },
+        {
+          "cc": 17,
+          "val": 114
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 32
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 32
+        },
+        {
+          "cc": 25,
+          "val": 0
+        },
+        {
+          "cc": 24,
+          "val": 44
+        },
+        {
+          "cc": 23,
+          "val": 0
+        },
+        {
+          "cc": 22,
+          "val": 32
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 55.0,
+        "a_resonance": 126.0,
+        "a_lpf_env_amount": 102.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 16.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_attack": 0.0,
+        "a_amp_env_decay": 24.0,
+        "a_amp_env_sustain": 0.0,
+        "a_amp_env_release": 18.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.48,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.91,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.34,
+          "dur": 0.32,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_zap_kick4_vcadec58_vcfdec44",
+      "name": "4-Hit Analog Zap Kick VCA_Dec=58 VCF_Dec=44",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "4-hit percussive 4-pole filter kick (CC23=0, VCA Dec=58, VCF Dec=44, Cut=16, EnvAmt=114, Res=125).",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 16
+        },
+        {
+          "cc": 16,
+          "val": 125
+        },
+        {
+          "cc": 17,
+          "val": 114
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 44
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 44
+        },
+        {
+          "cc": 25,
+          "val": 0
+        },
+        {
+          "cc": 24,
+          "val": 58
+        },
+        {
+          "cc": 23,
+          "val": 0
+        },
+        {
+          "cc": 22,
+          "val": 32
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 55.0,
+        "a_resonance": 126.0,
+        "a_lpf_env_amount": 102.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 24.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_attack": 0.0,
+        "a_amp_env_decay": 33.0,
+        "a_amp_env_sustain": 0.0,
+        "a_amp_env_release": 18.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.48,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.91,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.34,
+          "dur": 0.32,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_acid_chirp_up_res76",
+      "name": "Audible-Band Acid Chirp UP C2 Saw Res=76",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "C2 Saw resonant up sweep bounded inside 75 Hz..3.2 kHz (Cut=22, EnvAmt=96, Res=76).",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 22
+        },
+        {
+          "cc": 16,
+          "val": 76
+        },
+        {
+          "cc": 17,
+          "val": 96
+        },
+        {
+          "cc": 21,
+          "val": 52
+        },
+        {
+          "cc": 20,
+          "val": 64
+        },
+        {
+          "cc": 19,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 61.0,
+        "a_resonance": 82.0,
+        "a_lpf_env_amount": 68.0,
+        "a_lpf_env_attack": 15.0,
+        "a_lpf_env_decay": 42.0,
+        "a_lpf_env_sustain": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_acid_chirp_down_res76",
+      "name": "Audible-Band Acid Chirp DOWN C2 Saw Res=76",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "C2 Saw resonant down sweep bounded inside 75 Hz..3.2 kHz (Cut=22, EnvAmt=96, Res=76).",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 22
+        },
+        {
+          "cc": 16,
+          "val": 76
+        },
+        {
+          "cc": 17,
+          "val": 96
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 61.0,
+        "a_resonance": 82.0,
+        "a_lpf_env_amount": 68.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_acid_chirp_up_res88",
+      "name": "Audible-Band Acid Chirp UP C2 Saw Res=88",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "C2 Saw resonant up sweep bounded inside 75 Hz..3.2 kHz (Cut=22, EnvAmt=96, Res=88).",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 22
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 17,
+          "val": 96
+        },
+        {
+          "cc": 21,
+          "val": 52
+        },
+        {
+          "cc": 20,
+          "val": 64
+        },
+        {
+          "cc": 19,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 61.0,
+        "a_resonance": 96.0,
+        "a_lpf_env_amount": 68.0,
+        "a_lpf_env_attack": 15.0,
+        "a_lpf_env_decay": 42.0,
+        "a_lpf_env_sustain": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_acid_chirp_down_res88",
+      "name": "Audible-Band Acid Chirp DOWN C2 Saw Res=88",
+      "category": "swept_cutoff_zap_chirp",
+      "description": "C2 Saw resonant down sweep bounded inside 75 Hz..3.2 kHz (Cut=22, EnvAmt=96, Res=88).",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 22
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 17,
+          "val": 96
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 61.0,
+        "a_resonance": 96.0,
+        "a_lpf_env_amount": 68.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_vca_cv_thump_zero_in_att00",
+      "name": "Zero-Input VCA CV Thump Probe VCA_Att=0",
+      "category": "vca_thump_and_hard_sync",
+      "description": "8x gates with VCOs OFF, Noise OFF, Res=0, Open VCF, VCA Attack=0, Rel=0 isolating pure VCA CV feedthrough thump.",
+      "duration_s": 2.3,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 25,
+          "val": 0
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_amp_env_attack": 0.0,
+        "a_amp_env_release": 0.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.3,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.3,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.8,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_vca_cv_thump_zero_in_att08",
+      "name": "Zero-Input VCA CV Thump Probe VCA_Att=8",
+      "category": "vca_thump_and_hard_sync",
+      "description": "8x gates with VCOs OFF, Noise OFF, Res=0, Open VCF, VCA Attack=8, Rel=0 isolating pure VCA CV feedthrough thump.",
+      "duration_s": 2.3,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 25,
+          "val": 8
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_amp_env_attack": 6.0,
+        "a_amp_env_release": 0.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.3,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.3,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.8,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_vca_cv_thump_zero_in_att22",
+      "name": "Zero-Input VCA CV Thump Probe VCA_Att=22",
+      "category": "vca_thump_and_hard_sync",
+      "description": "8x gates with VCOs OFF, Noise OFF, Res=0, Open VCF, VCA Attack=22, Rel=0 isolating pure VCA CV feedthrough thump.",
+      "duration_s": 2.3,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 25,
+          "val": 22
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_amp_env_attack": 18.0,
+        "a_amp_env_release": 0.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.3,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.3,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.8,
+          "dur": 0.14,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_vca_fast_pluck_c1_tri_att00",
+      "name": "Fast 0ms VCA Pluck Sub-Bass C1 Triangle",
+      "category": "vca_thump_and_hard_sync",
+      "description": "4-hit C1 (32.7 Hz) Triangle bass pluck with 0ms VCA attack + fast decay testing attack punch + CV thump.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 25,
+          "val": 0
+        },
+        {
+          "cc": 24,
+          "val": 38
+        },
+        {
+          "cc": 23,
+          "val": 0
+        },
+        {
+          "cc": 22,
+          "val": 20
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0,
+        "a_amp_env_attack": 0.0,
+        "a_amp_env_decay": 36.0,
+        "a_amp_env_sustain": 0.0,
+        "a_amp_env_release": 18.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.25,
+          "note": 24,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.43,
+          "dur": 0.25,
+          "note": 24,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.81,
+          "dur": 0.25,
+          "note": 24,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.19,
+          "dur": 0.25,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_sync_ref_nosync_cc8_096",
+      "name": "Hard-Sync Slave Pitch Reference (Sync OFF) CC8=96",
+      "category": "vca_thump_and_hard_sync",
+      "description": "Unsynced Osc A Saw at C3 with CC68=64, CC8=96 to measure exact slave frequency in Hz.",
+      "duration_s": 0.9,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 96
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "C4",
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.7,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_sync_on_cc8_096_open",
+      "name": "Hard Sync Saw CC8=96 (open)",
+      "category": "vca_thump_and_hard_sync",
+      "description": "Osc B C3 master syncing Osc A Saw (CC68=64, CC8=96) through open.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 96
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "C4",
+        "a_osc_2_freq": "C2",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_sync": true,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_sync_on_cc8_096_cut72_res76",
+      "name": "Hard Sync Saw CC8=96 (cut72_res76)",
+      "category": "vca_thump_and_hard_sync",
+      "description": "Osc B C3 master syncing Osc A Saw (CC68=64, CC8=96) through cut72_res76.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 96
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "C4",
+        "a_osc_2_freq": "C2",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_sync": true,
+        "a_cutoff": 112.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_sync_on_cc8_096_cut64_res88",
+      "name": "Hard Sync Saw CC8=96 (cut64_res88)",
+      "category": "vca_thump_and_hard_sync",
+      "description": "Osc B C3 master syncing Osc A Saw (CC68=64, CC8=96) through cut64_res88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 96
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "C4",
+        "a_osc_2_freq": "C2",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_sync": true,
+        "a_cutoff": 104.0,
+        "a_resonance": 96.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_sync_ref_nosync_cc8_112",
+      "name": "Hard-Sync Slave Pitch Reference (Sync OFF) CC8=112",
+      "category": "vca_thump_and_hard_sync",
+      "description": "Unsynced Osc A Saw at C3 with CC68=64, CC8=112 to measure exact slave frequency in Hz.",
+      "duration_s": 0.9,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 112
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "C5",
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.7,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_sync_on_cc8_112_open",
+      "name": "Hard Sync Saw CC8=112 (open)",
+      "category": "vca_thump_and_hard_sync",
+      "description": "Osc B C3 master syncing Osc A Saw (CC68=64, CC8=112) through open.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 112
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "C5",
+        "a_osc_2_freq": "C2",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_sync": true,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_sync_on_cc8_112_cut72_res76",
+      "name": "Hard Sync Saw CC8=112 (cut72_res76)",
+      "category": "vca_thump_and_hard_sync",
+      "description": "Osc B C3 master syncing Osc A Saw (CC68=64, CC8=112) through cut72_res76.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 112
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "C5",
+        "a_osc_2_freq": "C2",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_sync": true,
+        "a_cutoff": 112.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w10_sync_on_cc8_112_cut64_res88",
+      "name": "Hard Sync Saw CC8=112 (cut64_res88)",
+      "category": "vca_thump_and_hard_sync",
+      "description": "Osc B C3 master syncing Osc A Saw (CC68=64, CC8=112) through cut64_res88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 112
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "C5",
+        "a_osc_2_freq": "C2",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_sync": true,
+        "a_cutoff": 104.0,
+        "a_resonance": 96.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

@@ -2906,6 +2906,195 @@ def build_r2_alanm_128() -> dict[str, Any]:
     }
 
 
+def build_p800_wave10_hf_q_zap_thump_sync() -> dict[str, Any]:
+    """Wave 10 dynamic analog-physics calibration suite:
+    1) High-frequency (1..6 kHz) sub-Hopf resonant Q & V3320 GBW phase-lag Hopf shift,
+    2) Fast swept-cutoff energy conservation (VCA-sustained downward zap kicks & upward/downward acid chirps),
+    3) Zero-input VCA fast-attack control-voltage thump & frequency-referenced Hard-Sync resonant transients."""
+    cases: list[dict[str, Any]] = [
+        {
+            "id": "cal_saw_c4_w10",
+            "name": "Calibration Open Saw C4",
+            "category": "calibration",
+            "description": "1-voice open-VCF Saw C4 baseline.",
+            "is_calibration": True,
+            "duration_s": 1.10,
+            "vst_setup_params": {"a_cutoff": 164.0, "a_resonance": 0.0, "a_osc_1_shape": "Sawtooth"},
+            "events": _note_ev(60, 0.90),
+        },
+    ]
+
+    # 1A. High-Frequency (1..6 kHz) Sub-Hopf Resonant White-Noise Q Ladder (Cut = 68, 76, 84, 92, 100 x Res = 76, 86, 92)
+    for cut_cc in (68, 76, 84, 92, 100):
+        r2_cut = round(_p800_cc15_to_r2_cutoff(cut_cc))
+        for res_cc, r2_res in [(76, 82.0), (86, 94.0), (92, 101.0)]:
+            cases.append({
+                "id": f"w10_hf_noise_q_cut{cut_cc:03d}_res{res_cc:02d}",
+                "name": f"HF Noise Formant Q Cut={cut_cc} Res={res_cc}",
+                "category": "hf_subhopf_q_gbw",
+                "description": f"2.1s white-noise transfer at Cut={cut_cc} (R2 {r2_cut}), Res={res_cc} (R2 {int(r2_res)}) measuring V3320 GBW Q boost.",
+                "duration_s": 2.35,
+                "setup_ccs": [*_osc_off_ccs(), {"cc": 37, "val": 112}, {"cc": 15, "val": cut_cc}, {"cc": 16, "val": res_cc}],
+                "vst_setup_params": {"a_osc_1_shape": "Off", "a_noise": 112.0, "a_cutoff": float(r2_cut), "a_resonance": r2_res},
+                "events": _note_ev(60, 2.10),
+            })
+
+    # 1B. Frequency-Dependent Hopf Threshold Probe (Zero-input Cut=48 vs Cut=88 across Res=92, 96, 100)
+    for cut_cc, r2_cut in [(48, 90.0), (88, 126.0)]:
+        for res_cc, r2_res in [(92, 101.0), (96, 106.0), (100, 111.0)]:
+            cases.append({
+                "id": f"w10_hopf_shift_cut{cut_cc:02d}_res{res_cc:03d}",
+                "name": f"Zero-Input Hopf Threshold Cut={cut_cc} Res={res_cc}",
+                "category": "hf_subhopf_q_gbw",
+                "description": f"Zero-input self-oscillation check at Cut={cut_cc}, Res={res_cc} testing GBW phase-lag Hopf shift.",
+                "duration_s": 0.95,
+                "setup_ccs": [*_osc_off_ccs(), {"cc": 15, "val": cut_cc}, {"cc": 16, "val": res_cc}],
+                "vst_setup_params": {"a_osc_1_shape": "Off", "a_noise": 0.0, "a_cutoff": r2_cut, "a_resonance": r2_res},
+                "events": _note_ev(60, 0.72),
+            })
+
+    # 2A. Fast Swept-Cutoff Self-Oscillating Zap Kicks (VCA Sustain=127 isolating pure 4-pole limit-cycle energy vs sweep speed!)
+    for res_cc, r2_res in [(120, 123.0), (127, 127.0)]:
+        for dec_cc, r2_dec in [(20, 20.0), (34, 34.0), (48, 46.0), (62, 58.0)]:
+            cases.append({
+                "id": f"w10_zap_sustvca_res{res_cc}_dec{dec_cc:02d}",
+                "name": f"Pure Ladder Zap Sweep (VCA=100%) Res={res_cc} Dec={dec_cc}",
+                "category": "swept_cutoff_zap_chirp",
+                "description": f"Zero-input self-oscillating downward sweep (Cut=18, EnvAmt=116, VCF Dec={dec_cc}, VCA Sus=127) at Res={res_cc}.",
+                "duration_s": 0.95,
+                "setup_ccs": [
+                    *_osc_off_ccs(), {"cc": 15, "val": 18}, {"cc": 16, "val": res_cc}, {"cc": 17, "val": 116},
+                    {"cc": 21, "val": 0}, {"cc": 20, "val": dec_cc}, {"cc": 19, "val": 0}, {"cc": 23, "val": 127},
+                ],
+                "vst_setup_params": {
+                    "a_osc_1_shape": "Off", "a_noise": 0.0, "a_cutoff": 58.0, "a_resonance": r2_res,
+                    "a_lpf_env_amount": 92.0, "a_lpf_env_attack": 0.0, "a_lpf_env_decay": r2_dec,
+                    "a_lpf_env_sustain": 0.0, "a_amp_env_sustain": 127.0, "a_program_volume": 127.0,
+                },
+                "events": _note_ev(36, 0.72),
+            })
+
+    # 2B. Complete Percussive 4-Hit Analog Zap Kick Pattern (VCA Sustain=0 on BOTH HW and VST!) + Band-Bounded Acid Chirps
+    for vca_dec, vcf_dec, r2_vca_d, r2_vcf_d in [(44, 32, 24.0, 16.0), (58, 44, 33.0, 24.0)]:
+        cases.append({
+            "id": f"w10_zap_kick4_vcadec{vca_dec}_vcfdec{vcf_dec}",
+            "name": f"4-Hit Analog Zap Kick VCA_Dec={vca_dec} VCF_Dec={vcf_dec}",
+            "category": "swept_cutoff_zap_chirp",
+            "description": f"4-hit percussive 4-pole filter kick (CC23=0, VCA Dec={vca_dec}, VCF Dec={vcf_dec}, Cut=16, EnvAmt=114, Res=125).",
+            "duration_s": 1.85,
+            "setup_ccs": [
+                *_osc_off_ccs(), {"cc": 15, "val": 16}, {"cc": 16, "val": 125}, {"cc": 17, "val": 114},
+                {"cc": 21, "val": 0}, {"cc": 20, "val": vcf_dec}, {"cc": 19, "val": 0}, {"cc": 18, "val": vcf_dec},
+                {"cc": 25, "val": 0}, {"cc": 24, "val": vca_dec}, {"cc": 23, "val": 0}, {"cc": 22, "val": 32},
+            ],
+            "vst_setup_params": {
+                "a_osc_1_shape": "Off", "a_noise": 0.0, "a_cutoff": 55.0, "a_resonance": 126.0,
+                "a_lpf_env_amount": 102.0, "a_lpf_env_attack": 0.0, "a_lpf_env_decay": r2_vcf_d, "a_lpf_env_sustain": 0.0,
+                "a_amp_env_attack": 0.0, "a_amp_env_decay": r2_vca_d, "a_amp_env_sustain": 0.0, "a_amp_env_release": 18.0,
+                "a_program_volume": 127.0,
+            },
+            "events": _phrase_ev([(36, 0.05, 0.28), (36, 0.48, 0.28), (36, 0.91, 0.28), (36, 1.34, 0.32)]),
+        })
+    for res_cc, r2_res in [(76, 82.0), (88, 96.0)]:
+        for dir_tag, att_cc, dec_cc, sus_cc, r2_att, r2_dec, r2_sus in [
+            ("up", 52, 64, 127, 15.0, 42.0, 127.0),
+            ("down", 0, 52, 0, 0.0, 38.0, 0.0),
+        ]:
+            cases.append({
+                "id": f"w10_acid_chirp_{dir_tag}_res{res_cc:02d}",
+                "name": f"Audible-Band Acid Chirp {dir_tag.upper()} C2 Saw Res={res_cc}",
+                "category": "swept_cutoff_zap_chirp",
+                "description": f"C2 Saw resonant {dir_tag} sweep bounded inside 75 Hz..3.2 kHz (Cut=22, EnvAmt=96, Res={res_cc}).",
+                "duration_s": 1.45,
+                "setup_ccs": [
+                    {"cc": 15, "val": 22}, {"cc": 16, "val": res_cc}, {"cc": 17, "val": 96},
+                    {"cc": 21, "val": att_cc}, {"cc": 20, "val": dec_cc}, {"cc": 19, "val": sus_cc},
+                ],
+                "vst_setup_params": {
+                    "a_cutoff": 61.0, "a_resonance": r2_res, "a_lpf_env_amount": 68.0,
+                    "a_lpf_env_attack": r2_att, "a_lpf_env_decay": r2_dec, "a_lpf_env_sustain": r2_sus,
+                },
+                "events": _note_ev(36, 1.20),
+            })
+
+    # 3A. Zero-Input VCA Fast-Attack Control-Voltage Feedthrough ("Analog Thump") Tomography
+    thump_evs, thump_dur = _staccato_train(36, count=8, note_dur=0.14, period=0.25)
+    for att_cc, r2_att in [(0, 0.0), (8, 6.0), (22, 18.0)]:
+        cases.append({
+            "id": f"w10_vca_cv_thump_zero_in_att{att_cc:02d}",
+            "name": f"Zero-Input VCA CV Thump Probe VCA_Att={att_cc}",
+            "category": "vca_thump_and_hard_sync",
+            "description": f"8x gates with VCOs OFF, Noise OFF, Res=0, Open VCF, VCA Attack={att_cc}, Rel=0 isolating pure VCA CV feedthrough thump.",
+            "duration_s": thump_dur,
+            "setup_ccs": [*_osc_off_ccs(), {"cc": 15, "val": 127}, {"cc": 16, "val": 0}, {"cc": 25, "val": att_cc}, {"cc": 22, "val": 0}],
+            "vst_setup_params": {
+                "a_osc_1_shape": "Off", "a_noise": 0.0, "a_cutoff": 164.0, "a_resonance": 0.0,
+                "a_amp_env_attack": r2_att, "a_amp_env_release": 0.0, "a_program_volume": 127.0,
+            },
+            "events": thump_evs,
+        })
+    cases.append({
+        "id": "w10_vca_fast_pluck_c1_tri_att00",
+        "name": "Fast 0ms VCA Pluck Sub-Bass C1 Triangle",
+        "category": "vca_thump_and_hard_sync",
+        "description": "4-hit C1 (32.7 Hz) Triangle bass pluck with 0ms VCA attack + fast decay testing attack punch + CV thump.",
+        "duration_s": 1.65,
+        "setup_ccs": [
+            {"cc": 48, "val": 0}, {"cc": 49, "val": 127},
+            {"cc": 25, "val": 0}, {"cc": 24, "val": 38}, {"cc": 23, "val": 0}, {"cc": 22, "val": 20},
+        ],
+        "vst_setup_params": {
+            "a_osc_1_shape": "Triangle", "a_program_volume": 127.0,
+            "a_amp_env_attack": 0.0, "a_amp_env_decay": 36.0, "a_amp_env_sustain": 0.0, "a_amp_env_release": 18.0,
+        },
+        "events": _phrase_ev([(24, 0.05, 0.25), (24, 0.43, 0.25), (24, 0.81, 0.25), (24, 1.19, 0.25)]),
+    })
+
+    # 3B. Exact Pitch-Referenced Hard Sync (Solo Slave Pitch Reference + Synced Open & Resonant VCF Pairs!)
+    # Measure exact Osc A pitch at CC68=64, CC8=96 (+24 st -> C4) and CC8=112 (+36 st -> C5) without sync, then with sync!
+    for cc8_val, approx_r2_note in [(96, "C4"), (112, "C5")]:
+        cases.append({
+            "id": f"w10_sync_ref_nosync_cc8_{cc8_val:03d}",
+            "name": f"Hard-Sync Slave Pitch Reference (Sync OFF) CC8={cc8_val}",
+            "category": "vca_thump_and_hard_sync",
+            "description": f"Unsynced Osc A Saw at C3 with CC68=64, CC8={cc8_val} to measure exact slave frequency in Hz.",
+            "duration_s": 0.90,
+            "setup_ccs": [{"cc": 68, "val": 64}, {"cc": 8, "val": cc8_val}, {"cc": 9, "val": 127}, {"cc": 48, "val": 127}],
+            "vst_setup_params": {"a_osc_1_freq": approx_r2_note, "a_osc_1_shape": "Sawtooth"},
+            "events": _note_ev(48, 0.70),
+        })
+        for vcf_tag, cut_cc, res_cc, r2_cut, r2_res in [
+            ("open", 127, 0, 164.0, 0.0),
+            ("cut72_res76", 72, 76, 112.0, 82.0),
+            ("cut64_res88", 64, 88, 104.0, 96.0),
+        ]:
+            cases.append({
+                "id": f"w10_sync_on_cc8_{cc8_val:03d}_{vcf_tag}",
+                "name": f"Hard Sync Saw CC8={cc8_val} ({vcf_tag})",
+                "category": "vca_thump_and_hard_sync",
+                "description": f"Osc B C3 master syncing Osc A Saw (CC68=64, CC8={cc8_val}) through {vcf_tag}.",
+                "duration_s": 1.15,
+                "setup_ccs": [
+                    {"cc": 68, "val": 64}, {"cc": 8, "val": cc8_val}, {"cc": 9, "val": 127}, {"cc": 48, "val": 127},
+                    {"cc": 69, "val": 64}, {"cc": 11, "val": 64}, {"cc": 12, "val": 0}, {"cc": 51, "val": 127},
+                    {"cc": 54, "val": 127}, {"cc": 15, "val": cut_cc}, {"cc": 16, "val": res_cc},
+                ],
+                "vst_setup_params": {
+                    "a_osc_1_freq": approx_r2_note, "a_osc_2_freq": "C2", "a_osc_2_shape": "Sawtooth",
+                    "a_osc_sync": True, "a_cutoff": r2_cut, "a_resonance": r2_res,
+                },
+                "events": _note_ev(48, 0.92),
+            })
+
+    return {
+        "id": "p800_wave10_hf_q_zap_thump_sync",
+        "name": "Pro-800 Wave 10 HF Sub-Hopf GBW Q, Fast Zap/Chirp Swept Energy, VCA CV Thump & Hard-Sync Transients",
+        "profile_id": "p800",
+        "description": "High-frequency (1..6 kHz) sub-Hopf resonant Q & GBW Hopf shift, VCA-sustained & percussive fast zap-kick/acid-chirp sweeps, zero-input VCA CV thump tomography, and pitch-referenced hard-sync resonant transients.",
+        "cases": cases,
+    }
+
+
 def main() -> None:
     SUITES_DIR.mkdir(parents=True, exist_ok=True)
     builders = [
@@ -2928,6 +3117,7 @@ def main() -> None:
         build_p800_wave7_overdrive_pulse_asymmetry,
         build_p800_wave8_final_ab_verification,
         build_p800_wave9_thermal_polymod_detune_audit,
+        build_p800_wave10_hf_q_zap_thump_sync,
         build_r2_alanm_128,
     ]
     for fn in builders:
