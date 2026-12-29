@@ -1,0 +1,905 @@
+{
+  "id": "p800_unison_bus",
+  "name": "Pro-800 1..8 Voice Analog Summing, Unison & Output Stage Suite",
+  "profile_id": "p800",
+  "description": "Per-voice VCA knee, 1..8-voice summing compression, 8-voice unison detune/crest curves, AC-coupling HPF, and HF rolloff.",
+  "cases": [
+    {
+      "id": "cal_1v_saw_vol96",
+      "name": "1-Voice Poly Saw Vol=96 C3",
+      "category": "calibration",
+      "description": "1-voice reference Saw at Vol=96, C3.",
+      "is_calibration": true,
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.05,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "vca_1v_saw_vol032",
+      "name": "1-Voice VCA Gain Curve OscA Vol=32",
+      "category": "vca_linearity",
+      "description": "1-voice Saw C3 at CC 9=32 to measure LM13700 VCA linearity & soft knee.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.95,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "vca_1v_saw_vol064",
+      "name": "1-Voice VCA Gain Curve OscA Vol=64",
+      "category": "vca_linearity",
+      "description": "1-voice Saw C3 at CC 9=64 to measure LM13700 VCA linearity & soft knee.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.95,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "vca_1v_saw_vol096",
+      "name": "1-Voice VCA Gain Curve OscA Vol=96",
+      "category": "vca_linearity",
+      "description": "1-voice Saw C3 at CC 9=96 to measure LM13700 VCA linearity & soft knee.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.95,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "vca_1v_saw_vol112",
+      "name": "1-Voice VCA Gain Curve OscA Vol=112",
+      "category": "vca_linearity",
+      "description": "1-voice Saw C3 at CC 9=112 to measure LM13700 VCA linearity & soft knee.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.95,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "vca_1v_saw_vol127",
+      "name": "1-Voice VCA Gain Curve OscA Vol=127",
+      "category": "vca_linearity",
+      "description": "1-voice Saw C3 at CC 9=127 to measure LM13700 VCA linearity & soft knee.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.95,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "vca_1v_2saws_vol127",
+      "name": "1-Voice Hot VCA 2-Saws Vol=127+127",
+      "category": "vca_linearity",
+      "description": "1-voice both Osc A + Osc B Saws at max 127 into per-voice VCA.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.05,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bus_poly_1v_1saw",
+      "name": "Analog Summing Bus 1v Poly (1-Saw Vol 127)",
+      "category": "bus_summing",
+      "description": "1v simultaneous voices (1-Saw Vol 127) summing into analog output stage.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "bus_poly_2v_1saw",
+      "name": "Analog Summing Bus 2v Poly (1-Saw Vol 127)",
+      "category": "bus_summing",
+      "description": "2v simultaneous voices (1-Saw Vol 127) summing into analog output stage.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "bus_poly_4v_1saw",
+      "name": "Analog Summing Bus 4v Poly (1-Saw Vol 127)",
+      "category": "bus_summing",
+      "description": "4v simultaneous voices (1-Saw Vol 127) summing into analog output stage.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "bus_poly_6v_1saw",
+      "name": "Analog Summing Bus 6v Poly (1-Saw Vol 127)",
+      "category": "bus_summing",
+      "description": "6v simultaneous voices (1-Saw Vol 127) summing into analog output stage.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "bus_poly_8v_1saw",
+      "name": "Analog Summing Bus 8v Poly (1-Saw Vol 127)",
+      "category": "bus_summing",
+      "description": "8v simultaneous voices (1-Saw Vol 127) summing into analog output stage.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.1,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "bus_poly_8v_2saws_hot",
+      "name": "Analog Summing Bus 8v Poly Hot (2-Saws Vol 127+127)",
+      "category": "bus_summing",
+      "description": "All 8 voices with both Osc A+B Saws at 127 summing into analog output stage (busSat knee).",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.2,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.2,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.2,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.2,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.2,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.2,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.2,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.2,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "unison_8v_det000_c3",
+      "name": "8-Voice Hardware Unison Detune=0 C3",
+      "category": "unison_stack",
+      "description": "8-voice Unison (CC 65=127) at Unison Detune CC 36=0, C3 (2.4s hold for crest factor, beating & voice cent FFT).",
+      "duration_s": 2.6,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.35,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "unison_8v_det008_c3",
+      "name": "8-Voice Hardware Unison Detune=8 C3",
+      "category": "unison_stack",
+      "description": "8-voice Unison (CC 65=127) at Unison Detune CC 36=8, C3 (2.4s hold for crest factor, beating & voice cent FFT).",
+      "duration_s": 2.6,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 8
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.35,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "unison_8v_det016_c3",
+      "name": "8-Voice Hardware Unison Detune=16 C3",
+      "category": "unison_stack",
+      "description": "8-voice Unison (CC 65=127) at Unison Detune CC 36=16, C3 (2.4s hold for crest factor, beating & voice cent FFT).",
+      "duration_s": 2.6,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 16
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.35,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "unison_8v_det028_c3",
+      "name": "8-Voice Hardware Unison Detune=28 C3",
+      "category": "unison_stack",
+      "description": "8-voice Unison (CC 65=127) at Unison Detune CC 36=28, C3 (2.4s hold for crest factor, beating & voice cent FFT).",
+      "duration_s": 2.6,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 28
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.35,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "unison_8v_det048_c3",
+      "name": "8-Voice Hardware Unison Detune=48 C3",
+      "category": "unison_stack",
+      "description": "8-voice Unison (CC 65=127) at Unison Detune CC 36=48, C3 (2.4s hold for crest factor, beating & voice cent FFT).",
+      "duration_s": 2.6,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 48
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.35,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "unison_8v_det072_c3",
+      "name": "8-Voice Hardware Unison Detune=72 C3",
+      "category": "unison_stack",
+      "description": "8-voice Unison (CC 65=127) at Unison Detune CC 36=72, C3 (2.4s hold for crest factor, beating & voice cent FFT).",
+      "duration_s": 2.6,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 72
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.35,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "unison_8v_det096_c3",
+      "name": "8-Voice Hardware Unison Detune=96 C3",
+      "category": "unison_stack",
+      "description": "8-voice Unison (CC 65=127) at Unison Detune CC 36=96, C3 (2.4s hold for crest factor, beating & voice cent FFT).",
+      "duration_s": 2.6,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 96
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.35,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "outstage_hpf_sq_24hz",
+      "name": "Output-Stage AC-Coupling HPF Step Droop (24.5 Hz Square)",
+      "category": "output_stage",
+      "description": "Low G0 (24.5 Hz) 50% Square wave through open VCF to measure flat-top RC droop (HPF corner Hz).",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.15,
+          "note": 31,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "outstage_lpf_saw_c6",
+      "name": "Output-Stage HF Rolloff (C6 1046.5 Hz Saw)",
+      "category": "output_stage",
+      "description": "High C6 (1046.5 Hz) Saw through wide-open VCF (H1..H20 spanning 1..21 kHz) to measure analog HF rolloff.",
+      "duration_s": 1.35,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.15,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "outstage_lpf_saw_g6",
+      "name": "Output-Stage HF Rolloff (G6 1568 Hz Saw)",
+      "category": "output_stage",
+      "description": "High G6 (1568 Hz) Saw through wide-open VCF (H1..H13 spanning 1.5..20.4 kHz).",
+      "duration_s": 1.35,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.15,
+          "note": 91,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

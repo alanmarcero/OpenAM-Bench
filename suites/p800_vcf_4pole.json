@@ -1,0 +1,7085 @@
+{
+  "id": "p800_vcf_4pole",
+  "name": "Pro-800 V3320 4-Pole Curtis Ladder Physics Suite",
+  "profile_id": "p800",
+  "description": "White-noise transfer PSDs, self-oscillation threshold & OTA harmonics, passband bass droop, and nonlinear drive.",
+  "cases": [
+    {
+      "id": "cal_open_saw_c3",
+      "name": "Reference 1v Saw C3 Open VCF",
+      "category": "calibration",
+      "description": "1-voice Osc A Saw (Vol 127) at C3 with wide-open VCF (Cut=127, Res=0).",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_ref_open_cut127_res0",
+      "name": "Open-VCF White Noise PSD Reference",
+      "category": "vcf_noise_psd",
+      "description": "2.2s pure white noise through open VCF (Cut=127, Res=0) to deconvolve noise source tilt.",
+      "duration_s": 2.4,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 87,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.15,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res000",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=0",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=0.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res024",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=24",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=24.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 24
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res048",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=48",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=48.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 48
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res064",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=64",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=64.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res080",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=80",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=80.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res092",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=92",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=92.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 92
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res100",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=100",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=100.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 100
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res108",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=108",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=108.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res114",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=114",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=114.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res120",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=120",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=120.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut44_275hz_res127",
+      "name": "White Noise Transfer Cut=44 (275hz) Res=127",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=44, CC 16=127.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res000",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=0",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=0.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res024",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=24",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=24.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 24
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res048",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=48",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=48.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 48
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res064",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=64",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=64.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res080",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=80",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=80.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res092",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=92",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=92.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 92
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res100",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=100",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=100.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 100
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res108",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=108",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=108.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res114",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=114",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=114.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res120",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=120",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=120.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut67_1khz_res127",
+      "name": "White Noise Transfer Cut=67 (1khz) Res=127",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=67, CC 16=127.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res000",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=0",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=0.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res024",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=24",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=24.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 24
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res048",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=48",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=48.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 48
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res064",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=64",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=64.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res080",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=80",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=80.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res092",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=92",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=92.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 92
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res100",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=100",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=100.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 100
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res108",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=108",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=108.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res114",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=114",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=114.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res120",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=120",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=120.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "noise_cut93_3k8hz_res127",
+      "name": "White Noise Transfer Cut=93 (3k8hz) Res=127",
+      "category": "vcf_noise_psd",
+      "description": "Long-averaged white-noise PSD at CC 15=93, CC 16=127.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 93
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut48_res088",
+      "name": "Zero-Input Self-Osc Cut=48 Res=88",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=48, Res=88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut48_res096",
+      "name": "Zero-Input Self-Osc Cut=48 Res=96",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=48, Res=96.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut48_res102",
+      "name": "Zero-Input Self-Osc Cut=48 Res=102",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=48, Res=102.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 102
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut48_res106",
+      "name": "Zero-Input Self-Osc Cut=48 Res=106",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=48, Res=106.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 106
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut48_res110",
+      "name": "Zero-Input Self-Osc Cut=48 Res=110",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=48, Res=110.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 110
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut48_res114",
+      "name": "Zero-Input Self-Osc Cut=48 Res=114",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=48, Res=114.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut48_res118",
+      "name": "Zero-Input Self-Osc Cut=48 Res=118",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=48, Res=118.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut48_res122",
+      "name": "Zero-Input Self-Osc Cut=48 Res=122",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=48, Res=122.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 122
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut48_res127",
+      "name": "Zero-Input Self-Osc Cut=48 Res=127",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=48, Res=127.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut64_res088",
+      "name": "Zero-Input Self-Osc Cut=64 Res=88",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=64, Res=88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut64_res096",
+      "name": "Zero-Input Self-Osc Cut=64 Res=96",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=64, Res=96.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut64_res102",
+      "name": "Zero-Input Self-Osc Cut=64 Res=102",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=64, Res=102.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 102
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut64_res106",
+      "name": "Zero-Input Self-Osc Cut=64 Res=106",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=64, Res=106.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 106
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut64_res110",
+      "name": "Zero-Input Self-Osc Cut=64 Res=110",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=64, Res=110.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 110
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut64_res114",
+      "name": "Zero-Input Self-Osc Cut=64 Res=114",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=64, Res=114.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut64_res118",
+      "name": "Zero-Input Self-Osc Cut=64 Res=118",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=64, Res=118.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut64_res122",
+      "name": "Zero-Input Self-Osc Cut=64 Res=122",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=64, Res=122.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 122
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut64_res127",
+      "name": "Zero-Input Self-Osc Cut=64 Res=127",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=64, Res=127.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut80_res088",
+      "name": "Zero-Input Self-Osc Cut=80 Res=88",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=80, Res=88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut80_res096",
+      "name": "Zero-Input Self-Osc Cut=80 Res=96",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=80, Res=96.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut80_res102",
+      "name": "Zero-Input Self-Osc Cut=80 Res=102",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=80, Res=102.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 102
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut80_res106",
+      "name": "Zero-Input Self-Osc Cut=80 Res=106",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=80, Res=106.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 106
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut80_res110",
+      "name": "Zero-Input Self-Osc Cut=80 Res=110",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=80, Res=110.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 110
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut80_res114",
+      "name": "Zero-Input Self-Osc Cut=80 Res=114",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=80, Res=114.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut80_res118",
+      "name": "Zero-Input Self-Osc Cut=80 Res=118",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=80, Res=118.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut80_res122",
+      "name": "Zero-Input Self-Osc Cut=80 Res=122",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=80, Res=122.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 122
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut80_res127",
+      "name": "Zero-Input Self-Osc Cut=80 Res=127",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=80, Res=127.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut96_res088",
+      "name": "Zero-Input Self-Osc Cut=96 Res=88",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=96, Res=88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut96_res096",
+      "name": "Zero-Input Self-Osc Cut=96 Res=96",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=96, Res=96.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut96_res102",
+      "name": "Zero-Input Self-Osc Cut=96 Res=102",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=96, Res=102.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 102
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut96_res106",
+      "name": "Zero-Input Self-Osc Cut=96 Res=106",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=96, Res=106.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 106
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut96_res110",
+      "name": "Zero-Input Self-Osc Cut=96 Res=110",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=96, Res=110.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 110
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut96_res114",
+      "name": "Zero-Input Self-Osc Cut=96 Res=114",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=96, Res=114.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut96_res118",
+      "name": "Zero-Input Self-Osc Cut=96 Res=118",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=96, Res=118.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut96_res122",
+      "name": "Zero-Input Self-Osc Cut=96 Res=122",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=96, Res=122.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 122
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "selfosc_cut96_res127",
+      "name": "Zero-Input Self-Osc Cut=96 Res=127",
+      "category": "vcf_selfosc",
+      "description": "Oscillators & Noise completely off; measures exact k_osc onset, amplitude, and H2/H3 distortion at Cut=96, Res=127.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "droop_1saw_c2_cut72_res000",
+      "name": "Passband Bass Droop 1-Saw C2 Cut=72 Res=0",
+      "category": "vcf_bass_droop",
+      "description": "C2 (65.4 Hz) Saw well below ~1.3 kHz cutoff (CC 15=72) across Res=0 to measure fundamental passband loss.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "droop_1saw_c2_cut72_res032",
+      "name": "Passband Bass Droop 1-Saw C2 Cut=72 Res=32",
+      "category": "vcf_bass_droop",
+      "description": "C2 (65.4 Hz) Saw well below ~1.3 kHz cutoff (CC 15=72) across Res=32 to measure fundamental passband loss.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "droop_1saw_c2_cut72_res064",
+      "name": "Passband Bass Droop 1-Saw C2 Cut=72 Res=64",
+      "category": "vcf_bass_droop",
+      "description": "C2 (65.4 Hz) Saw well below ~1.3 kHz cutoff (CC 15=72) across Res=64 to measure fundamental passband loss.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "droop_1saw_c2_cut72_res088",
+      "name": "Passband Bass Droop 1-Saw C2 Cut=72 Res=88",
+      "category": "vcf_bass_droop",
+      "description": "C2 (65.4 Hz) Saw well below ~1.3 kHz cutoff (CC 15=72) across Res=88 to measure fundamental passband loss.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "droop_1saw_c2_cut72_res104",
+      "name": "Passband Bass Droop 1-Saw C2 Cut=72 Res=104",
+      "category": "vcf_bass_droop",
+      "description": "C2 (65.4 Hz) Saw well below ~1.3 kHz cutoff (CC 15=72) across Res=104 to measure fundamental passband loss.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "droop_1saw_c2_cut72_res116",
+      "name": "Passband Bass Droop 1-Saw C2 Cut=72 Res=116",
+      "category": "vcf_bass_droop",
+      "description": "C2 (65.4 Hz) Saw well below ~1.3 kHz cutoff (CC 15=72) across Res=116 to measure fundamental passband loss.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "droop_1saw_c2_cut72_res127",
+      "name": "Passband Bass Droop 1-Saw C2 Cut=72 Res=127",
+      "category": "vcf_bass_droop",
+      "description": "C2 (65.4 Hz) Saw well below ~1.3 kHz cutoff (CC 15=72) across Res=127 to measure fundamental passband loss.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol64_1saw_cut67_res000",
+      "name": "VCF Input Drive vol64_1saw Cut=67 Res=0",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol64_1saw at Cut=67, Res=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol64_1saw_cut67_res088",
+      "name": "VCF Input Drive vol64_1saw Cut=67 Res=88",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol64_1saw at Cut=67, Res=88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol64_1saw_cut67_res120",
+      "name": "VCF Input Drive vol64_1saw Cut=67 Res=120",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol64_1saw at Cut=67, Res=120.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol96_1saw_cut67_res000",
+      "name": "VCF Input Drive vol96_1saw Cut=67 Res=0",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol96_1saw at Cut=67, Res=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol96_1saw_cut67_res088",
+      "name": "VCF Input Drive vol96_1saw Cut=67 Res=88",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol96_1saw at Cut=67, Res=88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol96_1saw_cut67_res120",
+      "name": "VCF Input Drive vol96_1saw Cut=67 Res=120",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol96_1saw at Cut=67, Res=120.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol127_1saw_cut67_res000",
+      "name": "VCF Input Drive vol127_1saw Cut=67 Res=0",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol127_1saw at Cut=67, Res=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol127_1saw_cut67_res088",
+      "name": "VCF Input Drive vol127_1saw Cut=67 Res=88",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol127_1saw at Cut=67, Res=88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol127_1saw_cut67_res120",
+      "name": "VCF Input Drive vol127_1saw Cut=67 Res=120",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol127_1saw at Cut=67, Res=120.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol127_2saw_cut67_res000",
+      "name": "VCF Input Drive vol127_2saw Cut=67 Res=0",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol127_2saw at Cut=67, Res=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol127_2saw_cut67_res088",
+      "name": "VCF Input Drive vol127_2saw Cut=67 Res=88",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol127_2saw at Cut=67, Res=88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol127_2saw_cut67_res120",
+      "name": "VCF Input Drive vol127_2saw Cut=67 Res=120",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol127_2saw at Cut=67, Res=120.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol127_2saw_nz_cut67_res000",
+      "name": "VCF Input Drive vol127_2saw_nz Cut=67 Res=0",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol127_2saw_nz at Cut=67, Res=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol127_2saw_nz_cut67_res088",
+      "name": "VCF Input Drive vol127_2saw_nz Cut=67 Res=88",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol127_2saw_nz at Cut=67, Res=88.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drive_vol127_2saw_nz_cut67_res120",
+      "name": "VCF Input Drive vol127_2saw_nz Cut=67 Res=120",
+      "category": "vcf_drive",
+      "description": "Ladder input saturation & resonance compression under vol127_2saw_nz at Cut=67, Res=120.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 67
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

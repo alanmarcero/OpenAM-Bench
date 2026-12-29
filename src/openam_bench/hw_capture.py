@@ -101,7 +101,7 @@ def _send_case_setup(
     midi_out.send_cc(ch, 10, 64)
 
     if case.setup_sysex:
-        midi_out.send_bytes(case.setup_sysex[:261])
+        midi_out.send_bytes(case.setup_sysex)
         time.sleep(profile.settle_ms / 1000.0)
         for setting in profile.post_pc_ccs:
             midi_out.send_cc(ch, setting.cc, setting.val)

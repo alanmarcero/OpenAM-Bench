@@ -11,7 +11,7 @@ from openam_bench.vst_render import inspect_vst3, resolve_vst3_binary
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
 
-@pytest.mark.parametrize("pid", ["sh01a", "nl3", "jp08"])
+@pytest.mark.parametrize("pid", ["sh01a", "nl3", "jp08", "p800"])
 def test_profile_and_suite_load_cleanly(pid: str) -> None:
     profile = load_profile(REPO_ROOT / "profiles" / f"{pid}.json")
     suite = load_suite(REPO_ROOT / "suites" / f"{pid}_core.json", default_channel=profile.midi_channel)
@@ -30,7 +30,7 @@ def test_profile_and_suite_load_cleanly(pid: str) -> None:
             assert len(raw) >= 2
 
 
-@pytest.mark.parametrize("pid", ["sh01a", "nl3", "nl3_hw", "jp08"])
+@pytest.mark.parametrize("pid", ["sh01a", "nl3", "nl3_hw", "jp08", "p800"])
 def test_profile_vst_params_exist_in_local_plugin(pid: str) -> None:
     profile = load_profile(REPO_ROOT / "profiles" / f"{pid}.json")
     vst_path = Path(profile.vst3_path)

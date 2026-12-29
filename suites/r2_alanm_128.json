@@ -1,0 +1,8328 @@
+{
+  "id": "r2_alanm_128",
+  "name": "OpenAM-R2 All 128 Alan M Prophet '08 Patches Regression Suite",
+  "profile_id": "p800",
+  "description": "Renders all 128 embedded Prophet '08 patches before and after Curtis analog-physics calibration to enforce zero patch breakage.",
+  "cases": [
+    {
+      "id": "p001_alanm",
+      "name": "Alan M '08 Patch 2-001",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-001.",
+      "is_calibration": true,
+      "use_init_ccs": false,
+      "program": 0,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p002_alanm",
+      "name": "Alan M '08 Patch 2-002",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-002.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 1,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p003_alanm",
+      "name": "Alan M '08 Patch 2-003",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-003.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 2,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p004_alanm",
+      "name": "Alan M '08 Patch 2-004",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-004.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 3,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p005_alanm",
+      "name": "Alan M '08 Patch 2-005",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-005.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 4,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p006_alanm",
+      "name": "Alan M '08 Patch 2-006",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-006.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 5,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p007_alanm",
+      "name": "Alan M '08 Patch 2-007",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-007.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 6,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p008_alanm",
+      "name": "Alan M '08 Patch 2-008",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-008.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 7,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p009_alanm",
+      "name": "Alan M '08 Patch 2-009",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-009.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 8,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p010_alanm",
+      "name": "Alan M '08 Patch 2-010",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-010.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 9,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p011_alanm",
+      "name": "Alan M '08 Patch 2-011",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-011.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 10,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p012_alanm",
+      "name": "Alan M '08 Patch 2-012",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-012.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 11,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p013_alanm",
+      "name": "Alan M '08 Patch 2-013",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-013.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 12,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p014_alanm",
+      "name": "Alan M '08 Patch 2-014",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-014.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 13,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p015_alanm",
+      "name": "Alan M '08 Patch 2-015",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-015.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 14,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p016_alanm",
+      "name": "Alan M '08 Patch 2-016",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-016.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 15,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p017_alanm",
+      "name": "Alan M '08 Patch 2-017",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-017.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 16,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p018_alanm",
+      "name": "Alan M '08 Patch 2-018",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-018.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 17,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p019_alanm",
+      "name": "Alan M '08 Patch 2-019",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-019.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 18,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p020_alanm",
+      "name": "Alan M '08 Patch 2-020",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-020.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 19,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p021_alanm",
+      "name": "Alan M '08 Patch 2-021",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-021.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 20,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p022_alanm",
+      "name": "Alan M '08 Patch 2-022",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-022.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 21,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p023_alanm",
+      "name": "Alan M '08 Patch 2-023",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-023.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 22,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p024_alanm",
+      "name": "Alan M '08 Patch 2-024",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-024.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 23,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p025_alanm",
+      "name": "Alan M '08 Patch 2-025",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-025.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 24,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p026_alanm",
+      "name": "Alan M '08 Patch 2-026",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-026.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 25,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p027_alanm",
+      "name": "Alan M '08 Patch 2-027",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-027.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 26,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p028_alanm",
+      "name": "Alan M '08 Patch 2-028",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-028.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 27,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p029_alanm",
+      "name": "Alan M '08 Patch 2-029",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-029.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 28,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p030_alanm",
+      "name": "Alan M '08 Patch 2-030",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-030.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 29,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p031_alanm",
+      "name": "Alan M '08 Patch 2-031",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-031.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 30,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p032_alanm",
+      "name": "Alan M '08 Patch 2-032",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-032.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 31,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p033_alanm",
+      "name": "Alan M '08 Patch 2-033",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-033.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 32,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p034_alanm",
+      "name": "Alan M '08 Patch 2-034",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-034.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 33,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p035_alanm",
+      "name": "Alan M '08 Patch 2-035",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-035.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 34,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p036_alanm",
+      "name": "Alan M '08 Patch 2-036",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-036.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 35,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p037_alanm",
+      "name": "Alan M '08 Patch 2-037",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-037.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 36,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p038_alanm",
+      "name": "Alan M '08 Patch 2-038",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-038.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 37,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p039_alanm",
+      "name": "Alan M '08 Patch 2-039",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-039.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 38,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p040_alanm",
+      "name": "Alan M '08 Patch 2-040",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-040.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 39,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p041_alanm",
+      "name": "Alan M '08 Patch 2-041",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-041.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 40,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p042_alanm",
+      "name": "Alan M '08 Patch 2-042",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-042.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 41,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p043_alanm",
+      "name": "Alan M '08 Patch 2-043",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-043.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 42,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p044_alanm",
+      "name": "Alan M '08 Patch 2-044",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-044.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 43,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p045_alanm",
+      "name": "Alan M '08 Patch 2-045",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-045.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 44,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p046_alanm",
+      "name": "Alan M '08 Patch 2-046",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-046.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 45,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p047_alanm",
+      "name": "Alan M '08 Patch 2-047",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-047.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 46,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p048_alanm",
+      "name": "Alan M '08 Patch 2-048",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-048.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 47,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p049_alanm",
+      "name": "Alan M '08 Patch 2-049",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-049.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 48,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p050_alanm",
+      "name": "Alan M '08 Patch 2-050",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-050.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 49,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p051_alanm",
+      "name": "Alan M '08 Patch 2-051",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-051.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 50,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p052_alanm",
+      "name": "Alan M '08 Patch 2-052",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-052.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 51,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p053_alanm",
+      "name": "Alan M '08 Patch 2-053",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-053.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 52,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p054_alanm",
+      "name": "Alan M '08 Patch 2-054",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-054.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 53,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p055_alanm",
+      "name": "Alan M '08 Patch 2-055",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-055.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 54,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p056_alanm",
+      "name": "Alan M '08 Patch 2-056",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-056.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 55,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p057_alanm",
+      "name": "Alan M '08 Patch 2-057",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-057.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 56,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p058_alanm",
+      "name": "Alan M '08 Patch 2-058",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-058.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 57,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p059_alanm",
+      "name": "Alan M '08 Patch 2-059",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-059.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 58,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p060_alanm",
+      "name": "Alan M '08 Patch 2-060",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-060.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 59,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p061_alanm",
+      "name": "Alan M '08 Patch 2-061",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-061.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 60,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p062_alanm",
+      "name": "Alan M '08 Patch 2-062",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-062.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 61,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p063_alanm",
+      "name": "Alan M '08 Patch 2-063",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-063.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 62,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p064_alanm",
+      "name": "Alan M '08 Patch 2-064",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-064.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 63,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p065_alanm",
+      "name": "Alan M '08 Patch 2-065",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-065.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 64,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p066_alanm",
+      "name": "Alan M '08 Patch 2-066",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-066.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 65,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p067_alanm",
+      "name": "Alan M '08 Patch 2-067",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-067.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 66,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p068_alanm",
+      "name": "Alan M '08 Patch 2-068",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-068.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 67,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p069_alanm",
+      "name": "Alan M '08 Patch 2-069",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-069.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 68,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p070_alanm",
+      "name": "Alan M '08 Patch 2-070",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-070.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 69,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p071_alanm",
+      "name": "Alan M '08 Patch 2-071",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-071.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 70,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p072_alanm",
+      "name": "Alan M '08 Patch 2-072",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-072.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 71,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p073_alanm",
+      "name": "Alan M '08 Patch 2-073",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-073.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 72,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p074_alanm",
+      "name": "Alan M '08 Patch 2-074",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-074.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 73,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p075_alanm",
+      "name": "Alan M '08 Patch 2-075",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-075.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 74,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p076_alanm",
+      "name": "Alan M '08 Patch 2-076",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-076.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 75,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p077_alanm",
+      "name": "Alan M '08 Patch 2-077",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-077.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 76,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p078_alanm",
+      "name": "Alan M '08 Patch 2-078",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-078.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 77,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p079_alanm",
+      "name": "Alan M '08 Patch 2-079",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-079.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 78,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p080_alanm",
+      "name": "Alan M '08 Patch 2-080",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-080.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 79,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p081_alanm",
+      "name": "Alan M '08 Patch 2-081",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-081.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 80,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p082_alanm",
+      "name": "Alan M '08 Patch 2-082",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-082.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 81,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p083_alanm",
+      "name": "Alan M '08 Patch 2-083",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-083.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 82,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p084_alanm",
+      "name": "Alan M '08 Patch 2-084",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-084.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 83,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p085_alanm",
+      "name": "Alan M '08 Patch 2-085",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-085.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 84,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p086_alanm",
+      "name": "Alan M '08 Patch 2-086",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-086.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 85,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p087_alanm",
+      "name": "Alan M '08 Patch 2-087",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-087.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 86,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p088_alanm",
+      "name": "Alan M '08 Patch 2-088",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-088.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 87,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p089_alanm",
+      "name": "Alan M '08 Patch 2-089",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-089.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 88,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p090_alanm",
+      "name": "Alan M '08 Patch 2-090",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-090.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 89,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p091_alanm",
+      "name": "Alan M '08 Patch 2-091",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-091.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 90,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p092_alanm",
+      "name": "Alan M '08 Patch 2-092",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-092.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 91,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p093_alanm",
+      "name": "Alan M '08 Patch 2-093",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-093.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 92,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p094_alanm",
+      "name": "Alan M '08 Patch 2-094",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-094.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 93,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p095_alanm",
+      "name": "Alan M '08 Patch 2-095",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-095.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 94,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p096_alanm",
+      "name": "Alan M '08 Patch 2-096",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-096.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 95,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p097_alanm",
+      "name": "Alan M '08 Patch 2-097",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-097.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 96,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p098_alanm",
+      "name": "Alan M '08 Patch 2-098",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-098.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 97,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p099_alanm",
+      "name": "Alan M '08 Patch 2-099",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-099.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 98,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p100_alanm",
+      "name": "Alan M '08 Patch 2-100",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-100.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 99,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p101_alanm",
+      "name": "Alan M '08 Patch 2-101",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-101.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 100,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p102_alanm",
+      "name": "Alan M '08 Patch 2-102",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-102.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 101,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p103_alanm",
+      "name": "Alan M '08 Patch 2-103",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-103.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 102,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p104_alanm",
+      "name": "Alan M '08 Patch 2-104",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-104.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 103,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p105_alanm",
+      "name": "Alan M '08 Patch 2-105",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-105.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 104,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p106_alanm",
+      "name": "Alan M '08 Patch 2-106",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-106.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 105,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p107_alanm",
+      "name": "Alan M '08 Patch 2-107",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-107.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 106,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p108_alanm",
+      "name": "Alan M '08 Patch 2-108",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-108.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 107,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p109_alanm",
+      "name": "Alan M '08 Patch 2-109",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-109.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 108,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p110_alanm",
+      "name": "Alan M '08 Patch 2-110",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-110.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 109,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p111_alanm",
+      "name": "Alan M '08 Patch 2-111",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-111.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 110,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p112_alanm",
+      "name": "Alan M '08 Patch 2-112",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-112.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 111,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p113_alanm",
+      "name": "Alan M '08 Patch 2-113",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-113.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 112,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p114_alanm",
+      "name": "Alan M '08 Patch 2-114",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-114.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 113,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p115_alanm",
+      "name": "Alan M '08 Patch 2-115",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-115.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 114,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p116_alanm",
+      "name": "Alan M '08 Patch 2-116",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-116.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 115,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p117_alanm",
+      "name": "Alan M '08 Patch 2-117",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-117.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 116,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p118_alanm",
+      "name": "Alan M '08 Patch 2-118",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-118.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 117,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p119_alanm",
+      "name": "Alan M '08 Patch 2-119",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-119.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 118,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p120_alanm",
+      "name": "Alan M '08 Patch 2-120",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-120.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 119,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p121_alanm",
+      "name": "Alan M '08 Patch 2-121",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-121.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 120,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p122_alanm",
+      "name": "Alan M '08 Patch 2-122",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-122.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 121,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p123_alanm",
+      "name": "Alan M '08 Patch 2-123",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-123.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 122,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p124_alanm",
+      "name": "Alan M '08 Patch 2-124",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-124.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 123,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p125_alanm",
+      "name": "Alan M '08 Patch 2-125",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-125.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 124,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p126_alanm",
+      "name": "Alan M '08 Patch 2-126",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-126.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 125,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p127_alanm",
+      "name": "Alan M '08 Patch 2-127",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-127.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 126,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "p128_alanm",
+      "name": "Alan M '08 Patch 2-128",
+      "category": "preset_regression",
+      "description": "Pre/post calibration regression render for embedded Prophet '08 program 2-128.",
+      "is_calibration": false,
+      "use_init_ccs": false,
+      "program": 127,
+      "vst_setup_params": {
+        "voices": "24 Voice"
+      },
+      "duration_s": 1.45,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.04,
+          "dur": 0.36,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.44,
+          "dur": 0.36,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.84,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.29,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    }
+  ]
+}

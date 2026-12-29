@@ -50,7 +50,9 @@ def _apply_vst_param_value(plugin: Any, param_name: str, value: Any) -> None:
     if lo is None and hi is None and valid_values and (isinstance(value, int) or value < 0.0 or value > 1.0):
         raise ValueError(f"Parameter {param_name!r} requires a choice string (e.g. {valid_values[0]!r}), got {value!r}")
     if isinstance(value, (int, float)):
-        if lo is not None and hi is not None and (value < 0.0 or value > 1.0 or (hi > 1.0 and isinstance(value, int))):
+        if lo is not None and hi is not None and (
+            (np.isfinite(lo) and lo < 0.0) or value < 0.0 or value > 1.0 or (hi > 1.0 and isinstance(value, int))
+        ):
             setattr(plugin, param_name, value)
             return
         param.raw_value = float(value)
@@ -271,7 +273,7 @@ def _wrap_juce_vst3_raw_state(payload: bytes) -> bytes:
 
 @contextmanager
 def _isolated_plugin_session_state(appdata_state_dir: str) -> Iterator[None]:
-    """Temporarily hide %APPDATA%/<dir>/last-state-plugin.bin so local DAW drift/FX never pollute renders."""
+    """Temporarily hide %APPDATA%/<dir> session & extended-preferences files so local DAW state never pollutes renders."""
     if not appdata_state_dir:
         yield
         return
@@ -279,17 +281,25 @@ def _isolated_plugin_session_state(appdata_state_dir: str) -> Iterator[None]:
     if not appdata:
         yield
         return
-    state_bin = Path(appdata) / appdata_state_dir / "last-state-plugin.bin"
-    saved_bytes: bytes | None = state_bin.read_bytes() if state_bin.exists() else None
-    if saved_bytes is not None:
-        state_bin.unlink(missing_ok=True)
+    base_dir = Path(appdata) / appdata_state_dir
+    targets = [base_dir / "last-state-plugin.bin", base_dir / "extended-preferences.xml"]
+    saved: list[tuple[Path, bytes | None]] = []
+    for p in targets:
+        try:
+            raw = p.read_bytes()
+        except FileNotFoundError:
+            raw = None
+        saved.append((p, raw))
+        if raw is not None:
+            p.unlink(missing_ok=True)
     try:
         yield
     finally:
-        state_bin.unlink(missing_ok=True)
-        if saved_bytes is not None:
-            state_bin.parent.mkdir(parents=True, exist_ok=True)
-            state_bin.write_bytes(saved_bytes)
+        for p, raw in saved:
+            p.unlink(missing_ok=True)
+            if raw is not None:
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_bytes(raw)
 
 
 def _render_chunked_vst(
@@ -328,7 +338,7 @@ def _render_chunked_vst(
         for idx, setting in enumerate(cc_items):
             if profile.cc_mode == "vst_param" and setting.cc in profile.cc_to_vst_param:
                 _apply_cc_as_vst_param(plugin, profile.cc_to_vst_param[setting.cc], setting.val)
-            else:
+            elif profile.cc_mode != "vst_param" or profile.forward_unmapped_ccs:
                 t_cc = min(0.04, idx * 0.0005)
                 msgs_out.append((bytes([0xB0 | ch0, setting.cc & 0x7F, setting.val & 0x7F]), t_cc))
 
@@ -374,6 +384,9 @@ def _render_chunked_vst(
         cc_list = list(profile.init_ccs if case.use_init_ccs else ()) + list(case.setup_ccs)
         _apply_cc_list(cc_list, setup_midi)
 
+    for k, v in case.vst_setup_params.items():
+        _apply_vst_param_value(plugin, k, v)
+
     # Hardware UART emulators (settle_ms >= 300) need full settle_s to clock 261-byte SysEx at 31,250 baud.
     post_cc_settle_s = settle_s
     if case.setup_sysex and profile.settle_ms < 300:
@@ -386,8 +399,11 @@ def _render_chunked_vst(
     midi_events: list[tuple[float, bytes]] = []
 
     for ev in case.events:
-        if ev.kind == "cc" and profile.cc_mode == "vst_param" and ev.cc in profile.cc_to_vst_param:
-            param_events.append((ev.t, profile.cc_to_vst_param[ev.cc], ev.val))
+        if ev.kind == "cc" and profile.cc_mode == "vst_param":
+            if ev.cc in profile.cc_to_vst_param:
+                param_events.append((ev.t, profile.cc_to_vst_param[ev.cc], ev.val))
+            elif profile.forward_unmapped_ccs:
+                midi_events.append((ev.t, ev.to_bytes()))
         else:
             midi_events.append((ev.t, ev.to_bytes()))
 

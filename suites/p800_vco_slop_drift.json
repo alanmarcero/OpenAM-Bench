@@ -1,0 +1,241 @@
+{
+  "id": "p800_vco_slop_drift",
+  "name": "Pro-800 V3340 Analog VCO Thermal Drift & Waveshape Suite",
+  "profile_id": "p800",
+  "description": "35-second continuous V3340 thermal drift captures (Osc A, Osc B Tri, Dual-VCO) and open-VCF VCO waveshape references.",
+  "cases": [
+    {
+      "id": "cal_saw_c4",
+      "name": "Calibration Saw C4",
+      "category": "calibration",
+      "description": "Reference 1-voice Saw C4.",
+      "is_calibration": true,
+      "duration_s": 1.0,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.8,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drift_35s_osca_tri_like_c3",
+      "name": "35s Held V3340 Osc A Saw C3 Thermal Drift",
+      "category": "vco_drift",
+      "description": "35-second continuous held V3340 Osc A at C3 for f0(t) wander PSD and correlation time tau.",
+      "duration_s": 35.4,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 35.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drift_35s_osca_saw_c4",
+      "name": "35s Held V3340 Osc A Saw C4 Thermal Drift",
+      "category": "vco_drift",
+      "description": "35-second continuous held V3340 Osc A at C4 for f0(t) wander PSD and correlation time tau.",
+      "duration_s": 35.4,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 35.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drift_35s_osca_saw_c5",
+      "name": "35s Held V3340 Osc A Saw C5 Thermal Drift",
+      "category": "vco_drift",
+      "description": "35-second continuous held V3340 Osc A at C5 for f0(t) wander PSD and correlation time tau.",
+      "duration_s": 35.4,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 35.0,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drift_35s_oscb_tri_c4",
+      "name": "35s Held V3340 Osc B Triangle C4 Thermal Drift",
+      "category": "vco_drift",
+      "description": "35-second continuous held V3340 Osc B Triangle at C4 for sub-0.1-cent fundamental f0(t) tracking.",
+      "duration_s": 35.4,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 35.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "drift_25s_dual_vco_beat_c4",
+      "name": "25s Held Dual-V3340 Unison Beating C4",
+      "category": "vco_drift",
+      "description": "25-second Osc A + Osc B unison hold showing differential V3340 thermal drift within one voice card.",
+      "duration_s": 25.4,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 12,
+          "val": 96
+        },
+        {
+          "cc": 51,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 25.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "wave_saw_c2_open",
+      "name": "V3340 Saw Waveshape C2 Open VCF",
+      "category": "vco_waveshape",
+      "description": "High-SNR V3340 Saw at C2 (65.4 Hz) for integrator capacitor curvature & AC coupling check.",
+      "duration_s": 1.3,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "wave_saw_c4_open",
+      "name": "V3340 Saw Waveshape C4 Open VCF",
+      "category": "vco_waveshape",
+      "description": "High-SNR V3340 Saw at C4 (261.6 Hz) for H1..H32 harmonic envelope.",
+      "duration_s": 1.3,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "wave_sq50_c3_open",
+      "name": "V3340 Square 50% Waveshape C3 Open VCF",
+      "category": "vco_waveshape",
+      "description": "High-SNR V3340 Square (PW=64) at C3 for duty-cycle symmetry (even-harmonic suppression).",
+      "duration_s": 1.3,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "wave_pulse25_c3_open",
+      "name": "V3340 Pulse 25% Waveshape C3 Open VCF",
+      "category": "vco_waveshape",
+      "description": "High-SNR V3340 Pulse (PW=32) at C3.",
+      "duration_s": 1.3,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

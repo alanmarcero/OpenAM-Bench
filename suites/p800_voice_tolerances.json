@@ -1,0 +1,1615 @@
+{
+  "id": "p800_voice_tolerances",
+  "name": "Pro-800 8-Voice Analog Component Tolerance Suite",
+  "profile_id": "p800",
+  "description": "32-note (4 x 8-voice) round-robin captures isolating static per-voice VCF cutoff, resonance, VCO pitch, VCA gain, and envelope timing tolerances.",
+  "cases": [
+    {
+      "id": "cal_1v_ref",
+      "name": "Calibration Reference Saw C4",
+      "category": "calibration",
+      "description": "Reference 1-voice Saw C4.",
+      "is_calibration": true,
+      "duration_s": 0.9,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.7,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "rr32_selfosc_cut64_res127",
+      "name": "32x Round-Robin VCF Self-Osc Cut=64 (~822 Hz)",
+      "category": "voice_vcf_tol",
+      "description": "4 full 8-voice cycles of pure VCF self-oscillation to extract per-voice calCut (cents) and calRes (dB).",
+      "duration_s": 8.94,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.32,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.59,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.86,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.13,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.4,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.67,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.94,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.21,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.48,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.75,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.02,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.29,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.56,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.83,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.1,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.37,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.64,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.91,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.18,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.45,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.72,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.99,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.26,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.53,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.8,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.07,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.34,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.61,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.88,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.15,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.42,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "rr32_selfosc_cut80_res127",
+      "name": "32x Round-Robin VCF Self-Osc Cut=80 (~1.91 kHz)",
+      "category": "voice_vcf_tol",
+      "description": "4 full 8-voice cycles of VCF self-oscillation at 1.91 kHz to confirm octave-invariant calCut.",
+      "duration_s": 8.94,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.32,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.59,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.86,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.13,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.4,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.67,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.94,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.21,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.48,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.75,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.02,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.29,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.56,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.83,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.1,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.37,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.64,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.91,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.18,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.45,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.72,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.99,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.26,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.53,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.8,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.07,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.34,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.61,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.88,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.15,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.42,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "rr32_osca_saw_c4_open",
+      "name": "32x Round-Robin Osc A Saw C4 Open VCF",
+      "category": "voice_vco_vca_tol",
+      "description": "4 full 8-voice cycles of open-VCF Osc A Saw at C4 for per-voice VCO pitch and VCA gain (calGain dB).",
+      "duration_s": 8.94,
+      "setup_ccs": [
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.32,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.59,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.86,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.13,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.4,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.67,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.94,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.21,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.48,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.75,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.02,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.29,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.56,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.83,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.1,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.37,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.64,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.91,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.18,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.45,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.72,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.99,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.26,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.53,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.8,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.07,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.34,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.61,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.88,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.15,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.42,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "rr32_osca_saw_c5_open",
+      "name": "32x Round-Robin Osc A Saw C5 Open VCF",
+      "category": "voice_vco_vca_tol",
+      "description": "4 full 8-voice cycles of open-VCF Osc A Saw at C5 for multi-octave VCO tracking and VCA gain.",
+      "duration_s": 8.94,
+      "setup_ccs": [
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.32,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.59,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.86,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.13,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.4,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.67,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.94,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.21,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.48,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.75,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.02,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.29,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.56,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.83,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.1,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.37,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.64,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.91,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.18,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.45,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.72,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.99,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.26,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.53,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.8,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.07,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.34,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.61,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.88,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.15,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.42,
+          "dur": 0.17,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "rr32_oscb_saw_c4_open",
+      "name": "32x Round-Robin Osc B Saw C4 Open VCF",
+      "category": "voice_vco_vca_tol",
+      "description": "4 full 8-voice cycles of open-VCF Osc B Saw at C4 for independent VCO B card tolerance.",
+      "duration_s": 8.94,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.32,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.59,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.86,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.13,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.4,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.67,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.94,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.21,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.48,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.75,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.02,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.29,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.56,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.83,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.1,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.37,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.64,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.91,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.18,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.45,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.72,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.99,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.26,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.53,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.8,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.07,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.34,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.61,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.88,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.15,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.42,
+          "dur": 0.17,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "rr32_vca_perc_decay",
+      "name": "32x Round-Robin VCA Percussive Decay",
+      "category": "voice_env_tol",
+      "description": "4 full 8-voice cycles of percussive VCA decay (A=0, D=42, S=0, R=0) to measure per-voice envelope/OTA timing spread (calEnv).",
+      "duration_s": 12.46,
+      "setup_ccs": [
+        {
+          "cc": 25,
+          "val": 0
+        },
+        {
+          "cc": 24,
+          "val": 42
+        },
+        {
+          "cc": 23,
+          "val": 0
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.43,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.81,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.19,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.57,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.95,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.33,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.71,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.09,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.47,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.85,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.23,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.61,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.99,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.37,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.75,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.13,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.51,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.89,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.27,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.65,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.03,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.41,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.79,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 9.17,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 9.55,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 9.93,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 10.31,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 10.69,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 11.07,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 11.45,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 11.83,
+          "dur": 0.28,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}
