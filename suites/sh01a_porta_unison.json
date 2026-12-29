@@ -1,6 +1,6 @@
 {
   "id": "sh01a_porta_unison",
-  "name": "Roland SH-01A Portamento & Custom-CC Unison Suite",
+  "name": "SH-01A Portamento & Custom-CC Unison Suite",
   "profile_id": "sh01a",
   "description": "27 pure-MIDI-CC diagnostic cases isolating SH-01A Portamento (OFF/ON/AUTO, legato vs staccato, time curve 16..120, interval scaling, up/down symmetry, POLY, UNISON) and 14 custom CC-built UNISON patches (detune resolution across octaves, waveforms, PWM, filter drive/resonance, plucks, pads).",
   "cases": [

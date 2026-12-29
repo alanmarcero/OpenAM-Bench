@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "openam-bench"
 version = "0.1.0"
-description = "Hardware-in-the-loop MIDI/audio differential test harness for matching OpenAM VST3 synths against physical hardware (SH-01A, Nord Lead 3, JP-08)."
+description = "Hardware-in-the-loop MIDI/audio differential test harness for matching OpenAM VST3 synths against physical hardware (SH-01A, Lead 3, JP-08)."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MPL-2.0" }

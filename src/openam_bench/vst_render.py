@@ -98,7 +98,7 @@ def _apply_cc_as_vst_param(plugin: Any, mapping: CcParamMap, cc_val: int) -> Non
     param.raw_value = float(norm)
 
 
-# Maps Roland SH-01A .PRM field names to OpenAM-01 VST3 parameter names & choice tables
+# Maps SH-01A .PRM field names to OpenAM-01 VST3 parameter names & choice tables
 _SH01A_PRM_MAP: dict[str, tuple[str, tuple[Any, ...] | None]] = {
     "LfoRate":        ("lfo_rate", None),
     "LfoMode":        ("lfo_mode", ("ORIGINAL", "ADVANCED")),

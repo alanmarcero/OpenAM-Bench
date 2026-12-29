@@ -1,8 +1,8 @@
 {
   "id": "nl3_core",
-  "name": "Nord Lead 3 Core Calibration & DSP Suite",
+  "name": "Lead 3 Core Calibration & DSP Suite",
   "profile_id": "nl3",
-  "description": "Isolates Nord Lead 3 oscillators (Saw, Pulse/Shape, Tri, Sine, FM, Sync), filters (LP 24/12 dB, Classic, Dist LP, HP), envelopes, LFO, and Unison.",
+  "description": "Isolates Lead 3 oscillators (Saw, Pulse/Shape, Tri, Sine, FM, Sync), filters (LP 24/12 dB, Classic, Dist LP, HP), envelopes, LFO, and Unison.",
   "cases": [
     {
       "id": "cal_init_saw_c4",

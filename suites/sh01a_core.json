@@ -1,6 +1,6 @@
 {
   "id": "sh01a_core",
-  "name": "Roland SH-01A Core Calibration & DSP Suite",
+  "name": "SH-01A Core Calibration & DSP Suite",
   "profile_id": "sh01a",
   "description": "Isolates SH-01A oscillator waveforms, PWM, sub/noise mixer balance, 24 dB ladder VCF cutoff/resonance/key-follow, ADSR envelopes, and LFO modulation.",
   "cases": [

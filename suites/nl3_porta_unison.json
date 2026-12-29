@@ -1,6 +1,6 @@
 {
   "id": "nl3_porta_unison",
-  "name": "Clavia Nord Lead 3 Portamento & Custom-CC Unison Suite",
+  "name": "Lead 3 Portamento & Custom-CC Unison Suite",
   "profile_id": "nl3",
   "description": "25 pure-MIDI-CC diagnostic cases isolating NL3 Glide (OFF/ON/AUTO, legato vs staccato, rate 16..120, interval scaling, POLY) and NL3 Stereo Unison (detune ladder CC 53=20/50/85/120, octaves, dual osc, LP24/Dist LP drive, plucks, pads).",
   "cases": [

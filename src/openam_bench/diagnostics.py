@@ -1,6 +1,6 @@
 """Specialized hardware-vs-VSTi DSP diagnostics for Portamento, Unison, and Preset-Bank cloning.
 
-Reusable across all OpenAM-Bench synth profiles (SH-01A, Nord Lead 3, JP-08).
+Reusable across all OpenAM-Bench synth profiles (SH-01A, Lead 3, JP-08).
 """
 
 from __future__ import annotations

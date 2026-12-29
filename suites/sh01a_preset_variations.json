@@ -1,6 +1,6 @@
 {
   "id": "sh01a_preset_variations",
-  "name": "Roland SH-01A Preset Multi-Variation Perturbation Suite",
+  "name": "SH-01A Preset Multi-Variation Perturbation Suite",
   "profile_id": "sh01a",
   "description": "Applies 4 live variations (bend/mod, filter sweep, octaves, env tweak) to representative SH-01A presets.",
   "cases": [

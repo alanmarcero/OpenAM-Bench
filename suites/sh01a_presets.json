@@ -1,6 +1,6 @@
 {
   "id": "sh01a_presets",
-  "name": "Roland SH-01A Full 64-Preset 1:1 Comparison Suite",
+  "name": "SH-01A Full 64-Preset 1:1 Comparison Suite",
   "profile_id": "sh01a",
   "description": "Tests all 64 Alan-M SH-01A presets (1-1 through 8-8) with a standardized legato + chord phrase.",
   "cases": [

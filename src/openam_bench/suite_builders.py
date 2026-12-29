@@ -1,7 +1,7 @@
 """Reusable multi-synth test suite builders for hardware-to-VSTi cloning.
 
 Generates deterministic, pure-MIDI-CC diagnostic suites (Portamento & Unison) and
-multi-variation Preset-Bank suites for Roland SH-01A, Clavia Nord Lead 3, and Roland JP-08.
+multi-variation Preset-Bank suites for SH-01A, Lead 3, and JP-08.
 """
 
 from __future__ import annotations
@@ -130,7 +130,7 @@ def _pluck_events() -> list[dict[str, Any]]:
 # =============================================================================
 
 def build_sh01a_porta_unison_suite() -> dict[str, Any]:
-    """27 pure-MIDI-CC Portamento & Unison diagnostic cases for Roland SH-01A vs OpenAM-01."""
+    """27 pure-MIDI-CC Portamento & Unison diagnostic cases for SH-01A vs OpenAM-01."""
     porta_clean_ccs = [
         _cc(74, 62, "VCF Cutoff = 62 (clean fundamental)"),
         _cc(26, 127, "VCF Kybd = 127"),
@@ -403,7 +403,7 @@ def build_sh01a_porta_unison_suite() -> dict[str, Any]:
 
     return {
         "id": "sh01a_porta_unison",
-        "name": "Roland SH-01A Portamento & Custom-CC Unison Suite",
+        "name": "SH-01A Portamento & Custom-CC Unison Suite",
         "profile_id": "sh01a",
         "description": (
             "27 pure-MIDI-CC diagnostic cases isolating SH-01A Portamento (OFF/ON/AUTO, legato vs staccato, "
@@ -415,7 +415,7 @@ def build_sh01a_porta_unison_suite() -> dict[str, Any]:
 
 
 def build_nl3_porta_unison_suite() -> dict[str, Any]:
-    """25 pure-MIDI-CC Portamento & Unison diagnostic cases for Clavia Nord Lead 3 vs OpenAM-NL3."""
+    """25 pure-MIDI-CC Portamento & Unison diagnostic cases for Lead 3 vs OpenAM-NL3."""
     # NL3 native CCs (Manual pp. 143-146 / dsp/Nl3Midi.cpp):
     # CC 15=Mono(0=Poly,127=Mono), CC 111=Legato(0/127), CC 65=GlideMode(0=OFF,64=ON,127=AUTO), CC 5=GlideRate
     # CC 16=Unison(0/127), CC 53=UnisonDetune(0..127), CC 30/31=Osc1/2 Wave(10=Saw,32=Pulse,74=Sine), CC 79=Osc1Shape
@@ -659,7 +659,7 @@ def build_nl3_porta_unison_suite() -> dict[str, Any]:
 
     return {
         "id": "nl3_porta_unison",
-        "name": "Clavia Nord Lead 3 Portamento & Custom-CC Unison Suite",
+        "name": "Lead 3 Portamento & Custom-CC Unison Suite",
         "profile_id": "nl3",
         "description": (
             "25 pure-MIDI-CC diagnostic cases isolating NL3 Glide (OFF/ON/AUTO, legato vs staccato, rate 16..120, "
