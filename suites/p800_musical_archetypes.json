@@ -1,0 +1,2615 @@
+{
+  "id": "p800_musical_archetypes",
+  "name": "Pro-800 vs OpenAM-R2 Physics-Aligned 1:1 Musical Archetypes Benchmark",
+  "profile_id": "p800",
+  "description": "Exact Hz, octave, and cent-aligned 1:1 PA397/V3320 hardware vs OpenAM-R2 benchmark across raw waves, dual-osc IMD, 4-pole formants, self-oscillation, Audio Mod, and 4/8-voice poly chords.",
+  "cases": [
+    {
+      "id": "cal_saw_c4_arch",
+      "name": "Calibration Open Saw C4",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C4 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.15,
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_saw_open_c2",
+      "name": "Archetype Open Saw C2",
+      "category": "oscillator_archetypes",
+      "description": "1-voice open-VCF Saw at C2.",
+      "duration_s": 1.15,
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_tri_open_c2",
+      "name": "Archetype Analog Triangle C2",
+      "category": "oscillator_archetypes",
+      "description": "1-voice open-VCF PA397/V3320 diode-folder Triangle at C2.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_program_volume": 127
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_saw_open_c3",
+      "name": "Archetype Open Saw C3",
+      "category": "oscillator_archetypes",
+      "description": "1-voice open-VCF Saw at C3.",
+      "duration_s": 1.15,
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_tri_open_c3",
+      "name": "Archetype Analog Triangle C3",
+      "category": "oscillator_archetypes",
+      "description": "1-voice open-VCF PA397/V3320 diode-folder Triangle at C3.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_program_volume": 127
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_saw_open_c4",
+      "name": "Archetype Open Saw C4",
+      "category": "oscillator_archetypes",
+      "description": "1-voice open-VCF Saw at C4.",
+      "duration_s": 1.15,
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_tri_open_c4",
+      "name": "Archetype Analog Triangle C4",
+      "category": "oscillator_archetypes",
+      "description": "1-voice open-VCF PA397/V3320 diode-folder Triangle at C4.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_program_volume": 127
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_saw_open_c5",
+      "name": "Archetype Open Saw C5",
+      "category": "oscillator_archetypes",
+      "description": "1-voice open-VCF Saw at C5.",
+      "duration_s": 1.15,
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_tri_open_c5",
+      "name": "Archetype Analog Triangle C5",
+      "category": "oscillator_archetypes",
+      "description": "1-voice open-VCF PA397/V3320 diode-folder Triangle at C5.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_program_volume": 127
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_dual_saw_beat_c3_cut127_res00",
+      "name": "Dual Saw Warm Detune C3 Cut=127 Res=0",
+      "category": "dual_osc_imd",
+      "description": "2 detuned Saws (~+7 ct) at C3 through Cut=127, Res=0.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 7.0,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_program_volume": 118
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_dual_saw_oct_c2_cut127_res00",
+      "name": "Dual Saw Octave C2+C3 Cut=127 Res=0",
+      "category": "dual_osc_imd",
+      "description": "Osc A C2 + Osc B C3 (+12 st via CC69=64, CC11=76) through Cut=127, Res=0.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 14,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_2_freq": "C3",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 2.0,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_program_volume": 118
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_dual_saw_beat_c3_cut68_res00",
+      "name": "Dual Saw Warm Detune C3 Cut=68 Res=0",
+      "category": "dual_osc_imd",
+      "description": "2 detuned Saws (~+7 ct) at C3 through Cut=68, Res=0.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 7.0,
+        "a_cutoff": 108.05,
+        "a_resonance": 0.0,
+        "a_program_volume": 118
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_dual_saw_oct_c2_cut68_res00",
+      "name": "Dual Saw Octave C2+C3 Cut=68 Res=0",
+      "category": "dual_osc_imd",
+      "description": "Osc A C2 + Osc B C3 (+12 st via CC69=64, CC11=76) through Cut=68, Res=0.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 14,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_2_freq": "C3",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 2.0,
+        "a_cutoff": 108.05,
+        "a_resonance": 0.0,
+        "a_program_volume": 118
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_dual_saw_beat_c3_cut68_res68",
+      "name": "Dual Saw Warm Detune C3 Cut=68 Res=68",
+      "category": "dual_osc_imd",
+      "description": "2 detuned Saws (~+7 ct) at C3 through Cut=68, Res=68.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 68
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 7.0,
+        "a_cutoff": 108.05,
+        "a_resonance": 73.67,
+        "a_program_volume": 118
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_dual_saw_oct_c2_cut68_res68",
+      "name": "Dual Saw Octave C2+C3 Cut=68 Res=68",
+      "category": "dual_osc_imd",
+      "description": "Osc A C2 + Osc B C3 (+12 st via CC69=64, CC11=76) through Cut=68, Res=68.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 14,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 68
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_2_freq": "C3",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 2.0,
+        "a_cutoff": 108.05,
+        "a_resonance": 73.67,
+        "a_program_volume": 118
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_dual_saw_beat_c3_cut56_res00",
+      "name": "Dual Saw Warm Detune C3 Cut=56 Res=0",
+      "category": "dual_osc_imd",
+      "description": "2 detuned Saws (~+7 ct) at C3 through Cut=56, Res=0.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 7.0,
+        "a_cutoff": 97.36,
+        "a_resonance": 0.0,
+        "a_program_volume": 118
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_dual_saw_oct_c2_cut56_res00",
+      "name": "Dual Saw Octave C2+C3 Cut=56 Res=0",
+      "category": "dual_osc_imd",
+      "description": "Osc A C2 + Osc B C3 (+12 st via CC69=64, CC11=76) through Cut=56, Res=0.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 14,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_2_freq": "C3",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 2.0,
+        "a_cutoff": 97.36,
+        "a_resonance": 0.0,
+        "a_program_volume": 118
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_dual_saw_beat_c3_cut56_res68",
+      "name": "Dual Saw Warm Detune C3 Cut=56 Res=68",
+      "category": "dual_osc_imd",
+      "description": "2 detuned Saws (~+7 ct) at C3 through Cut=56, Res=68.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 16,
+          "val": 68
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 7.0,
+        "a_cutoff": 97.36,
+        "a_resonance": 73.67,
+        "a_program_volume": 118
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_dual_saw_oct_c2_cut56_res68",
+      "name": "Dual Saw Octave C2+C3 Cut=56 Res=68",
+      "category": "dual_osc_imd",
+      "description": "Osc A C2 + Osc B C3 (+12 st via CC69=64, CC11=76) through Cut=56, Res=68.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 14,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 16,
+          "val": 68
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_2_freq": "C3",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 2.0,
+        "a_cutoff": 97.36,
+        "a_resonance": 73.67,
+        "a_program_volume": 118
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut48_res00",
+      "name": "Matched 4-Pole VCF C3 Cut=48 Res=0",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=48 <-> R2 Cut=90.27) at Res=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 90.27,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut48_res48",
+      "name": "Matched 4-Pole VCF C3 Cut=48 Res=48",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=48 <-> R2 Cut=90.27) at Res=48.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 48
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 90.27,
+        "a_resonance": 52.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut48_res76",
+      "name": "Matched 4-Pole VCF C3 Cut=48 Res=76",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=48 <-> R2 Cut=90.27) at Res=76.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 90.27,
+        "a_resonance": 82.5
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut60_res00",
+      "name": "Matched 4-Pole VCF C3 Cut=60 Res=0",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=60 <-> R2 Cut=100.91) at Res=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 100.91,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut60_res48",
+      "name": "Matched 4-Pole VCF C3 Cut=60 Res=48",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=60 <-> R2 Cut=100.91) at Res=48.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 48
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 100.91,
+        "a_resonance": 52.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut60_res76",
+      "name": "Matched 4-Pole VCF C3 Cut=60 Res=76",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=60 <-> R2 Cut=100.91) at Res=76.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 100.91,
+        "a_resonance": 82.5
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut72_res00",
+      "name": "Matched 4-Pole VCF C3 Cut=72 Res=0",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=72 <-> R2 Cut=111.63) at Res=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 111.63,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut72_res48",
+      "name": "Matched 4-Pole VCF C3 Cut=72 Res=48",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=72 <-> R2 Cut=111.63) at Res=48.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 48
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 111.63,
+        "a_resonance": 52.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut72_res76",
+      "name": "Matched 4-Pole VCF C3 Cut=72 Res=76",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=72 <-> R2 Cut=111.63) at Res=76.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 111.63,
+        "a_resonance": 82.5
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut84_res00",
+      "name": "Matched 4-Pole VCF C3 Cut=84 Res=0",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=84 <-> R2 Cut=122.44) at Res=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 84
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 122.44,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut84_res48",
+      "name": "Matched 4-Pole VCF C3 Cut=84 Res=48",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=84 <-> R2 Cut=122.44) at Res=48.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 84
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 48
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 122.44,
+        "a_resonance": 52.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_vcf4_c3_cut84_res76",
+      "name": "Matched 4-Pole VCF C3 Cut=84 Res=76",
+      "category": "vcf_4pole_matched",
+      "description": "Exact Hz-matched 4-pole PA397/V3320 VCF (Pro-800 CC15=84 <-> R2 Cut=122.44) at Res=76.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 84
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 122.44,
+        "a_resonance": 82.5
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_selfosc_whistle_cut48",
+      "name": "Matched Self-Oscillation Sine Cut=48",
+      "category": "selfosc_matched",
+      "description": "Zero-input self-oscillating 4-pole PA397/V3320 sine at exact matched Hz (Cut=48 -> R2 90.27).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 90.27,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.82,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_selfosc_whistle_cut64",
+      "name": "Matched Self-Oscillation Sine Cut=64",
+      "category": "selfosc_matched",
+      "description": "Zero-input self-oscillating 4-pole PA397/V3320 sine at exact matched Hz (Cut=64 -> R2 104.47).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 104.47,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.82,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_selfosc_whistle_cut80",
+      "name": "Matched Self-Oscillation Sine Cut=80",
+      "category": "selfosc_matched",
+      "description": "Zero-input self-oscillating 4-pole PA397/V3320 sine at exact matched Hz (Cut=80 -> R2 118.81).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 118.81,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.82,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_selfosc_whistle_cut96",
+      "name": "Matched Self-Oscillation Sine Cut=96",
+      "category": "selfosc_matched",
+      "description": "Zero-input self-oscillating 4-pole PA397/V3320 sine at exact matched Hz (Cut=96 -> R2 133.44).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 133.44,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.82,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_audiomod_c3_cut56_res00_am064",
+      "name": "Matched Audio-Mod Saw C3 Cut=56 Res=0 AM=64",
+      "category": "audiomod_matched",
+      "description": "1:1 Saw->VCF exponential FM matched in octaves (CC27=52 <-> R2 AUDIO MOD=64).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 52
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.36,
+        "a_resonance": 0.0,
+        "a_audio_mod": 64.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_audiomod_c3_cut56_res00_am127",
+      "name": "Matched Audio-Mod Saw C3 Cut=56 Res=0 AM=127",
+      "category": "audiomod_matched",
+      "description": "1:1 Saw->VCF exponential FM matched in octaves (CC27=100 <-> R2 AUDIO MOD=127).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 100
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.36,
+        "a_resonance": 0.0,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_audiomod_c3_cut56_res68_am064",
+      "name": "Matched Audio-Mod Saw C3 Cut=56 Res=68 AM=64",
+      "category": "audiomod_matched",
+      "description": "1:1 Saw->VCF exponential FM matched in octaves (CC27=52 <-> R2 AUDIO MOD=64).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 68
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 52
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.36,
+        "a_resonance": 73.67,
+        "a_audio_mod": 64.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_audiomod_c3_cut56_res68_am127",
+      "name": "Matched Audio-Mod Saw C3 Cut=56 Res=68 AM=127",
+      "category": "audiomod_matched",
+      "description": "1:1 Saw->VCF exponential FM matched in octaves (CC27=100 <-> R2 AUDIO MOD=127).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 68
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 100
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.36,
+        "a_resonance": 73.67,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_audiomod_c3_cut68_res00_am064",
+      "name": "Matched Audio-Mod Saw C3 Cut=68 Res=0 AM=64",
+      "category": "audiomod_matched",
+      "description": "1:1 Saw->VCF exponential FM matched in octaves (CC27=52 <-> R2 AUDIO MOD=64).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 52
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 108.05,
+        "a_resonance": 0.0,
+        "a_audio_mod": 64.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_audiomod_c3_cut68_res00_am127",
+      "name": "Matched Audio-Mod Saw C3 Cut=68 Res=0 AM=127",
+      "category": "audiomod_matched",
+      "description": "1:1 Saw->VCF exponential FM matched in octaves (CC27=100 <-> R2 AUDIO MOD=127).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 100
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 108.05,
+        "a_resonance": 0.0,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_audiomod_c3_cut68_res68_am064",
+      "name": "Matched Audio-Mod Saw C3 Cut=68 Res=68 AM=64",
+      "category": "audiomod_matched",
+      "description": "1:1 Saw->VCF exponential FM matched in octaves (CC27=52 <-> R2 AUDIO MOD=64).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 68
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 52
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 108.05,
+        "a_resonance": 73.67,
+        "a_audio_mod": 64.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_audiomod_c3_cut68_res68_am127",
+      "name": "Matched Audio-Mod Saw C3 Cut=68 Res=68 AM=127",
+      "category": "audiomod_matched",
+      "description": "1:1 Saw->VCF exponential FM matched in octaves (CC27=100 <-> R2 AUDIO MOD=127).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 68
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 100
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 108.05,
+        "a_resonance": 73.67,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "arch_chord4_cmaj7_cut127",
+      "name": "4-Voice Cmaj7 Chord Cut=127",
+      "category": "poly_chords_matched",
+      "description": "4-voice Cmaj7 Saw chord at matched cutoff (CC15=127 <-> R2 164.0).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "arch_chord8_full_cut127",
+      "name": "8-Voice Full Lush Chord Cut=127",
+      "category": "poly_chords_matched",
+      "description": "8-voice full analog summing chord at matched cutoff (CC15=127 <-> R2 164.0).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "arch_chord4_cmaj7_cut72",
+      "name": "4-Voice Cmaj7 Chord Cut=72",
+      "category": "poly_chords_matched",
+      "description": "4-voice Cmaj7 Saw chord at matched cutoff (CC15=72 <-> R2 111.63).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 36
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 111.63,
+        "a_resonance": 38.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "arch_chord8_full_cut72",
+      "name": "8-Voice Full Lush Chord Cut=72",
+      "category": "poly_chords_matched",
+      "description": "8-voice full analog summing chord at matched cutoff (CC15=72 <-> R2 111.63).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 36
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 111.63,
+        "a_resonance": 38.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "arch_chord4_cmaj7_cut60",
+      "name": "4-Voice Cmaj7 Chord Cut=60",
+      "category": "poly_chords_matched",
+      "description": "4-voice Cmaj7 Saw chord at matched cutoff (CC15=60 <-> R2 100.91).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 36
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 100.91,
+        "a_resonance": 38.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "arch_chord8_full_cut60",
+      "name": "8-Voice Full Lush Chord Cut=60",
+      "category": "poly_chords_matched",
+      "description": "8-voice full analog summing chord at matched cutoff (CC15=60 <-> R2 100.91).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 36
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 100.91,
+        "a_resonance": 38.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.03,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    }
+  ]
+}

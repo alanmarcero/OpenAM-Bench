@@ -1,0 +1,2826 @@
+{
+  "id": "p800_wave7_overdrive_pulse_asymmetry",
+  "name": "Pro-800 Wave 7 Overdrive Peak-Pull, Narrow-Pulse Polarity Asymmetry & Chirp Hysteresis",
+  "profile_id": "p800",
+  "description": "Resonant peak frequency pull under stepped input overdrive, 12% vs 88% polarity-inverted pulse OTA asymmetry, up/down acid chirp hysteresis, 16-strike dual-VCO comb stats, and 5-octave resonant noise formants.",
+  "cases": [
+    {
+      "id": "cal_saw_c4_w7",
+      "name": "Calibration Open Saw C4",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C4 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_noise_cut64_res80_v016",
+      "name": "Overdrive Peak-Pull Noise Cut=64 Res=80 Vol=16",
+      "category": "overdrive_resonant_pull",
+      "description": "White noise at level 16 driving resonant 4-pole ladder (Cut=64, Res=80) to measure OTA g-compression frequency pull.",
+      "duration_s": 2.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 16
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 16.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 86.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_noise_cut64_res80_v048",
+      "name": "Overdrive Peak-Pull Noise Cut=64 Res=80 Vol=48",
+      "category": "overdrive_resonant_pull",
+      "description": "White noise at level 48 driving resonant 4-pole ladder (Cut=64, Res=80) to measure OTA g-compression frequency pull.",
+      "duration_s": 2.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 48
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 48.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 86.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_noise_cut64_res80_v088",
+      "name": "Overdrive Peak-Pull Noise Cut=64 Res=80 Vol=88",
+      "category": "overdrive_resonant_pull",
+      "description": "White noise at level 88 driving resonant 4-pole ladder (Cut=64, Res=80) to measure OTA g-compression frequency pull.",
+      "duration_s": 2.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 88
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 88.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 86.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_noise_cut64_res80_v127",
+      "name": "Overdrive Peak-Pull Noise Cut=64 Res=80 Vol=127",
+      "category": "overdrive_resonant_pull",
+      "description": "White noise at level 127 driving resonant 4-pole ladder (Cut=64, Res=80) to measure OTA g-compression frequency pull.",
+      "duration_s": 2.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 127.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 86.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_2saw_c2_cut64_res80_v024",
+      "name": "Overdrive Peak-Pull 2-Saw C2 Cut=64 Res=80 Vol=24",
+      "category": "overdrive_resonant_pull",
+      "description": "Dual detuned C2 Saws at Vol=24+24 driving Cut=64, Res=80.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 24
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 24
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 86.0,
+        "a_program_volume": 30.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_2saw_c2_cut64_res80_v064",
+      "name": "Overdrive Peak-Pull 2-Saw C2 Cut=64 Res=80 Vol=64",
+      "category": "overdrive_resonant_pull",
+      "description": "Dual detuned C2 Saws at Vol=64+64 driving Cut=64, Res=80.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 64
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 86.0,
+        "a_program_volume": 70.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_2saw_c2_cut64_res80_v096",
+      "name": "Overdrive Peak-Pull 2-Saw C2 Cut=64 Res=80 Vol=96",
+      "category": "overdrive_resonant_pull",
+      "description": "Dual detuned C2 Saws at Vol=96+96 driving Cut=64, Res=80.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 96
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 86.0,
+        "a_program_volume": 100.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_2saw_c2_cut64_res80_v127",
+      "name": "Overdrive Peak-Pull 2-Saw C2 Cut=64 Res=80 Vol=127",
+      "category": "overdrive_resonant_pull",
+      "description": "Dual detuned C2 Saws at Vol=127+127 driving Cut=64, Res=80.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 86.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_noise_cut64_res94_v016",
+      "name": "Overdrive Peak-Pull Noise Cut=64 Res=94 Vol=16",
+      "category": "overdrive_resonant_pull",
+      "description": "White noise at level 16 driving resonant 4-pole ladder (Cut=64, Res=94) to measure OTA g-compression frequency pull.",
+      "duration_s": 2.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 16
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 94
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 16.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 104.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_noise_cut64_res94_v048",
+      "name": "Overdrive Peak-Pull Noise Cut=64 Res=94 Vol=48",
+      "category": "overdrive_resonant_pull",
+      "description": "White noise at level 48 driving resonant 4-pole ladder (Cut=64, Res=94) to measure OTA g-compression frequency pull.",
+      "duration_s": 2.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 48
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 94
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 48.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 104.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_noise_cut64_res94_v088",
+      "name": "Overdrive Peak-Pull Noise Cut=64 Res=94 Vol=88",
+      "category": "overdrive_resonant_pull",
+      "description": "White noise at level 88 driving resonant 4-pole ladder (Cut=64, Res=94) to measure OTA g-compression frequency pull.",
+      "duration_s": 2.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 88
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 94
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 88.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 104.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_noise_cut64_res94_v127",
+      "name": "Overdrive Peak-Pull Noise Cut=64 Res=94 Vol=127",
+      "category": "overdrive_resonant_pull",
+      "description": "White noise at level 127 driving resonant 4-pole ladder (Cut=64, Res=94) to measure OTA g-compression frequency pull.",
+      "duration_s": 2.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 94
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 127.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 104.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_2saw_c2_cut64_res94_v024",
+      "name": "Overdrive Peak-Pull 2-Saw C2 Cut=64 Res=94 Vol=24",
+      "category": "overdrive_resonant_pull",
+      "description": "Dual detuned C2 Saws at Vol=24+24 driving Cut=64, Res=94.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 24
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 24
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 94
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 104.0,
+        "a_program_volume": 30.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_2saw_c2_cut64_res94_v064",
+      "name": "Overdrive Peak-Pull 2-Saw C2 Cut=64 Res=94 Vol=64",
+      "category": "overdrive_resonant_pull",
+      "description": "Dual detuned C2 Saws at Vol=64+64 driving Cut=64, Res=94.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 64
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 94
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 104.0,
+        "a_program_volume": 70.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_2saw_c2_cut64_res94_v096",
+      "name": "Overdrive Peak-Pull 2-Saw C2 Cut=64 Res=94 Vol=96",
+      "category": "overdrive_resonant_pull",
+      "description": "Dual detuned C2 Saws at Vol=96+96 driving Cut=64, Res=94.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 96
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 94
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 104.0,
+        "a_program_volume": 100.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_drive_pull_2saw_c2_cut64_res94_v127",
+      "name": "Overdrive Peak-Pull 2-Saw C2 Cut=64 Res=94 Vol=127",
+      "category": "overdrive_resonant_pull",
+      "description": "Dual detuned C2 Saws at Vol=127+127 driving Cut=64, Res=94.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 94
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 104.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw12_open_c2",
+      "name": "Narrow Pulse Polarity pw12 (open) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw12 (CC10=14 <-> R2 ShapeMod=12) through open testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 14
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 12.0,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw24_open_c2",
+      "name": "Narrow Pulse Polarity pw24 (open) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw24 (CC10=30 <-> R2 ShapeMod=24) through open testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 30
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 24.0,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw50_open_c2",
+      "name": "Narrow Pulse Polarity pw50 (open) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw50 (CC10=64 <-> R2 ShapeMod=50) through open testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw76_open_c2",
+      "name": "Narrow Pulse Polarity pw76 (open) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw76 (CC10=98 <-> R2 ShapeMod=76) through open testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 98
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 76.0,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw88_open_c2",
+      "name": "Narrow Pulse Polarity pw88 (open) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw88 (CC10=114 <-> R2 ShapeMod=88) through open testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 114
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 88.0,
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw12_cut58_res00_c2",
+      "name": "Narrow Pulse Polarity pw12 (cut58_res00) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw12 (CC10=14 <-> R2 ShapeMod=12) through cut58_res00 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 14
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 12.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw50_cut58_res00_c2",
+      "name": "Narrow Pulse Polarity pw50 (cut58_res00) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw50 (CC10=64 <-> R2 ShapeMod=50) through cut58_res00 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw88_cut58_res00_c2",
+      "name": "Narrow Pulse Polarity pw88 (cut58_res00) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw88 (CC10=114 <-> R2 ShapeMod=88) through cut58_res00 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 114
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 88.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw12_cut58_res76_c2",
+      "name": "Narrow Pulse Polarity pw12 (cut58_res76) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw12 (CC10=14 <-> R2 ShapeMod=12) through cut58_res76 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 14
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 12.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw24_cut58_res76_c2",
+      "name": "Narrow Pulse Polarity pw24 (cut58_res76) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw24 (CC10=30 <-> R2 ShapeMod=24) through cut58_res76 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 30
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 24.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw50_cut58_res76_c2",
+      "name": "Narrow Pulse Polarity pw50 (cut58_res76) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw50 (CC10=64 <-> R2 ShapeMod=50) through cut58_res76 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw76_cut58_res76_c2",
+      "name": "Narrow Pulse Polarity pw76 (cut58_res76) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw76 (CC10=98 <-> R2 ShapeMod=76) through cut58_res76 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 98
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 76.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw88_cut58_res76_c2",
+      "name": "Narrow Pulse Polarity pw88 (cut58_res76) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw88 (CC10=114 <-> R2 ShapeMod=88) through cut58_res76 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 114
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 88.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 82.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw12_cut58_res106_c2",
+      "name": "Narrow Pulse Polarity pw12 (cut58_res106) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw12 (CC10=14 <-> R2 ShapeMod=12) through cut58_res106 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 14
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 106
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 12.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 114.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw24_cut58_res106_c2",
+      "name": "Narrow Pulse Polarity pw24 (cut58_res106) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw24 (CC10=30 <-> R2 ShapeMod=24) through cut58_res106 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 30
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 106
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 24.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 114.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw50_cut58_res106_c2",
+      "name": "Narrow Pulse Polarity pw50 (cut58_res106) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw50 (CC10=64 <-> R2 ShapeMod=50) through cut58_res106 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 106
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 114.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw76_cut58_res106_c2",
+      "name": "Narrow Pulse Polarity pw76 (cut58_res106) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw76 (CC10=98 <-> R2 ShapeMod=76) through cut58_res106 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 98
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 106
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 76.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 114.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_pulse_asym_pw88_cut58_res106_c2",
+      "name": "Narrow Pulse Polarity pw88 (cut58_res106) C2",
+      "category": "narrow_pulse_ota_asymmetry",
+      "description": "C2 Pulse pw88 (CC10=114 <-> R2 ShapeMod=88) through cut58_res106 testing polarity-asymmetric OTA drive.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 114
+        },
+        {
+          "cc": 15,
+          "val": 58
+        },
+        {
+          "cc": 16,
+          "val": 106
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 88.0,
+        "a_cutoff": 99.0,
+        "a_resonance": 114.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_chirp_up_c2saw_res076",
+      "name": "Upward Resonant Chirp Sweep C2 Res=76",
+      "category": "up_vs_down_chirp_hysteresis",
+      "description": "Upward VCF attack sweep (Att=54, Dec=0, Sus=127, Cut=24, EnvAmt=110, Res=76) across C2 Saw harmonics.",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 24
+        },
+        {
+          "cc": 16,
+          "val": 76
+        },
+        {
+          "cc": 17,
+          "val": 110
+        },
+        {
+          "cc": 21,
+          "val": 54
+        },
+        {
+          "cc": 20,
+          "val": 64
+        },
+        {
+          "cc": 19,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 69.0,
+        "a_resonance": 82.0,
+        "a_lpf_env_amount": 74.0,
+        "a_lpf_env_attack": 48.0,
+        "a_lpf_env_sustain": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.3,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_chirp_down_c2saw_res076",
+      "name": "Downward Resonant Chirp Sweep C2 Res=76",
+      "category": "up_vs_down_chirp_hysteresis",
+      "description": "Downward VCF decay sweep (Att=0, Dec=54, Sus=0, Cut=24, EnvAmt=110, Res=76) across C2 Saw harmonics.",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 24
+        },
+        {
+          "cc": 16,
+          "val": 76
+        },
+        {
+          "cc": 17,
+          "val": 110
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 54
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 69.0,
+        "a_resonance": 82.0,
+        "a_lpf_env_amount": 74.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 50.0,
+        "a_lpf_env_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.3,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_chirp_up_c2saw_res096",
+      "name": "Upward Resonant Chirp Sweep C2 Res=96",
+      "category": "up_vs_down_chirp_hysteresis",
+      "description": "Upward VCF attack sweep (Att=54, Dec=0, Sus=127, Cut=24, EnvAmt=110, Res=96) across C2 Saw harmonics.",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 24
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 17,
+          "val": 110
+        },
+        {
+          "cc": 21,
+          "val": 54
+        },
+        {
+          "cc": 20,
+          "val": 64
+        },
+        {
+          "cc": 19,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 69.0,
+        "a_resonance": 106.0,
+        "a_lpf_env_amount": 74.0,
+        "a_lpf_env_attack": 48.0,
+        "a_lpf_env_sustain": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.3,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_chirp_down_c2saw_res096",
+      "name": "Downward Resonant Chirp Sweep C2 Res=96",
+      "category": "up_vs_down_chirp_hysteresis",
+      "description": "Downward VCF decay sweep (Att=0, Dec=54, Sus=0, Cut=24, EnvAmt=110, Res=96) across C2 Saw harmonics.",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 24
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 17,
+          "val": 110
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 54
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 69.0,
+        "a_resonance": 106.0,
+        "a_lpf_env_amount": 74.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 50.0,
+        "a_lpf_env_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.3,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_chirp_up_c2saw_res112",
+      "name": "Upward Resonant Chirp Sweep C2 Res=112",
+      "category": "up_vs_down_chirp_hysteresis",
+      "description": "Upward VCF attack sweep (Att=54, Dec=0, Sus=127, Cut=24, EnvAmt=110, Res=112) across C2 Saw harmonics.",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 24
+        },
+        {
+          "cc": 16,
+          "val": 112
+        },
+        {
+          "cc": 17,
+          "val": 110
+        },
+        {
+          "cc": 21,
+          "val": 54
+        },
+        {
+          "cc": 20,
+          "val": 64
+        },
+        {
+          "cc": 19,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 69.0,
+        "a_resonance": 119.0,
+        "a_lpf_env_amount": 74.0,
+        "a_lpf_env_attack": 48.0,
+        "a_lpf_env_sustain": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.3,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_chirp_down_c2saw_res112",
+      "name": "Downward Resonant Chirp Sweep C2 Res=112",
+      "category": "up_vs_down_chirp_hysteresis",
+      "description": "Downward VCF decay sweep (Att=0, Dec=54, Sus=0, Cut=24, EnvAmt=110, Res=112) across C2 Saw harmonics.",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 24
+        },
+        {
+          "cc": 16,
+          "val": 112
+        },
+        {
+          "cc": 17,
+          "val": 110
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 54
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 69.0,
+        "a_resonance": 119.0,
+        "a_lpf_env_amount": 74.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 50.0,
+        "a_lpf_env_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.3,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_dual_vco_16strikes_0ct_c3",
+      "name": "16-Strike Dual-VCO Unison Phase/Comb Distribution C3",
+      "category": "dual_vco_phase_statistics",
+      "description": "16 round-robin poly strikes with Osc A + Osc B both on C3 Saw (0 ct nominal) measuring free-running comb variance.",
+      "duration_s": 5.42,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 96
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 63
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_program_volume": 120.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.37,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.69,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.01,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.33,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.65,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.97,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.29,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.61,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.93,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.25,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.57,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.89,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.21,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.53,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.85,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_noise_formant_res88_cut32",
+      "name": "Resonant White-Noise Formant Transfer Cut=32 Res=88",
+      "category": "noise_formant_transfer",
+      "description": "2.2s high-Q white-noise transfer function at Cut=32 (R2 76.15), Res=88.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 32
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 76,
+        "a_resonance": 96.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_noise_formant_res88_cut48",
+      "name": "Resonant White-Noise Formant Transfer Cut=48 Res=88",
+      "category": "noise_formant_transfer",
+      "description": "2.2s high-Q white-noise transfer function at Cut=48 (R2 90.27), Res=88.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 90,
+        "a_resonance": 96.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_noise_formant_res88_cut64",
+      "name": "Resonant White-Noise Formant Transfer Cut=64 Res=88",
+      "category": "noise_formant_transfer",
+      "description": "2.2s high-Q white-noise transfer function at Cut=64 (R2 104.47), Res=88.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 104,
+        "a_resonance": 96.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_noise_formant_res88_cut80",
+      "name": "Resonant White-Noise Formant Transfer Cut=80 Res=88",
+      "category": "noise_formant_transfer",
+      "description": "2.2s high-Q white-noise transfer function at Cut=80 (R2 118.81), Res=88.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 119,
+        "a_resonance": 96.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w7_noise_formant_res88_cut96",
+      "name": "Resonant White-Noise Formant Transfer Cut=96 Res=88",
+      "category": "noise_formant_transfer",
+      "description": "2.2s high-Q white-noise transfer function at Cut=96 (R2 133.44), Res=88.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 16,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 112.0,
+        "a_cutoff": 133,
+        "a_resonance": 96.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

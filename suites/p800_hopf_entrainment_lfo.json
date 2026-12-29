@@ -1,0 +1,4037 @@
+{
+  "id": "p800_hopf_entrainment_lfo",
+  "name": "Pro-800 14-Bit Hopf Bifurcation, Harmonic Entrainment & Dynamic LFO Suite",
+  "profile_id": "p800",
+  "description": "14-bit resonance bifurcation curve, harmonic injection-locking tongues, cutoff step ringing, and dynamic PWM/VCF LFO sweeps.",
+  "cases": [
+    {
+      "id": "cal_saw_c3_hopf",
+      "name": "Calibration Saw C3",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C3 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r090_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=90.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=90, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 90
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r093_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=93.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=93, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 93
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r095_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=95.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=95, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 95
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r096_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=96.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=96, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r097_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=97.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=97, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 97
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r098_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=98.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=98, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 98
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r098_64",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=98.64",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=98, CC88=64.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 98
+        },
+        {
+          "cc": 88,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r099_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=99.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=99, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 99
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r099_64",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=99.64",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=99, CC88=64.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 99
+        },
+        {
+          "cc": 88,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r100_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=100.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=100, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 100
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r100_64",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=100.64",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=100, CC88=64.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 100
+        },
+        {
+          "cc": 88,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r101_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=101.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=101, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 101
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r102_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=102.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=102, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 102
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r104_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=104.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=104, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r106_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=106.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=106, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 106
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r109_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=109.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=109, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 109
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r113_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=113.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=113, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 113
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r118_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=118.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=118, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r124_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=124.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=124, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 124
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_zeroin_cut64_r127_00",
+      "name": "14-Bit Hopf Zero-Input Cut=64 Res=127.0",
+      "category": "hopf_bifurcation",
+      "description": "Fine 14-bit self-oscillation bifurcation curve at Cut=64, CC16=127, CC88=0.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_noise_cut64_r084",
+      "name": "Hopf Noise PSD Cut=64 Res=84",
+      "category": "hopf_bifurcation",
+      "description": "White-noise PSD across sub-to-super-oscillation boundary at Cut=64, Res=84.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 84
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_noise_cut64_r090",
+      "name": "Hopf Noise PSD Cut=64 Res=90",
+      "category": "hopf_bifurcation",
+      "description": "White-noise PSD across sub-to-super-oscillation boundary at Cut=64, Res=90.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 90
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_noise_cut64_r094",
+      "name": "Hopf Noise PSD Cut=64 Res=94",
+      "category": "hopf_bifurcation",
+      "description": "White-noise PSD across sub-to-super-oscillation boundary at Cut=64, Res=94.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 94
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_noise_cut64_r097",
+      "name": "Hopf Noise PSD Cut=64 Res=97",
+      "category": "hopf_bifurcation",
+      "description": "White-noise PSD across sub-to-super-oscillation boundary at Cut=64, Res=97.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 97
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_noise_cut64_r099",
+      "name": "Hopf Noise PSD Cut=64 Res=99",
+      "category": "hopf_bifurcation",
+      "description": "White-noise PSD across sub-to-super-oscillation boundary at Cut=64, Res=99.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 99
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_noise_cut64_r101",
+      "name": "Hopf Noise PSD Cut=64 Res=101",
+      "category": "hopf_bifurcation",
+      "description": "White-noise PSD across sub-to-super-oscillation boundary at Cut=64, Res=101.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 101
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_noise_cut64_r104",
+      "name": "Hopf Noise PSD Cut=64 Res=104",
+      "category": "hopf_bifurcation",
+      "description": "White-noise PSD across sub-to-super-oscillation boundary at Cut=64, Res=104.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_noise_cut64_r108",
+      "name": "Hopf Noise PSD Cut=64 Res=108",
+      "category": "hopf_bifurcation",
+      "description": "White-noise PSD across sub-to-super-oscillation boundary at Cut=64, Res=108.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_noise_cut64_r114",
+      "name": "Hopf Noise PSD Cut=64 Res=114",
+      "category": "hopf_bifurcation",
+      "description": "White-noise PSD across sub-to-super-oscillation boundary at Cut=64, Res=114.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hopf_noise_cut64_r122",
+      "name": "Hopf Noise PSD Cut=64 Res=122",
+      "category": "hopf_bifurcation",
+      "description": "White-noise PSD across sub-to-super-oscillation boundary at Cut=64, Res=122.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 122
+        },
+        {
+          "cc": 88,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut39_64",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=39.64",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=39.64 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 39
+        },
+        {
+          "cc": 87,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut40_00",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=40.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=40.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 40
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut40_42",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=40.42",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=40.42 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 40
+        },
+        {
+          "cc": 87,
+          "val": 42
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut40_84",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=40.84",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=40.84 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 40
+        },
+        {
+          "cc": 87,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut41_00",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=41.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=41.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 41
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut41_42",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=41.42",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=41.42 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 41
+        },
+        {
+          "cc": 87,
+          "val": 42
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut41_84",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=41.84",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=41.84 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 41
+        },
+        {
+          "cc": 87,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut42_00",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=42.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=42.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 42
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut45_00",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=45.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=45.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 45
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut45_42",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=45.42",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=45.42 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 45
+        },
+        {
+          "cc": 87,
+          "val": 42
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut45_84",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=45.84",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=45.84 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 45
+        },
+        {
+          "cc": 87,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut46_00",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=46.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=46.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 46
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut46_42",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=46.42",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=46.42 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 46
+        },
+        {
+          "cc": 87,
+          "val": 42
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut46_84",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=46.84",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=46.84 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 46
+        },
+        {
+          "cc": 87,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res104_cut47_00",
+      "name": "Harmonic Entrainment C2 Saw Res=104 Cut=47.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=104, 14-bit Cut=47.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 47
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut39_64",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=39.64",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=39.64 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 39
+        },
+        {
+          "cc": 87,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut40_00",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=40.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=40.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 40
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut40_42",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=40.42",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=40.42 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 40
+        },
+        {
+          "cc": 87,
+          "val": 42
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut40_84",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=40.84",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=40.84 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 40
+        },
+        {
+          "cc": 87,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut41_00",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=41.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=41.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 41
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut41_42",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=41.42",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=41.42 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 41
+        },
+        {
+          "cc": 87,
+          "val": 42
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut41_84",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=41.84",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=41.84 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 41
+        },
+        {
+          "cc": 87,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut42_00",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=42.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=42.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 42
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut45_00",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=45.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=45.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 45
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut45_42",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=45.42",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=45.42 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 45
+        },
+        {
+          "cc": 87,
+          "val": 42
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut45_84",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=45.84",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=45.84 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 45
+        },
+        {
+          "cc": 87,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut46_00",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=46.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=46.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 46
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut46_42",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=46.42",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=46.42 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 46
+        },
+        {
+          "cc": 87,
+          "val": 42
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut46_84",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=46.84",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=46.84 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 46
+        },
+        {
+          "cc": 87,
+          "val": 84
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "entrain_c2saw_res116_cut47_00",
+      "name": "Harmonic Entrainment C2 Saw Res=116 Cut=47.0",
+      "category": "harmonic_entrainment",
+      "description": "C2 Saw driving self-oscillating V3320 at Res=116, 14-bit Cut=47.0 to measure harmonic capture tongue.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 15,
+          "val": 47
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "step_ring_vcf_saw_c2_res064",
+      "name": "Instant Cutoff Step Ringing Saw C2 Res=64",
+      "category": "dynamic_vcf_pwm",
+      "description": "Instantaneous CC 15 step jumps (48->72->48->80->48) on held C2 Saw at Res=64 for pole transient ringing & CV slew.",
+      "duration_s": 2.1,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 16,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.85,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "cc",
+          "t": 0.4,
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "type": "cc",
+          "t": 0.75,
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "type": "cc",
+          "t": 1.1,
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "type": "cc",
+          "t": 1.45,
+          "cc": 15,
+          "val": 48
+        }
+      ]
+    },
+    {
+      "id": "step_ring_vcf_saw_c2_res096",
+      "name": "Instant Cutoff Step Ringing Saw C2 Res=96",
+      "category": "dynamic_vcf_pwm",
+      "description": "Instantaneous CC 15 step jumps (48->72->48->80->48) on held C2 Saw at Res=96 for pole transient ringing & CV slew.",
+      "duration_s": 2.1,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.85,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "cc",
+          "t": 0.4,
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "type": "cc",
+          "t": 0.75,
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "type": "cc",
+          "t": 1.1,
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "type": "cc",
+          "t": 1.45,
+          "cc": 15,
+          "val": 48
+        }
+      ]
+    },
+    {
+      "id": "step_ring_vcf_saw_c2_res112",
+      "name": "Instant Cutoff Step Ringing Saw C2 Res=112",
+      "category": "dynamic_vcf_pwm",
+      "description": "Instantaneous CC 15 step jumps (48->72->48->80->48) on held C2 Saw at Res=112 for pole transient ringing & CV slew.",
+      "duration_s": 2.1,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 16,
+          "val": 112
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.85,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "cc",
+          "t": 0.4,
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "type": "cc",
+          "t": 0.75,
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "type": "cc",
+          "t": 1.1,
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "type": "cc",
+          "t": 1.45,
+          "cc": 15,
+          "val": 48
+        }
+      ]
+    },
+    {
+      "id": "dyn_pwm_lfo_spd032_c3",
+      "name": "Dynamic LFO -> PWM Baseline Sag Speed=32 C3",
+      "category": "dynamic_vcf_pwm",
+      "description": "Osc A 50% Square modulated by LFO->PWM (CC 76=127, Amount CC 29=80, Freq CC 28=32) at C3.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 76,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 32
+        },
+        {
+          "cc": 29,
+          "val": 80
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "dyn_pwm_lfo_spd064_c3",
+      "name": "Dynamic LFO -> PWM Baseline Sag Speed=64 C3",
+      "category": "dynamic_vcf_pwm",
+      "description": "Osc A 50% Square modulated by LFO->PWM (CC 76=127, Amount CC 29=80, Freq CC 28=64) at C3.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 76,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 64
+        },
+        {
+          "cc": 29,
+          "val": 80
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "dyn_pwm_lfo_spd096_c3",
+      "name": "Dynamic LFO -> PWM Baseline Sag Speed=96 C3",
+      "category": "dynamic_vcf_pwm",
+      "description": "Osc A 50% Square modulated by LFO->PWM (CC 76=127, Amount CC 29=80, Freq CC 28=96) at C3.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 76,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 96
+        },
+        {
+          "cc": 29,
+          "val": 80
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "dyn_pwm_lfo_spd116_c3",
+      "name": "Dynamic LFO -> PWM Baseline Sag Speed=116 C3",
+      "category": "dynamic_vcf_pwm",
+      "description": "Osc A 50% Square modulated by LFO->PWM (CC 76=127, Amount CC 29=80, Freq CC 28=116) at C3.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 76,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 116
+        },
+        {
+          "cc": 29,
+          "val": 80
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "dyn_vcf_lfo_spd040_res088_c3",
+      "name": "Dynamic LFO -> VCF Sweep Speed=40 Res=88 C3",
+      "category": "dynamic_vcf_pwm",
+      "description": "Osc A Saw C3 modulated by LFO->VCF (CC 75=127, Amount CC 29=72, Freq CC 28=40, Cut=60, Res=88).",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 40
+        },
+        {
+          "cc": 29,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "dyn_vcf_lfo_spd072_res088_c3",
+      "name": "Dynamic LFO -> VCF Sweep Speed=72 Res=88 C3",
+      "category": "dynamic_vcf_pwm",
+      "description": "Osc A Saw C3 modulated by LFO->VCF (CC 75=127, Amount CC 29=72, Freq CC 28=72, Cut=60, Res=88).",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 72
+        },
+        {
+          "cc": 29,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "dyn_vcf_lfo_spd104_res088_c3",
+      "name": "Dynamic LFO -> VCF Sweep Speed=104 Res=88 C3",
+      "category": "dynamic_vcf_pwm",
+      "description": "Osc A Saw C3 modulated by LFO->VCF (CC 75=127, Amount CC 29=72, Freq CC 28=104, Cut=60, Res=88).",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 104
+        },
+        {
+          "cc": 29,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.6,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

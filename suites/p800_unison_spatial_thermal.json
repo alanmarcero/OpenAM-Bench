@@ -1,0 +1,2570 @@
+{
+  "id": "p800_unison_spatial_thermal",
+  "name": "Pro-800 Multi-Octave Unison, Glide/KeyTrack & VCF/8-Card Thermal Suite",
+  "profile_id": "p800",
+  "description": "Multi-octave 8-voice unison across waveforms, 12-strike attack statistics, legato RC glide, VCF key-track, and 60s 8-card/VCF thermal drift.",
+  "cases": [
+    {
+      "id": "cal_1v_saw_c3",
+      "name": "Calibration 1v Saw C3",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C3 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.2,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c2_det000",
+      "name": "8v Unison Saw C2 Det=0",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C2, CC 36=0 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c2_det006",
+      "name": "8v Unison Saw C2 Det=6",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C2, CC 36=6 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 6
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c2_det012",
+      "name": "8v Unison Saw C2 Det=12",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C2, CC 36=12 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 12
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c2_det020",
+      "name": "8v Unison Saw C2 Det=20",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C2, CC 36=20 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c2_det032",
+      "name": "8v Unison Saw C2 Det=32",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C2, CC 36=32 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c2_det048",
+      "name": "8v Unison Saw C2 Det=48",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C2, CC 36=48 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c3_det000",
+      "name": "8v Unison Saw C3 Det=0",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C3, CC 36=0 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c3_det006",
+      "name": "8v Unison Saw C3 Det=6",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C3, CC 36=6 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 6
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c3_det012",
+      "name": "8v Unison Saw C3 Det=12",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C3, CC 36=12 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 12
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c3_det020",
+      "name": "8v Unison Saw C3 Det=20",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C3, CC 36=20 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c3_det032",
+      "name": "8v Unison Saw C3 Det=32",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C3, CC 36=32 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c3_det048",
+      "name": "8v Unison Saw C3 Det=48",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C3, CC 36=48 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c4_det000",
+      "name": "8v Unison Saw C4 Det=0",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C4, CC 36=0 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c4_det006",
+      "name": "8v Unison Saw C4 Det=6",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C4, CC 36=6 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 6
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c4_det012",
+      "name": "8v Unison Saw C4 Det=12",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C4, CC 36=12 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 12
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c4_det020",
+      "name": "8v Unison Saw C4 Det=20",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C4, CC 36=20 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c4_det032",
+      "name": "8v Unison Saw C4 Det=32",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C4, CC 36=32 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c4_det048",
+      "name": "8v Unison Saw C4 Det=48",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C4, CC 36=48 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c5_det000",
+      "name": "8v Unison Saw C5 Det=0",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C5, CC 36=0 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c5_det006",
+      "name": "8v Unison Saw C5 Det=6",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C5, CC 36=6 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 6
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c5_det012",
+      "name": "8v Unison Saw C5 Det=12",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C5, CC 36=12 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 12
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c5_det020",
+      "name": "8v Unison Saw C5 Det=20",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C5, CC 36=20 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c5_det032",
+      "name": "8v Unison Saw C5 Det=32",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C5, CC 36=32 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_saw_c5_det048",
+      "name": "8v Unison Saw C5 Det=48",
+      "category": "unison_multioctave",
+      "description": "3.0s 8-voice Unison Saw at C5, CC 36=48 for per-voice cent peaks, H1..H6 beating & attack punch.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_tri_c3_det008",
+      "name": "8v Unison tri C3 Det=8",
+      "category": "unison_waves",
+      "description": "3.0s 8-voice Unison tri at C3, CC 36=8.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 8
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_tri_c3_det020",
+      "name": "8v Unison tri C3 Det=20",
+      "category": "unison_waves",
+      "description": "3.0s 8-voice Unison tri at C3, CC 36=20.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_tri_c3_det040",
+      "name": "8v Unison tri C3 Det=40",
+      "category": "unison_waves",
+      "description": "3.0s 8-voice Unison tri at C3, CC 36=40.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 40
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_sq50_c3_det008",
+      "name": "8v Unison sq50 C3 Det=8",
+      "category": "unison_waves",
+      "description": "3.0s 8-voice Unison sq50 at C3, CC 36=8.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 8
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_sq50_c3_det020",
+      "name": "8v Unison sq50 C3 Det=20",
+      "category": "unison_waves",
+      "description": "3.0s 8-voice Unison sq50 at C3, CC 36=20.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_sq50_c3_det040",
+      "name": "8v Unison sq50 C3 Det=40",
+      "category": "unison_waves",
+      "description": "3.0s 8-voice Unison sq50 at C3, CC 36=40.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 40
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_2saw_c3_det008",
+      "name": "8v Unison 2saw C3 Det=8",
+      "category": "unison_waves",
+      "description": "3.0s 8-voice Unison 2saw at C3, CC 36=8.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 104
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 104
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 8
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_2saw_c3_det020",
+      "name": "8v Unison 2saw C3 Det=20",
+      "category": "unison_waves",
+      "description": "3.0s 8-voice Unison 2saw at C3, CC 36=20.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 104
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 104
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_2saw_c3_det040",
+      "name": "8v Unison 2saw C3 Det=40",
+      "category": "unison_waves",
+      "description": "3.0s 8-voice Unison 2saw at C3, CC 36=40.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 104
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 104
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 40
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_12strikes_c3_det008",
+      "name": "12x Staccato 8v Unison Attack Distribution Det=8",
+      "category": "unison_attack_stats",
+      "description": "12 consecutive staccato 8-voice unison attacks at C3, Det=8 to measure attack transient variance.",
+      "duration_s": 4.62,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 8
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.41,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.77,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.13,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.49,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.85,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.21,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.57,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.93,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.29,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.65,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.01,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_12strikes_c3_det020",
+      "name": "12x Staccato 8v Unison Attack Distribution Det=20",
+      "category": "unison_attack_stats",
+      "description": "12 consecutive staccato 8-voice unison attacks at C3, Det=20 to measure attack transient variance.",
+      "duration_s": 4.62,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 20
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.41,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.77,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.13,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.49,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.85,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.21,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.57,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.93,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.29,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.65,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.01,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "uni8_12strikes_c3_det036",
+      "name": "12x Staccato 8v Unison Attack Distribution Det=36",
+      "category": "unison_attack_stats",
+      "description": "12 consecutive staccato 8-voice unison attacks at C3, Det=36 to measure attack transient variance.",
+      "duration_s": 4.62,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 36
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.41,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.77,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.13,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.49,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.85,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.21,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.57,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.93,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.29,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.65,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.01,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "glide_uni_up2oct_cc024",
+      "name": "Unison Legato Glide up2oct CC30=24",
+      "category": "glide_and_keytrack",
+      "description": "Legato 2-octave glide (36->60) at Glide CC 30=24 to test RC vs linear trajectory.",
+      "duration_s": 2.4,
+      "anchor_note": 36,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "glide_uni_dn2oct_cc024",
+      "name": "Unison Legato Glide dn2oct CC30=24",
+      "category": "glide_and_keytrack",
+      "description": "Legato 2-octave glide (72->48) at Glide CC 30=24 to test RC vs linear trajectory.",
+      "duration_s": 2.4,
+      "anchor_note": 72,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "glide_uni_up2oct_cc048",
+      "name": "Unison Legato Glide up2oct CC30=48",
+      "category": "glide_and_keytrack",
+      "description": "Legato 2-octave glide (36->60) at Glide CC 30=48 to test RC vs linear trajectory.",
+      "duration_s": 2.4,
+      "anchor_note": 36,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "glide_uni_dn2oct_cc048",
+      "name": "Unison Legato Glide dn2oct CC30=48",
+      "category": "glide_and_keytrack",
+      "description": "Legato 2-octave glide (72->48) at Glide CC 30=48 to test RC vs linear trajectory.",
+      "duration_s": 2.4,
+      "anchor_note": 72,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "glide_uni_up2oct_cc072",
+      "name": "Unison Legato Glide up2oct CC30=72",
+      "category": "glide_and_keytrack",
+      "description": "Legato 2-octave glide (36->60) at Glide CC 30=72 to test RC vs linear trajectory.",
+      "duration_s": 2.4,
+      "anchor_note": 36,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "glide_uni_dn2oct_cc072",
+      "name": "Unison Legato Glide dn2oct CC30=72",
+      "category": "glide_and_keytrack",
+      "description": "Legato 2-octave glide (72->48) at Glide CC 30=72 to test RC vs linear trajectory.",
+      "duration_s": 2.4,
+      "anchor_note": 72,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "vcf_keytrack_off_c2_c5",
+      "name": "Self-Osc VCF Key Tracking OFF (C2..C5)",
+      "category": "glide_and_keytrack",
+      "description": "Self-oscillating V3320 stepped C2->C3->C4->C5 with Keyboard Tracking CC 60=0.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 52
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.48,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.58,
+          "dur": 0.48,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.11,
+          "dur": 0.48,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.64,
+          "dur": 0.48,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "vcf_keytrack_half_c2_c5",
+      "name": "Self-Osc VCF Key Tracking HALF (C2..C5)",
+      "category": "glide_and_keytrack",
+      "description": "Self-oscillating V3320 stepped C2->C3->C4->C5 with Keyboard Tracking CC 60=64.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 52
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.48,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.58,
+          "dur": 0.48,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.11,
+          "dur": 0.48,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.64,
+          "dur": 0.48,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "vcf_keytrack_full_c2_c5",
+      "name": "Self-Osc VCF Key Tracking FULL (C2..C5)",
+      "category": "glide_and_keytrack",
+      "description": "Self-oscillating V3320 stepped C2->C3->C4->C5 with Keyboard Tracking CC 60=127.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 52
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.48,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.58,
+          "dur": 0.48,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.11,
+          "dur": 0.48,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.64,
+          "dur": 0.48,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "thermal_60s_8v_rr80_saw_c4",
+      "name": "60s 80-Note (10x 8-Voice) Continuous Round-Robin Thermal Drift",
+      "category": "thermal_correlation",
+      "description": "10 full 8-voice cycles over ~58s tracking common-mode board drift vs differential per-card V3340 drift.",
+      "duration_s": 57.9,
+      "setup_ccs": [
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.77,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.49,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.21,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.93,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.65,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.37,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.09,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.81,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 6.53,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.25,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 7.97,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 8.69,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 9.41,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 10.13,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 10.85,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 11.57,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 12.29,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 13.01,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 13.73,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 14.45,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 15.17,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 15.89,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 16.61,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 17.33,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 18.05,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 18.77,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 19.49,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 20.21,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 20.93,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 21.65,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 22.37,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 23.09,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 23.81,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 24.53,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 25.25,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 25.97,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 26.69,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 27.41,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 28.13,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 28.85,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 29.57,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 30.29,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 31.01,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 31.73,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 32.45,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 33.17,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 33.89,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 34.61,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 35.33,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 36.05,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 36.77,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 37.49,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 38.21,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 38.93,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 39.65,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 40.37,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 41.09,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 41.81,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 42.53,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 43.25,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 43.97,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 44.69,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 45.41,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 46.13,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 46.85,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 47.57,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 48.29,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 49.01,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 49.73,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 50.45,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 51.17,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 51.89,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 52.61,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 53.33,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 54.05,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 54.77,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 55.49,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 56.21,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 56.93,
+          "dur": 0.55,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "thermal_45s_selfosc_vcf_drift",
+      "name": "45s Held V3320 Self-Oscillation Thermal Cutoff Drift",
+      "category": "thermal_correlation",
+      "description": "45-second continuous held V3320 self-oscillation (Cut=64, Res=127) to compare VCF thermal wander vs VCO wander!",
+      "duration_s": 45.4,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 45.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

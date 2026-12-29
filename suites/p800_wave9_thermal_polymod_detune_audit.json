@@ -1,0 +1,2310 @@
+{
+  "id": "p800_wave9_thermal_polymod_detune_audit",
+  "name": "Pro-800 Wave 9 2.75h Warm-Chassis Thermal Audit, 12-Step Unison Detune, Dual Poly-Mod & Fast/Slow Envelope Ranges",
+  "profile_id": "p800",
+  "description": "2.75-hour warm-chassis thermal drift & 8-card repeatability audit, 12-step 8-voice Unison Detune curve, dual-source simultaneous Poly-Mod cross-modulation, Fast vs Slow envelope range switches, and high-speed LFO sidebands.",
+  "cases": [
+    {
+      "id": "cal_saw_c4_w9",
+      "name": "Calibration Open Saw C4 (2.75h Warm Chassis)",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C4 baseline after 2.75 hours of continuous hardware operation.",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_thermal_tri_c4",
+      "name": "2.75h Thermal Audit: tri_c4",
+      "category": "thermal_stability_2h45m",
+      "description": "Warm-chassis repeatability reference for tri_c4 after 165+ minutes of continuous synthesis.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_thermal_sq50_c4",
+      "name": "2.75h Thermal Audit: sq50_c4",
+      "category": "thermal_stability_2h45m",
+      "description": "Warm-chassis repeatability reference for sq50_c4 after 165+ minutes of continuous synthesis.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_thermal_selfosc_cut64_res127",
+      "name": "2.75h Thermal Audit: selfosc_cut64_res127",
+      "category": "thermal_stability_2h45m",
+      "description": "Warm-chassis repeatability reference for selfosc_cut64_res127 after 165+ minutes of continuous synthesis.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 16
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_tomo8_2h45m_osca_saw_c4",
+      "name": "2.75h Warm 8-Card Tomography (16x): osca_saw_c4",
+      "category": "thermal_stability_2h45m",
+      "description": "16-note 2-pass 8-card physical tomography after 2.75 hours warm-up (osca_saw_c4).",
+      "duration_s": 5.74,
+      "setup_ccs": [],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_tomo8_2h45m_vcf_selfosc_cut64",
+      "name": "2.75h Warm 8-Card Tomography (16x): vcf_selfosc_cut64",
+      "category": "thermal_stability_2h45m",
+      "description": "16-note 2-pass 8-card physical tomography after 2.75 hours warm-up (vcf_selfosc_cut64).",
+      "duration_s": 5.74,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_tomo8_2h45m_vcf_pluck_c3",
+      "name": "2.75h Warm 8-Card Tomography (16x): vcf_pluck_c3",
+      "category": "thermal_stability_2h45m",
+      "description": "16-note 2-pass 8-card physical tomography after 2.75 hours warm-up (vcf_pluck_c3).",
+      "duration_s": 5.74,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 20,
+          "val": 28
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 72.0,
+        "a_resonance": 96.0,
+        "a_lpf_env_amount": 76.0,
+        "a_lpf_env_decay": 28.0,
+        "a_lpf_env_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_000",
+      "name": "8-Voice Unison Detune Law CC36=0",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=0 (R2 Detune=0).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 0.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_004",
+      "name": "8-Voice Unison Detune Law CC36=4",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=4 (R2 Detune=1).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 4
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 1.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_008",
+      "name": "8-Voice Unison Detune Law CC36=8",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=8 (R2 Detune=3).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 8
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 3.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_012",
+      "name": "8-Voice Unison Detune Law CC36=12",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=12 (R2 Detune=4).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 12
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 4.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_018",
+      "name": "8-Voice Unison Detune Law CC36=18",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=18 (R2 Detune=7).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 18
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 7.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_024",
+      "name": "8-Voice Unison Detune Law CC36=24",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=24 (R2 Detune=9).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 24
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 9.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_032",
+      "name": "8-Voice Unison Detune Law CC36=32",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=32 (R2 Detune=11).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 32
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 11.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_044",
+      "name": "8-Voice Unison Detune Law CC36=44",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=44 (R2 Detune=13).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 44
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 13.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_060",
+      "name": "8-Voice Unison Detune Law CC36=60",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=60 (R2 Detune=14).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 60
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 14.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_080",
+      "name": "8-Voice Unison Detune Law CC36=80",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=80 (R2 Detune=15).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 15.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_104",
+      "name": "8-Voice Unison Detune Law CC36=104",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=104 (R2 Detune=16).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 104
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 16.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_unison8_detune_curve_cc36_127",
+      "name": "8-Voice Unison Detune Law CC36=127",
+      "category": "unison_detune_12step_law",
+      "description": "2.2s C3 8-voice Unison Saw hold at Unison Detune CC36=127 (R2 Detune=16).",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 16.0,
+        "a_unison_width": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_dual_polymod_neg_env_oscb24_freqA_only",
+      "name": "Dual Poly-Mod (neg_env + OscB=24) -> freqA_only",
+      "category": "dual_polymod_crossmod",
+      "description": "Simultaneous Filter Env (CC26=28) + Osc B Tri (CC27=24) modulating freqA_only on C3 Saw.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 71
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 56
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 48
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 26,
+          "val": 28
+        },
+        {
+          "cc": 27,
+          "val": 24
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 104.0,
+        "a_resonance": 60.0,
+        "a_audio_mod": 0.0,
+        "a_env_3_destination": "Osc 1 Freq",
+        "a_env_3_amount": -24.0,
+        "a_env_3_decay": 48.0,
+        "a_env_3_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_dual_polymod_neg_env_oscb24_freqA_and_vcf",
+      "name": "Dual Poly-Mod (neg_env + OscB=24) -> freqA_and_vcf",
+      "category": "dual_polymod_crossmod",
+      "description": "Simultaneous Filter Env (CC26=28) + Osc B Tri (CC27=24) modulating freqA_and_vcf on C3 Saw.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 71
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 56
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 48
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 26,
+          "val": 28
+        },
+        {
+          "cc": 27,
+          "val": 24
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 104.0,
+        "a_resonance": 60.0,
+        "a_audio_mod": 86.0,
+        "a_env_3_destination": "Osc 1 Freq",
+        "a_env_3_amount": -24.0,
+        "a_env_3_decay": 48.0,
+        "a_env_3_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_dual_polymod_neg_env_oscb44_freqA_only",
+      "name": "Dual Poly-Mod (neg_env + OscB=44) -> freqA_only",
+      "category": "dual_polymod_crossmod",
+      "description": "Simultaneous Filter Env (CC26=28) + Osc B Tri (CC27=44) modulating freqA_only on C3 Saw.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 71
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 56
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 48
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 26,
+          "val": 28
+        },
+        {
+          "cc": 27,
+          "val": 44
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 104.0,
+        "a_resonance": 60.0,
+        "a_audio_mod": 0.0,
+        "a_env_3_destination": "Osc 1 Freq",
+        "a_env_3_amount": -24.0,
+        "a_env_3_decay": 48.0,
+        "a_env_3_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_dual_polymod_neg_env_oscb44_freqA_and_vcf",
+      "name": "Dual Poly-Mod (neg_env + OscB=44) -> freqA_and_vcf",
+      "category": "dual_polymod_crossmod",
+      "description": "Simultaneous Filter Env (CC26=28) + Osc B Tri (CC27=44) modulating freqA_and_vcf on C3 Saw.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 71
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 56
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 48
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 26,
+          "val": 28
+        },
+        {
+          "cc": 27,
+          "val": 44
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 104.0,
+        "a_resonance": 60.0,
+        "a_audio_mod": 127.0,
+        "a_env_3_destination": "Osc 1 Freq",
+        "a_env_3_amount": -24.0,
+        "a_env_3_decay": 48.0,
+        "a_env_3_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_dual_polymod_pos_env_oscb24_freqA_only",
+      "name": "Dual Poly-Mod (pos_env + OscB=24) -> freqA_only",
+      "category": "dual_polymod_crossmod",
+      "description": "Simultaneous Filter Env (CC26=100) + Osc B Tri (CC27=24) modulating freqA_only on C3 Saw.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 71
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 56
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 48
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 26,
+          "val": 100
+        },
+        {
+          "cc": 27,
+          "val": 24
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 104.0,
+        "a_resonance": 60.0,
+        "a_audio_mod": 0.0,
+        "a_env_3_destination": "Osc 1 Freq",
+        "a_env_3_amount": 24.0,
+        "a_env_3_decay": 48.0,
+        "a_env_3_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_dual_polymod_pos_env_oscb24_freqA_and_vcf",
+      "name": "Dual Poly-Mod (pos_env + OscB=24) -> freqA_and_vcf",
+      "category": "dual_polymod_crossmod",
+      "description": "Simultaneous Filter Env (CC26=100) + Osc B Tri (CC27=24) modulating freqA_and_vcf on C3 Saw.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 71
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 56
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 48
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 26,
+          "val": 100
+        },
+        {
+          "cc": 27,
+          "val": 24
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 104.0,
+        "a_resonance": 60.0,
+        "a_audio_mod": 86.0,
+        "a_env_3_destination": "Osc 1 Freq",
+        "a_env_3_amount": 24.0,
+        "a_env_3_decay": 48.0,
+        "a_env_3_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_dual_polymod_pos_env_oscb44_freqA_only",
+      "name": "Dual Poly-Mod (pos_env + OscB=44) -> freqA_only",
+      "category": "dual_polymod_crossmod",
+      "description": "Simultaneous Filter Env (CC26=100) + Osc B Tri (CC27=44) modulating freqA_only on C3 Saw.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 71
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 56
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 48
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 26,
+          "val": 100
+        },
+        {
+          "cc": 27,
+          "val": 44
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 104.0,
+        "a_resonance": 60.0,
+        "a_audio_mod": 0.0,
+        "a_env_3_destination": "Osc 1 Freq",
+        "a_env_3_amount": 24.0,
+        "a_env_3_decay": 48.0,
+        "a_env_3_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_dual_polymod_pos_env_oscb44_freqA_and_vcf",
+      "name": "Dual Poly-Mod (pos_env + OscB=44) -> freqA_and_vcf",
+      "category": "dual_polymod_crossmod",
+      "description": "Simultaneous Filter Env (CC26=100) + Osc B Tri (CC27=44) modulating freqA_and_vcf on C3 Saw.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 71
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 56
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 48
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 26,
+          "val": 100
+        },
+        {
+          "cc": 27,
+          "val": 44
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 104.0,
+        "a_resonance": 60.0,
+        "a_audio_mod": 127.0,
+        "a_env_3_destination": "Osc 1 Freq",
+        "a_env_3_amount": 24.0,
+        "a_env_3_decay": 48.0,
+        "a_env_3_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_env_range_vca_fast_adr28",
+      "name": "VCA Envelope Speed=FAST (CC72=0) ADR=28",
+      "category": "envelope_fast_vs_slow_range",
+      "description": "Open C4 Triangle with VCA Env Speed CC72=0 (fast), Att=28, Dec=28, Sus=36, Rel=28.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 72,
+          "val": 0
+        },
+        {
+          "cc": 25,
+          "val": 28
+        },
+        {
+          "cc": 24,
+          "val": 28
+        },
+        {
+          "cc": 23,
+          "val": 36
+        },
+        {
+          "cc": 22,
+          "val": 28
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0,
+        "a_amp_env_attack": 28.0,
+        "a_amp_env_decay": 28.0,
+        "a_amp_env_sustain": 36.0,
+        "a_amp_env_release": 28.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.25,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_env_range_vcf_fast_ad28",
+      "name": "VCF Envelope Speed=FAST (CC62=0) AD=28",
+      "category": "envelope_fast_vs_slow_range",
+      "description": "C2 Saw through resonant 4-pole VCF (Cut=28, Res=72, EnvAmt=108) with VCF Env Speed CC62=0 (fast), Att=28, Dec=28.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 62,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 72
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 28
+        },
+        {
+          "cc": 20,
+          "val": 28
+        },
+        {
+          "cc": 19,
+          "val": 16
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 72.0,
+        "a_resonance": 78.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 28.0,
+        "a_lpf_env_decay": 28.0,
+        "a_lpf_env_sustain": 16.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_env_range_vca_fast_adr52",
+      "name": "VCA Envelope Speed=FAST (CC72=0) ADR=52",
+      "category": "envelope_fast_vs_slow_range",
+      "description": "Open C4 Triangle with VCA Env Speed CC72=0 (fast), Att=52, Dec=52, Sus=36, Rel=52.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 72,
+          "val": 0
+        },
+        {
+          "cc": 25,
+          "val": 52
+        },
+        {
+          "cc": 24,
+          "val": 52
+        },
+        {
+          "cc": 23,
+          "val": 36
+        },
+        {
+          "cc": 22,
+          "val": 52
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0,
+        "a_amp_env_attack": 52.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 36.0,
+        "a_amp_env_release": 52.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.25,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_env_range_vcf_fast_ad52",
+      "name": "VCF Envelope Speed=FAST (CC62=0) AD=52",
+      "category": "envelope_fast_vs_slow_range",
+      "description": "C2 Saw through resonant 4-pole VCF (Cut=28, Res=72, EnvAmt=108) with VCF Env Speed CC62=0 (fast), Att=52, Dec=52.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 62,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 72
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 52
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 16
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 72.0,
+        "a_resonance": 78.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 52.0,
+        "a_lpf_env_decay": 52.0,
+        "a_lpf_env_sustain": 16.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_env_range_vca_slow_adr28",
+      "name": "VCA Envelope Speed=SLOW (CC72=127) ADR=28",
+      "category": "envelope_fast_vs_slow_range",
+      "description": "Open C4 Triangle with VCA Env Speed CC72=127 (slow), Att=28, Dec=28, Sus=36, Rel=28.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 72,
+          "val": 127
+        },
+        {
+          "cc": 25,
+          "val": 28
+        },
+        {
+          "cc": 24,
+          "val": 28
+        },
+        {
+          "cc": 23,
+          "val": 36
+        },
+        {
+          "cc": 22,
+          "val": 28
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0,
+        "a_amp_env_attack": 56.0,
+        "a_amp_env_decay": 56.0,
+        "a_amp_env_sustain": 36.0,
+        "a_amp_env_release": 56.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.25,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_env_range_vcf_slow_ad28",
+      "name": "VCF Envelope Speed=SLOW (CC62=127) AD=28",
+      "category": "envelope_fast_vs_slow_range",
+      "description": "C2 Saw through resonant 4-pole VCF (Cut=28, Res=72, EnvAmt=108) with VCF Env Speed CC62=127 (slow), Att=28, Dec=28.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 62,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 72
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 28
+        },
+        {
+          "cc": 20,
+          "val": 28
+        },
+        {
+          "cc": 19,
+          "val": 16
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 72.0,
+        "a_resonance": 78.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 56.0,
+        "a_lpf_env_decay": 56.0,
+        "a_lpf_env_sustain": 16.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_env_range_vca_slow_adr52",
+      "name": "VCA Envelope Speed=SLOW (CC72=127) ADR=52",
+      "category": "envelope_fast_vs_slow_range",
+      "description": "Open C4 Triangle with VCA Env Speed CC72=127 (slow), Att=52, Dec=52, Sus=36, Rel=52.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 72,
+          "val": 127
+        },
+        {
+          "cc": 25,
+          "val": 52
+        },
+        {
+          "cc": 24,
+          "val": 52
+        },
+        {
+          "cc": 23,
+          "val": 36
+        },
+        {
+          "cc": 22,
+          "val": 52
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0,
+        "a_amp_env_attack": 80.0,
+        "a_amp_env_decay": 80.0,
+        "a_amp_env_sustain": 36.0,
+        "a_amp_env_release": 80.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.25,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_env_range_vcf_slow_ad52",
+      "name": "VCF Envelope Speed=SLOW (CC62=127) AD=52",
+      "category": "envelope_fast_vs_slow_range",
+      "description": "C2 Saw through resonant 4-pole VCF (Cut=28, Res=72, EnvAmt=108) with VCF Env Speed CC62=127 (slow), Att=52, Dec=52.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 62,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 72
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 52
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 16
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 72.0,
+        "a_resonance": 78.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 80.0,
+        "a_lpf_env_decay": 80.0,
+        "a_lpf_env_sustain": 16.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_fast_lfo_vcf_sidebands_cc28_104",
+      "name": "High-Speed LFO -> 4-Pole VCF Sidebands CC28=104",
+      "category": "high_speed_lfo_sidebands",
+      "description": "Fast LFO (CC28=104, Amt=72) modulating resonant 4-pole VCF (Cut=60, Res=84) on C3 Saw.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 16,
+          "val": 84
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 104
+        },
+        {
+          "cc": 29,
+          "val": 72
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 101.0,
+        "a_resonance": 91.0,
+        "a_lfo_1_frequency": 100.0,
+        "a_lfo_1_destination": "Cutoff",
+        "a_lfo_1_amount": 48.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_fast_lfo_pwm_sidebands_cc28_104",
+      "name": "High-Speed LFO -> Pulse PWM Sidebands CC28=104",
+      "category": "high_speed_lfo_sidebands",
+      "description": "Fast LFO (CC28=104, Amt=84) modulating Pulse Width on C3 Square.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 76,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 104
+        },
+        {
+          "cc": 29,
+          "val": 84
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0,
+        "a_lfo_1_frequency": 100.0,
+        "a_lfo_1_destination": "Osc 1 Shape",
+        "a_lfo_1_amount": 72.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_fast_lfo_vcf_sidebands_cc28_127",
+      "name": "High-Speed LFO -> 4-Pole VCF Sidebands CC28=127",
+      "category": "high_speed_lfo_sidebands",
+      "description": "Fast LFO (CC28=127, Amt=72) modulating resonant 4-pole VCF (Cut=60, Res=84) on C3 Saw.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 16,
+          "val": 84
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 127
+        },
+        {
+          "cc": 29,
+          "val": 72
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 101.0,
+        "a_resonance": 91.0,
+        "a_lfo_1_frequency": 108.0,
+        "a_lfo_1_destination": "Cutoff",
+        "a_lfo_1_amount": 48.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w9_fast_lfo_pwm_sidebands_cc28_127",
+      "name": "High-Speed LFO -> Pulse PWM Sidebands CC28=127",
+      "category": "high_speed_lfo_sidebands",
+      "description": "Fast LFO (CC28=127, Amt=84) modulating Pulse Width on C3 Square.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 76,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 127
+        },
+        {
+          "cc": 29,
+          "val": 84
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0,
+        "a_lfo_1_frequency": 108.0,
+        "a_lfo_1_destination": "Osc 1 Shape",
+        "a_lfo_1_amount": 72.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

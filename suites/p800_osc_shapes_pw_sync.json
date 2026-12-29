@@ -1,0 +1,3602 @@
+{
+  "id": "p800_osc_shapes_pw_sync",
+  "name": "Pro-800 V3340 Multi-Octave Waveshapes, PW, Hard Sync & Bleed Suite",
+  "profile_id": "p800",
+  "description": "Multi-octave Osc A/B Saw/Tri/Sq shapes, 15-point PW sweeps, Hard Sync static & swept ratios, noise HF tilt, and VCO bleed.",
+  "cases": [
+    {
+      "id": "cal_osca_saw_c4",
+      "name": "Calibration Osc A Saw C4",
+      "category": "calibration",
+      "description": "1-voice open-VCF Osc A Saw at C4 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.15,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_saw_c1",
+      "name": "Raw Waveshape osca_saw C1",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_saw at MIDI note 24 (C1) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_saw_c2",
+      "name": "Raw Waveshape osca_saw C2",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_saw at MIDI note 36 (C2) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_saw_c3",
+      "name": "Raw Waveshape osca_saw C3",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_saw at MIDI note 48 (C3) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_saw_c4",
+      "name": "Raw Waveshape osca_saw C4",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_saw at MIDI note 60 (C4) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_saw_c5",
+      "name": "Raw Waveshape osca_saw C5",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_saw at MIDI note 72 (C5) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_saw_c6",
+      "name": "Raw Waveshape osca_saw C6",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_saw at MIDI note 84 (C6) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_tri_c1",
+      "name": "Raw Waveshape osca_tri C1",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_tri at MIDI note 24 (C1) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_tri_c2",
+      "name": "Raw Waveshape osca_tri C2",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_tri at MIDI note 36 (C2) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_tri_c3",
+      "name": "Raw Waveshape osca_tri C3",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_tri at MIDI note 48 (C3) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_tri_c4",
+      "name": "Raw Waveshape osca_tri C4",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_tri at MIDI note 60 (C4) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_tri_c5",
+      "name": "Raw Waveshape osca_tri C5",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_tri at MIDI note 72 (C5) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_tri_c6",
+      "name": "Raw Waveshape osca_tri C6",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_tri at MIDI note 84 (C6) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_sq50_c1",
+      "name": "Raw Waveshape osca_sq50 C1",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_sq50 at MIDI note 24 (C1) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_sq50_c2",
+      "name": "Raw Waveshape osca_sq50 C2",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_sq50 at MIDI note 36 (C2) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_sq50_c3",
+      "name": "Raw Waveshape osca_sq50 C3",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_sq50 at MIDI note 48 (C3) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_sq50_c4",
+      "name": "Raw Waveshape osca_sq50 C4",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_sq50 at MIDI note 60 (C4) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_sq50_c5",
+      "name": "Raw Waveshape osca_sq50 C5",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_sq50 at MIDI note 72 (C5) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_osca_sq50_c6",
+      "name": "Raw Waveshape osca_sq50 C6",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF osca_sq50 at MIDI note 84 (C6) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_saw_c1",
+      "name": "Raw Waveshape oscb_saw C1",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_saw at MIDI note 24 (C1) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_saw_c2",
+      "name": "Raw Waveshape oscb_saw C2",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_saw at MIDI note 36 (C2) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_saw_c3",
+      "name": "Raw Waveshape oscb_saw C3",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_saw at MIDI note 48 (C3) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_saw_c4",
+      "name": "Raw Waveshape oscb_saw C4",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_saw at MIDI note 60 (C4) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_saw_c5",
+      "name": "Raw Waveshape oscb_saw C5",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_saw at MIDI note 72 (C5) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_saw_c6",
+      "name": "Raw Waveshape oscb_saw C6",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_saw at MIDI note 84 (C6) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_tri_c1",
+      "name": "Raw Waveshape oscb_tri C1",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_tri at MIDI note 24 (C1) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_tri_c2",
+      "name": "Raw Waveshape oscb_tri C2",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_tri at MIDI note 36 (C2) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_tri_c3",
+      "name": "Raw Waveshape oscb_tri C3",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_tri at MIDI note 48 (C3) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_tri_c4",
+      "name": "Raw Waveshape oscb_tri C4",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_tri at MIDI note 60 (C4) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_tri_c5",
+      "name": "Raw Waveshape oscb_tri C5",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_tri at MIDI note 72 (C5) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_tri_c6",
+      "name": "Raw Waveshape oscb_tri C6",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_tri at MIDI note 84 (C6) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_sq50_c1",
+      "name": "Raw Waveshape oscb_sq50 C1",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_sq50 at MIDI note 24 (C1) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_sq50_c2",
+      "name": "Raw Waveshape oscb_sq50 C2",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_sq50 at MIDI note 36 (C2) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_sq50_c3",
+      "name": "Raw Waveshape oscb_sq50 C3",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_sq50 at MIDI note 48 (C3) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_sq50_c4",
+      "name": "Raw Waveshape oscb_sq50 C4",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_sq50 at MIDI note 60 (C4) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_sq50_c5",
+      "name": "Raw Waveshape oscb_sq50 C5",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_sq50 at MIDI note 72 (C5) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "shape_oscb_sq50_c6",
+      "name": "Raw Waveshape oscb_sq50 C6",
+      "category": "osc_waveshape_octaves",
+      "description": "Open-VCF oscb_sq50 at MIDI note 84 (C6) for cycle shape & harmonic phase/tilt.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc000",
+      "name": "Pulse Width C2 CC10=0",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc004",
+      "name": "Pulse Width C2 CC10=4",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=4.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 4
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc008",
+      "name": "Pulse Width C2 CC10=8",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=8.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 8
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc016",
+      "name": "Pulse Width C2 CC10=16",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=16.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc024",
+      "name": "Pulse Width C2 CC10=24",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=24.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc032",
+      "name": "Pulse Width C2 CC10=32",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=32.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc048",
+      "name": "Pulse Width C2 CC10=48",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=48.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc064",
+      "name": "Pulse Width C2 CC10=64",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=64.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc080",
+      "name": "Pulse Width C2 CC10=80",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=80.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 80
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc096",
+      "name": "Pulse Width C2 CC10=96",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=96.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc104",
+      "name": "Pulse Width C2 CC10=104",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=104.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc112",
+      "name": "Pulse Width C2 CC10=112",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=112.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 112
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc120",
+      "name": "Pulse Width C2 CC10=120",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=120.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 120
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc124",
+      "name": "Pulse Width C2 CC10=124",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=124.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 124
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c2_cc127",
+      "name": "Pulse Width C2 CC10=127",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C2 with PW CC 10=127.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc000",
+      "name": "Pulse Width C4 CC10=0",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=0.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc004",
+      "name": "Pulse Width C4 CC10=4",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=4.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 4
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc008",
+      "name": "Pulse Width C4 CC10=8",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=8.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 8
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc016",
+      "name": "Pulse Width C4 CC10=16",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=16.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc024",
+      "name": "Pulse Width C4 CC10=24",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=24.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc032",
+      "name": "Pulse Width C4 CC10=32",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=32.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc048",
+      "name": "Pulse Width C4 CC10=48",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=48.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc064",
+      "name": "Pulse Width C4 CC10=64",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=64.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc080",
+      "name": "Pulse Width C4 CC10=80",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=80.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 80
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc096",
+      "name": "Pulse Width C4 CC10=96",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=96.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc104",
+      "name": "Pulse Width C4 CC10=104",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=104.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 104
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc112",
+      "name": "Pulse Width C4 CC10=112",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=112.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 112
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc120",
+      "name": "Pulse Width C4 CC10=120",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=120.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 120
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc124",
+      "name": "Pulse Width C4 CC10=124",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=124.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 124
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pw_c4_cc127",
+      "name": "Pulse Width C4 CC10=127",
+      "category": "osc_pulse_width",
+      "description": "Open-VCF Osc A Pulse at C4 with PW CC 10=127.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_saw_open_cc8_067",
+      "name": "Hard Sync Saw Open VCF Slave CC8=67",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master, muted) syncing Osc A Saw (Free pitch CC 8=67) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 67
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_saw_open_cc8_070",
+      "name": "Hard Sync Saw Open VCF Slave CC8=70",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master, muted) syncing Osc A Saw (Free pitch CC 8=70) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 70
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_saw_open_cc8_074",
+      "name": "Hard Sync Saw Open VCF Slave CC8=74",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master, muted) syncing Osc A Saw (Free pitch CC 8=74) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 74
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_saw_open_cc8_078",
+      "name": "Hard Sync Saw Open VCF Slave CC8=78",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master, muted) syncing Osc A Saw (Free pitch CC 8=78) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 78
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_saw_open_cc8_083",
+      "name": "Hard Sync Saw Open VCF Slave CC8=83",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master, muted) syncing Osc A Saw (Free pitch CC 8=83) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 83
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_saw_open_cc8_088",
+      "name": "Hard Sync Saw Open VCF Slave CC8=88",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master, muted) syncing Osc A Saw (Free pitch CC 8=88) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 88
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_saw_open_cc8_094",
+      "name": "Hard Sync Saw Open VCF Slave CC8=94",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master, muted) syncing Osc A Saw (Free pitch CC 8=94) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 94
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_saw_open_cc8_102",
+      "name": "Hard Sync Saw Open VCF Slave CC8=102",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master, muted) syncing Osc A Saw (Free pitch CC 8=102) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 102
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_saw_open_cc8_110",
+      "name": "Hard Sync Saw Open VCF Slave CC8=110",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master, muted) syncing Osc A Saw (Free pitch CC 8=110) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 110
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_sq50_open_cc8_070",
+      "name": "Hard Sync Sq50 Open VCF Slave CC8=70",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master) syncing Osc A 50% Square (CC 8=70) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 70
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_tri_open_cc8_070",
+      "name": "Hard Sync Tri Open VCF Slave CC8=70",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master) syncing Osc A Triangle (CC 8=70) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 70
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_sq50_open_cc8_078",
+      "name": "Hard Sync Sq50 Open VCF Slave CC8=78",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master) syncing Osc A 50% Square (CC 8=78) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 78
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_tri_open_cc8_078",
+      "name": "Hard Sync Tri Open VCF Slave CC8=78",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master) syncing Osc A Triangle (CC 8=78) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 78
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_sq50_open_cc8_088",
+      "name": "Hard Sync Sq50 Open VCF Slave CC8=88",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master) syncing Osc A 50% Square (CC 8=88) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 88
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_tri_open_cc8_088",
+      "name": "Hard Sync Tri Open VCF Slave CC8=88",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master) syncing Osc A Triangle (CC 8=88) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 88
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_sq50_open_cc8_102",
+      "name": "Hard Sync Sq50 Open VCF Slave CC8=102",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master) syncing Osc A 50% Square (CC 8=102) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 102
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_tri_open_cc8_102",
+      "name": "Hard Sync Tri Open VCF Slave CC8=102",
+      "category": "osc_hard_sync",
+      "description": "Osc B (C3 master) syncing Osc A Triangle (CC 8=102) into open VCF.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 102
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "sync_sweep_vcf_cut70_res000",
+      "name": "Hard Sync Slave Sweep Cut=70 Res=0",
+      "category": "osc_hard_sync",
+      "description": "Continuous slave pitch sweep (CC 8: 64->114) under Hard Sync through 4-pole VCF Cut=70, Res=0.",
+      "duration_s": 2.4,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 70
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.15,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 2.1,
+          "cc": 8,
+          "start": 64,
+          "end": 114,
+          "steps": 50
+        }
+      ]
+    },
+    {
+      "id": "sync_sweep_vcf_cut70_res064",
+      "name": "Hard Sync Slave Sweep Cut=70 Res=64",
+      "category": "osc_hard_sync",
+      "description": "Continuous slave pitch sweep (CC 8: 64->114) under Hard Sync through 4-pole VCF Cut=70, Res=64.",
+      "duration_s": 2.4,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 70
+        },
+        {
+          "cc": 16,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.15,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 2.1,
+          "cc": 8,
+          "start": 64,
+          "end": 114,
+          "steps": 50
+        }
+      ]
+    },
+    {
+      "id": "sync_sweep_vcf_cut70_res100",
+      "name": "Hard Sync Slave Sweep Cut=70 Res=100",
+      "category": "osc_hard_sync",
+      "description": "Continuous slave pitch sweep (CC 8: 64->114) under Hard Sync through 4-pole VCF Cut=70, Res=100.",
+      "duration_s": 2.4,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 0
+        },
+        {
+          "cc": 8,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 70
+        },
+        {
+          "cc": 16,
+          "val": 100
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.15,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 2.1,
+          "cc": 8,
+          "start": 64,
+          "end": 114,
+          "steps": 50
+        }
+      ]
+    },
+    {
+      "id": "noise_open_4s_psd",
+      "name": "4s Open-VCF White Noise High-Res PSD",
+      "category": "noise_and_bleed",
+      "description": "4.0s pure analog white noise through wide-open VCF to fit exact noiseLpK HF rolloff.",
+      "duration_s": 4.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 4.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bleed_vol0_saw_sw_on_c4",
+      "name": "VCA-Open Mixer-Zero VCO Feedthrough Bleed (Saw ON)",
+      "category": "noise_and_bleed",
+      "description": "3.0s VCA-open capture with Osc A/B Vol=0 and Osc A Saw switch ON to measure narrowband feedthrough.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bleed_vol0_all_sw_off_c4",
+      "name": "VCA-Open Silent Voice Hiss Floor (All Osc Switches OFF)",
+      "category": "noise_and_bleed",
+      "description": "3.0s VCA-open capture with all oscillator switches OFF and Noise=0 to measure pure VCF+VCA thermal hiss.",
+      "duration_s": 3.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

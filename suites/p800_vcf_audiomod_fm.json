@@ -1,0 +1,5841 @@
+{
+  "id": "p800_vcf_audiomod_fm",
+  "name": "Pro-800 Audio-Rate Exponential Filter FM (AUDIO MOD) Physics Suite",
+  "profile_id": "p800",
+  "description": "Quasi-static octave scale, C1..C7 CV-input FM bandwidth on self-oscillating V3320, and 1:1 audio-rate Saw->VCF growl.",
+  "cases": [
+    {
+      "id": "cal_saw_c4_ref",
+      "name": "Calibration Saw C4 Reference",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C4 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_scale_lowsq_cut64_pm000",
+      "name": "Poly-Mod -> VCF Quasi-Static Scale CC27=0",
+      "category": "vcf_fm_scale",
+      "description": "Self-oscillating VCF (Cut=64, Res=127) modulated by slow Osc B Square at CC 27=0.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_scale_lowsq_cut64_pm016",
+      "name": "Poly-Mod -> VCF Quasi-Static Scale CC27=16",
+      "category": "vcf_fm_scale",
+      "description": "Self-oscillating VCF (Cut=64, Res=127) modulated by slow Osc B Square at CC 27=16.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_scale_lowsq_cut64_pm032",
+      "name": "Poly-Mod -> VCF Quasi-Static Scale CC27=32",
+      "category": "vcf_fm_scale",
+      "description": "Self-oscillating VCF (Cut=64, Res=127) modulated by slow Osc B Square at CC 27=32.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_scale_lowsq_cut64_pm048",
+      "name": "Poly-Mod -> VCF Quasi-Static Scale CC27=48",
+      "category": "vcf_fm_scale",
+      "description": "Self-oscillating VCF (Cut=64, Res=127) modulated by slow Osc B Square at CC 27=48.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_scale_lowsq_cut64_pm064",
+      "name": "Poly-Mod -> VCF Quasi-Static Scale CC27=64",
+      "category": "vcf_fm_scale",
+      "description": "Self-oscillating VCF (Cut=64, Res=127) modulated by slow Osc B Square at CC 27=64.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_scale_lowsq_cut64_pm080",
+      "name": "Poly-Mod -> VCF Quasi-Static Scale CC27=80",
+      "category": "vcf_fm_scale",
+      "description": "Self-oscillating VCF (Cut=64, Res=127) modulated by slow Osc B Square at CC 27=80.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 80
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_scale_lowsq_cut64_pm093",
+      "name": "Poly-Mod -> VCF Quasi-Static Scale CC27=93",
+      "category": "vcf_fm_scale",
+      "description": "Self-oscillating VCF (Cut=64, Res=127) modulated by slow Osc B Square at CC 27=93.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_scale_lowsq_cut64_pm108",
+      "name": "Poly-Mod -> VCF Quasi-Static Scale CC27=108",
+      "category": "vcf_fm_scale",
+      "description": "Self-oscillating VCF (Cut=64, Res=127) modulated by slow Osc B Square at CC 27=108.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 108
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_scale_lowsq_cut64_pm127",
+      "name": "Poly-Mod -> VCF Quasi-Static Scale CC27=127",
+      "category": "vcf_fm_scale",
+      "description": "Self-oscillating VCF (Cut=64, Res=127) modulated by slow Osc B Square at CC 27=127.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_half_oct_c2_65hz",
+      "name": "Self-Osc VCF FM saw half_oct @ c2_65hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c2_65hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_half_oct_c3_131hz",
+      "name": "Self-Osc VCF FM saw half_oct @ c3_131hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c3_131hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_half_oct_c4_262hz",
+      "name": "Self-Osc VCF FM saw half_oct @ c4_262hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c4_262hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_half_oct_c5_523hz",
+      "name": "Self-Osc VCF FM saw half_oct @ c5_523hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c5_523hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_half_oct_c6_1047hz",
+      "name": "Self-Osc VCF FM saw half_oct @ c6_1047hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c6_1047hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_one_oct_c1_33hz",
+      "name": "Self-Osc VCF FM saw one_oct @ c1_33hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c1_33hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_one_oct_c2_65hz",
+      "name": "Self-Osc VCF FM saw one_oct @ c2_65hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c2_65hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_one_oct_c3_131hz",
+      "name": "Self-Osc VCF FM saw one_oct @ c3_131hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c3_131hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_one_oct_c4_262hz",
+      "name": "Self-Osc VCF FM saw one_oct @ c4_262hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c4_262hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_one_oct_c5_523hz",
+      "name": "Self-Osc VCF FM saw one_oct @ c5_523hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c5_523hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_one_oct_c6_1047hz",
+      "name": "Self-Osc VCF FM saw one_oct @ c6_1047hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c6_1047hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_saw_one_oct_c7_2093hz",
+      "name": "Self-Osc VCF FM saw one_oct @ c7_2093hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B saw at c7_2093hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 96,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_half_oct_c1_33hz",
+      "name": "Self-Osc VCF FM tri half_oct @ c1_33hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c1_33hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_half_oct_c2_65hz",
+      "name": "Self-Osc VCF FM tri half_oct @ c2_65hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c2_65hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_half_oct_c3_131hz",
+      "name": "Self-Osc VCF FM tri half_oct @ c3_131hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c3_131hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_half_oct_c4_262hz",
+      "name": "Self-Osc VCF FM tri half_oct @ c4_262hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c4_262hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_half_oct_c5_523hz",
+      "name": "Self-Osc VCF FM tri half_oct @ c5_523hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c5_523hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_half_oct_c6_1047hz",
+      "name": "Self-Osc VCF FM tri half_oct @ c6_1047hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c6_1047hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_half_oct_c7_2093hz",
+      "name": "Self-Osc VCF FM tri half_oct @ c7_2093hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c7_2093hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 96,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_one_oct_c1_33hz",
+      "name": "Self-Osc VCF FM tri one_oct @ c1_33hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c1_33hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_one_oct_c2_65hz",
+      "name": "Self-Osc VCF FM tri one_oct @ c2_65hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c2_65hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_one_oct_c3_131hz",
+      "name": "Self-Osc VCF FM tri one_oct @ c3_131hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c3_131hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_one_oct_c4_262hz",
+      "name": "Self-Osc VCF FM tri one_oct @ c4_262hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c4_262hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_one_oct_c5_523hz",
+      "name": "Self-Osc VCF FM tri one_oct @ c5_523hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c5_523hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_one_oct_c6_1047hz",
+      "name": "Self-Osc VCF FM tri one_oct @ c6_1047hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c6_1047hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_tri_one_oct_c7_2093hz",
+      "name": "Self-Osc VCF FM tri one_oct @ c7_2093hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B tri at c7_2093hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 96,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_half_oct_c2_65hz",
+      "name": "Self-Osc VCF FM sq50 half_oct @ c2_65hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c2_65hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_half_oct_c3_131hz",
+      "name": "Self-Osc VCF FM sq50 half_oct @ c3_131hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c3_131hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_half_oct_c4_262hz",
+      "name": "Self-Osc VCF FM sq50 half_oct @ c4_262hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c4_262hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_half_oct_c5_523hz",
+      "name": "Self-Osc VCF FM sq50 half_oct @ c5_523hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c5_523hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_half_oct_c6_1047hz",
+      "name": "Self-Osc VCF FM sq50 half_oct @ c6_1047hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c6_1047hz, CC27=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_one_oct_c1_33hz",
+      "name": "Self-Osc VCF FM sq50 one_oct @ c1_33hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c1_33hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_one_oct_c2_65hz",
+      "name": "Self-Osc VCF FM sq50 one_oct @ c2_65hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c2_65hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_one_oct_c3_131hz",
+      "name": "Self-Osc VCF FM sq50 one_oct @ c3_131hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c3_131hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_one_oct_c4_262hz",
+      "name": "Self-Osc VCF FM sq50 one_oct @ c4_262hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c4_262hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_one_oct_c5_523hz",
+      "name": "Self-Osc VCF FM sq50 one_oct @ c5_523hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c5_523hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_one_oct_c6_1047hz",
+      "name": "Self-Osc VCF FM sq50 one_oct @ c6_1047hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c6_1047hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "fm_selfosc_sq50_one_oct_c7_2093hz",
+      "name": "Self-Osc VCF FM sq50 one_oct @ c7_2093hz",
+      "category": "vcf_fm_bandwidth",
+      "description": "Self-oscillating V3320 (Cut=68 ~1.05kHz, Res=127) audio-rate FM by Osc B sq50 at c7_2093hz, CC27=93.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 96,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res000_am000",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=0 am000",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=0) with 1:1 audio-rate Saw VCF FM (CC27=0).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res000_am042",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=0 am042",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=0) with 1:1 audio-rate Saw VCF FM (CC27=32).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res000_am064",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=0 am064",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=0) with 1:1 audio-rate Saw VCF FM (CC27=48).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res000_am096",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=0 am096",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=0) with 1:1 audio-rate Saw VCF FM (CC27=72).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res000_am127",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=0 am127",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=0) with 1:1 audio-rate Saw VCF FM (CC27=93).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res064_am000",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=64 am000",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=64) with 1:1 audio-rate Saw VCF FM (CC27=0).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res064_am042",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=64 am042",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=64) with 1:1 audio-rate Saw VCF FM (CC27=32).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res064_am064",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=64 am064",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=64) with 1:1 audio-rate Saw VCF FM (CC27=48).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res064_am096",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=64 am096",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=64) with 1:1 audio-rate Saw VCF FM (CC27=72).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res064_am127",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=64 am127",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=64) with 1:1 audio-rate Saw VCF FM (CC27=93).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res096_am000",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=96 am000",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=96) with 1:1 audio-rate Saw VCF FM (CC27=0).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res096_am042",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=96 am042",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=96) with 1:1 audio-rate Saw VCF FM (CC27=32).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res096_am064",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=96 am064",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=96) with 1:1 audio-rate Saw VCF FM (CC27=48).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res096_am096",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=96 am096",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=96) with 1:1 audio-rate Saw VCF FM (CC27=72).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res096_am127",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=96 am127",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=96) with 1:1 audio-rate Saw VCF FM (CC27=93).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res118_am000",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=118 am000",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=118) with 1:1 audio-rate Saw VCF FM (CC27=0).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res118_am042",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=118 am042",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=118) with 1:1 audio-rate Saw VCF FM (CC27=32).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 32
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res118_am064",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=118 am064",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=118) with 1:1 audio-rate Saw VCF FM (CC27=48).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res118_am096",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=118 am096",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=118) with 1:1 audio-rate Saw VCF FM (CC27=72).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "audiomod_1to1_saw_c3_cut64_res118_am127",
+      "name": "1:1 Audio-Mod Saw C3 Cut=64 Res=118 am127",
+      "category": "vcf_audiomod_1to1",
+      "description": "Osc A Saw C3 through 4-pole VCF (Cut=64, Res=118) with 1:1 audio-rate Saw VCF FM (CC27=93).",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.02,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

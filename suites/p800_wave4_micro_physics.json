@@ -1,0 +1,2658 @@
+{
+  "id": "p800_wave4_micro_physics",
+  "name": "Pro-800 Wave 4 Micro-Physics & 8-Card 8D Voice Tomography Suite",
+  "profile_id": "p800",
+  "description": "Simultaneous V3340 multi-waveform mixing, extreme narrow PWM pinch-off, ascending/descending glide law, bipolar VCF env & closed-VCA isolation, and 16-note 8-card physical tomography.",
+  "cases": [
+    {
+      "id": "cal_saw_c4_w4",
+      "name": "Calibration Open Saw C4",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C4 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.05,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_tri_c2",
+      "name": "Simultaneous Osc A saw_tri @ C2",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_tri) at C2 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 0
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_tri_c3",
+      "name": "Simultaneous Osc A saw_tri @ C3",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_tri) at C3 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 0
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_tri_c4",
+      "name": "Simultaneous Osc A saw_tri @ C4",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_tri) at C4 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 0
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_tri_c5",
+      "name": "Simultaneous Osc A saw_tri @ C5",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_tri) at C5 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 0
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_sq50_c2",
+      "name": "Simultaneous Osc A saw_sq50 @ C2",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_sq50) at C2 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_sq50_c3",
+      "name": "Simultaneous Osc A saw_sq50 @ C3",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_sq50) at C3 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_sq50_c4",
+      "name": "Simultaneous Osc A saw_sq50 @ C4",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_sq50) at C4 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_sq50_c5",
+      "name": "Simultaneous Osc A saw_sq50 @ C5",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_sq50) at C5 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_tri_sq50_c2",
+      "name": "Simultaneous Osc A tri_sq50 @ C2",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (tri_sq50) at C2 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_tri_sq50_c3",
+      "name": "Simultaneous Osc A tri_sq50 @ C3",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (tri_sq50) at C3 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_tri_sq50_c4",
+      "name": "Simultaneous Osc A tri_sq50 @ C4",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (tri_sq50) at C4 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_tri_sq50_c5",
+      "name": "Simultaneous Osc A tri_sq50 @ C5",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (tri_sq50) at C5 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_tri_sq50_c2",
+      "name": "Simultaneous Osc A saw_tri_sq50 @ C2",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_tri_sq50) at C2 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_tri_sq50_c3",
+      "name": "Simultaneous Osc A saw_tri_sq50 @ C3",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_tri_sq50) at C3 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_tri_sq50_c4",
+      "name": "Simultaneous Osc A saw_tri_sq50 @ C4",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_tri_sq50) at C4 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_multiwave_saw_tri_sq50_c5",
+      "name": "Simultaneous Osc A saw_tri_sq50 @ C5",
+      "category": "vco_multiwave_summing",
+      "description": "Osc A simultaneous switches (saw_tri_sq50) at C5 into open VCF to measure V3340 internal mixer loading.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_pw_extreme_c3_cc10_000",
+      "name": "Extreme Narrow Pulse C3 CC10=0",
+      "category": "vco_pw_pinchoff",
+      "description": "Osc A Pulse at extreme comparator edge CC10=0 (C3, open VCF).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_pw_extreme_c3_cc10_001",
+      "name": "Extreme Narrow Pulse C3 CC10=1",
+      "category": "vco_pw_pinchoff",
+      "description": "Osc A Pulse at extreme comparator edge CC10=1 (C3, open VCF).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 1
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_pw_extreme_c3_cc10_002",
+      "name": "Extreme Narrow Pulse C3 CC10=2",
+      "category": "vco_pw_pinchoff",
+      "description": "Osc A Pulse at extreme comparator edge CC10=2 (C3, open VCF).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 2
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_pw_extreme_c3_cc10_003",
+      "name": "Extreme Narrow Pulse C3 CC10=3",
+      "category": "vco_pw_pinchoff",
+      "description": "Osc A Pulse at extreme comparator edge CC10=3 (C3, open VCF).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 3
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_pw_extreme_c3_cc10_005",
+      "name": "Extreme Narrow Pulse C3 CC10=5",
+      "category": "vco_pw_pinchoff",
+      "description": "Osc A Pulse at extreme comparator edge CC10=5 (C3, open VCF).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 5
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_pw_extreme_c3_cc10_122",
+      "name": "Extreme Narrow Pulse C3 CC10=122",
+      "category": "vco_pw_pinchoff",
+      "description": "Osc A Pulse at extreme comparator edge CC10=122 (C3, open VCF).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 122
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_pw_extreme_c3_cc10_124",
+      "name": "Extreme Narrow Pulse C3 CC10=124",
+      "category": "vco_pw_pinchoff",
+      "description": "Osc A Pulse at extreme comparator edge CC10=124 (C3, open VCF).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 124
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_pw_extreme_c3_cc10_125",
+      "name": "Extreme Narrow Pulse C3 CC10=125",
+      "category": "vco_pw_pinchoff",
+      "description": "Osc A Pulse at extreme comparator edge CC10=125 (C3, open VCF).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 125
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_pw_extreme_c3_cc10_126",
+      "name": "Extreme Narrow Pulse C3 CC10=126",
+      "category": "vco_pw_pinchoff",
+      "description": "Osc A Pulse at extreme comparator edge CC10=126 (C3, open VCF).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 126
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_pw_extreme_c3_cc10_127",
+      "name": "Extreme Narrow Pulse C3 CC10=127",
+      "category": "vco_pw_pinchoff",
+      "description": "Osc A Pulse at extreme comparator edge CC10=127 (C3, open VCF).",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.85,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_glide_up_c2_c5_cc30_024",
+      "name": "Legato Glide up_c2_c5 CC30=24",
+      "category": "glide_trajectory_law",
+      "description": "1-voice Unison legato 3-octave glide (up_c2_c5) at Glide CC30=24 on Triangle.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 24
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.15,
+          "note": 72,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w4_glide_down_c5_c2_cc30_024",
+      "name": "Legato Glide down_c5_c2 CC30=24",
+      "category": "glide_trajectory_law",
+      "description": "1-voice Unison legato 3-octave glide (down_c5_c2) at Glide CC30=24 on Triangle.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 24
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.15,
+          "note": 36,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w4_glide_up_c2_c5_cc30_048",
+      "name": "Legato Glide up_c2_c5 CC30=48",
+      "category": "glide_trajectory_law",
+      "description": "1-voice Unison legato 3-octave glide (up_c2_c5) at Glide CC30=48 on Triangle.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 48
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.15,
+          "note": 72,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w4_glide_down_c5_c2_cc30_048",
+      "name": "Legato Glide down_c5_c2 CC30=48",
+      "category": "glide_trajectory_law",
+      "description": "1-voice Unison legato 3-octave glide (down_c5_c2) at Glide CC30=48 on Triangle.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 48
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.15,
+          "note": 36,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w4_glide_up_c2_c5_cc30_072",
+      "name": "Legato Glide up_c2_c5 CC30=72",
+      "category": "glide_trajectory_law",
+      "description": "1-voice Unison legato 3-octave glide (up_c2_c5) at Glide CC30=72 on Triangle.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 72
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.15,
+          "note": 72,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w4_glide_down_c5_c2_cc30_072",
+      "name": "Legato Glide down_c5_c2 CC30=72",
+      "category": "glide_trajectory_law",
+      "description": "1-voice Unison legato 3-octave glide (down_c5_c2) at Glide CC30=72 on Triangle.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 30,
+          "val": 72
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.45,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 0.5,
+          "note": 72,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.15,
+          "note": 36,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w4_vcf_bipolar_env_neg_deep_cc17_008",
+      "name": "Bipolar VCF Env neg_deep (CC17=8)",
+      "category": "bipolar_env_and_leakage",
+      "description": "Saw C3 with Cut=76, Res=72, VCF Attack=36, Decay=52, Sus=0, Bipolar Env Amt CC17=8.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 72
+        },
+        {
+          "cc": 17,
+          "val": 8
+        },
+        {
+          "cc": 21,
+          "val": 36
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_vcf_bipolar_env_neg_mid_cc17_032",
+      "name": "Bipolar VCF Env neg_mid (CC17=32)",
+      "category": "bipolar_env_and_leakage",
+      "description": "Saw C3 with Cut=76, Res=72, VCF Attack=36, Decay=52, Sus=0, Bipolar Env Amt CC17=32.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 72
+        },
+        {
+          "cc": 17,
+          "val": 32
+        },
+        {
+          "cc": 21,
+          "val": 36
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_vcf_bipolar_env_pos_mid_cc17_096",
+      "name": "Bipolar VCF Env pos_mid (CC17=96)",
+      "category": "bipolar_env_and_leakage",
+      "description": "Saw C3 with Cut=76, Res=72, VCF Attack=36, Decay=52, Sus=0, Bipolar Env Amt CC17=96.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 72
+        },
+        {
+          "cc": 17,
+          "val": 96
+        },
+        {
+          "cc": 21,
+          "val": 36
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_vcf_bipolar_env_pos_deep_cc17_120",
+      "name": "Bipolar VCF Env pos_deep (CC17=120)",
+      "category": "bipolar_env_and_leakage",
+      "description": "Saw C3 with Cut=76, Res=72, VCF Attack=36, Decay=52, Sus=0, Bipolar Env Amt CC17=120.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 72
+        },
+        {
+          "cc": 17,
+          "val": 120
+        },
+        {
+          "cc": 21,
+          "val": 36
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_vca_closed_selfosc_isolation",
+      "name": "VCA-Closed Self-Oscillation Isolation Floor",
+      "category": "bipolar_env_and_leakage",
+      "description": "Short 0.25s self-oscillating note followed by 2.0s gate-off silence (Res=127, Cut=68) to measure closed-VCA whistle bleed.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.25,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_tomo8_osca_saw_c4",
+      "name": "8-Card Tomography (16x Round-Robin): osca_saw_c4",
+      "category": "voice_card_tomography_8v",
+      "description": "16-note round-robin staccato train (2 passes across all 8 physical voice cards) measuring osca_saw_c4.",
+      "duration_s": 5.74,
+      "setup_ccs": [],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_tomo8_oscb_saw_c4",
+      "name": "8-Card Tomography (16x Round-Robin): oscb_saw_c4",
+      "category": "voice_card_tomography_8v",
+      "description": "16-note round-robin staccato train (2 passes across all 8 physical voice cards) measuring oscb_saw_c4.",
+      "duration_s": 5.74,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_tomo8_osca_tri_c4",
+      "name": "8-Card Tomography (16x Round-Robin): osca_tri_c4",
+      "category": "voice_card_tomography_8v",
+      "description": "16-note round-robin staccato train (2 passes across all 8 physical voice cards) measuring osca_tri_c4.",
+      "duration_s": 5.74,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_tomo8_osca_sq50_c4",
+      "name": "8-Card Tomography (16x Round-Robin): osca_sq50_c4",
+      "category": "voice_card_tomography_8v",
+      "description": "16-note round-robin staccato train (2 passes across all 8 physical voice cards) measuring osca_sq50_c4.",
+      "duration_s": 5.74,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_tomo8_vcf_selfosc_cut64_res127",
+      "name": "8-Card Tomography (16x Round-Robin): vcf_selfosc_cut64_res127",
+      "category": "voice_card_tomography_8v",
+      "description": "16-note round-robin staccato train (2 passes across all 8 physical voice cards) measuring vcf_selfosc_cut64_res127.",
+      "duration_s": 5.74,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_tomo8_vcf_hopf_edge_cut64_res100",
+      "name": "8-Card Tomography (16x Round-Robin): vcf_hopf_edge_cut64_res100",
+      "category": "voice_card_tomography_8v",
+      "description": "16-note round-robin staccato train (2 passes across all 8 physical voice cards) measuring vcf_hopf_edge_cut64_res100.",
+      "duration_s": 5.74,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 100
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_tomo8_vcf_pluck_decay_c3",
+      "name": "8-Card Tomography (16x Round-Robin): vcf_pluck_decay_c3",
+      "category": "voice_card_tomography_8v",
+      "description": "16-note round-robin staccato train (2 passes across all 8 physical voice cards) measuring vcf_pluck_decay_c3.",
+      "duration_s": 5.74,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 20,
+          "val": 28
+        },
+        {
+          "cc": 19,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w4_tomo8_vca_decay_tri_c4",
+      "name": "8-Card Tomography (16x Round-Robin): vca_decay_tri_c4",
+      "category": "voice_card_tomography_8v",
+      "description": "16-note round-robin staccato train (2 passes across all 8 physical voice cards) measuring vca_decay_tri_c4.",
+      "duration_s": 5.74,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 24,
+          "val": 30
+        },
+        {
+          "cc": 23,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.39,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.73,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.07,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.41,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.75,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.09,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.43,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 2.77,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.11,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.45,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 3.79,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.13,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.47,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 4.81,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 5.15,
+          "dur": 0.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

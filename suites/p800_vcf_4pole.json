@@ -1,6 +1,6 @@
 {
   "id": "p800_vcf_4pole",
-  "name": "Pro-800 V3320 4-Pole Curtis Ladder Physics Suite",
+  "name": "Pro-800 V3320 4-Pole PA397/V3320 Ladder Physics Suite",
   "profile_id": "p800",
   "description": "White-noise transfer PSDs, self-oscillation threshold & OTA harmonics, passband bass droop, and nonlinear drive.",
   "cases": [

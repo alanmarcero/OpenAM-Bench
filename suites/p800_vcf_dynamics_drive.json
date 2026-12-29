@@ -1,0 +1,5511 @@
+{
+  "id": "p800_vcf_dynamics_drive",
+  "name": "Pro-800 Dynamic VCF Bloom, Filter Plucks/Zaps & 2-Osc IMD Drive Suite",
+  "profile_id": "p800",
+  "description": "Self-oscillation startup bloom latency, snappy filter-envelope plucks & 808 zaps, and 2-oscillator IMD/resonance ducking.",
+  "cases": [
+    {
+      "id": "cal_saw_c3_open",
+      "name": "Calibration Saw C3 Open",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C3 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut48_res100",
+      "name": "Self-Osc Thermal Bloom Cut=48 Res=100",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=48, Res=100 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 100
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut48_res104",
+      "name": "Self-Osc Thermal Bloom Cut=48 Res=104",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=48, Res=104 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut48_res108",
+      "name": "Self-Osc Thermal Bloom Cut=48 Res=108",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=48, Res=108 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut48_res112",
+      "name": "Self-Osc Thermal Bloom Cut=48 Res=112",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=48, Res=112 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 112
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut48_res116",
+      "name": "Self-Osc Thermal Bloom Cut=48 Res=116",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=48, Res=116 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut48_res120",
+      "name": "Self-Osc Thermal Bloom Cut=48 Res=120",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=48, Res=120 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut48_res127",
+      "name": "Self-Osc Thermal Bloom Cut=48 Res=127",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=48, Res=127 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut64_res100",
+      "name": "Self-Osc Thermal Bloom Cut=64 Res=100",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=64, Res=100 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 100
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut64_res104",
+      "name": "Self-Osc Thermal Bloom Cut=64 Res=104",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=64, Res=104 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut64_res108",
+      "name": "Self-Osc Thermal Bloom Cut=64 Res=108",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=64, Res=108 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut64_res112",
+      "name": "Self-Osc Thermal Bloom Cut=64 Res=112",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=64, Res=112 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 112
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut64_res116",
+      "name": "Self-Osc Thermal Bloom Cut=64 Res=116",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=64, Res=116 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut64_res120",
+      "name": "Self-Osc Thermal Bloom Cut=64 Res=120",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=64, Res=120 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut64_res127",
+      "name": "Self-Osc Thermal Bloom Cut=64 Res=127",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=64, Res=127 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut80_res100",
+      "name": "Self-Osc Thermal Bloom Cut=80 Res=100",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=80, Res=100 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 100
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut80_res104",
+      "name": "Self-Osc Thermal Bloom Cut=80 Res=104",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=80, Res=104 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut80_res108",
+      "name": "Self-Osc Thermal Bloom Cut=80 Res=108",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=80, Res=108 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut80_res112",
+      "name": "Self-Osc Thermal Bloom Cut=80 Res=112",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=80, Res=112 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 112
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut80_res116",
+      "name": "Self-Osc Thermal Bloom Cut=80 Res=116",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=80, Res=116 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut80_res120",
+      "name": "Self-Osc Thermal Bloom Cut=80 Res=120",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=80, Res=120 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut80_res127",
+      "name": "Self-Osc Thermal Bloom Cut=80 Res=127",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=80, Res=127 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut96_res100",
+      "name": "Self-Osc Thermal Bloom Cut=96 Res=100",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=96, Res=100 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 100
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut96_res104",
+      "name": "Self-Osc Thermal Bloom Cut=96 Res=104",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=96, Res=104 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 104
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut96_res108",
+      "name": "Self-Osc Thermal Bloom Cut=96 Res=108",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=96, Res=108 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut96_res112",
+      "name": "Self-Osc Thermal Bloom Cut=96 Res=112",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=96, Res=112 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 112
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut96_res116",
+      "name": "Self-Osc Thermal Bloom Cut=96 Res=116",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=96, Res=116 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 116
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut96_res120",
+      "name": "Self-Osc Thermal Bloom Cut=96 Res=120",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=96, Res=120 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "bloom_cut96_res127",
+      "name": "Self-Osc Thermal Bloom Cut=96 Res=127",
+      "category": "vcf_thermal_bloom",
+      "description": "Zero-input self-oscillation onset latency from silence at Cut=96, Res=127 (2x staccato strikes).",
+      "duration_s": 1.55,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.58,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res000_dec14",
+      "name": "VCF Pluck Saw C2 Res=0 Dec=14",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=14, Sus=0, Res=0) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 14
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res000_dec30",
+      "name": "VCF Pluck Saw C2 Res=0 Dec=30",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=30, Sus=0, Res=0) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 30
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res000_dec52",
+      "name": "VCF Pluck Saw C2 Res=0 Dec=52",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=52, Sus=0, Res=0) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res064_dec14",
+      "name": "VCF Pluck Saw C2 Res=64 Dec=14",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=14, Sus=0, Res=64) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 14
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res064_dec30",
+      "name": "VCF Pluck Saw C2 Res=64 Dec=30",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=30, Sus=0, Res=64) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 30
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res064_dec52",
+      "name": "VCF Pluck Saw C2 Res=64 Dec=52",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=52, Sus=0, Res=64) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res096_dec14",
+      "name": "VCF Pluck Saw C2 Res=96 Dec=14",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=14, Sus=0, Res=96) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 14
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res096_dec30",
+      "name": "VCF Pluck Saw C2 Res=96 Dec=30",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=30, Sus=0, Res=96) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 30
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res096_dec52",
+      "name": "VCF Pluck Saw C2 Res=96 Dec=52",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=52, Sus=0, Res=96) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 96
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res114_dec14",
+      "name": "VCF Pluck Saw C2 Res=114 Dec=14",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=14, Sus=0, Res=114) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 14
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res114_dec30",
+      "name": "VCF Pluck Saw C2 Res=114 Dec=30",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=30, Sus=0, Res=114) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 30
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res114_dec52",
+      "name": "VCF Pluck Saw C2 Res=114 Dec=52",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=52, Sus=0, Res=114) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 114
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res127_dec14",
+      "name": "VCF Pluck Saw C2 Res=127 Dec=14",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=14, Sus=0, Res=127) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 14
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res127_dec30",
+      "name": "VCF Pluck Saw C2 Res=127 Dec=30",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=30, Sus=0, Res=127) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 30
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "pluck_saw_c2_res127_dec52",
+      "name": "VCF Pluck Saw C2 Res=127 Dec=52",
+      "category": "vcf_env_pluck",
+      "description": "0ms-attack VCF pluck (Cut=28, EnvAmt=112, Dec=52, Sus=0, Res=127) on C2 Saw.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 17,
+          "val": 112
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 52
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 20
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_kick_zeroin_res112_dec12",
+      "name": "Zero-Input PA397/V3320 Filter Kick/Zap Res=112 Dec=12",
+      "category": "vcf_zap_kick",
+      "description": "Oscillators OFF 4-pole self-oscillating percussion kick/zap (Cut=20, EnvAmt=116, Dec=12, Res=112).",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 20
+        },
+        {
+          "cc": 16,
+          "val": 112
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 12
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_kick_zeroin_res112_dec24",
+      "name": "Zero-Input PA397/V3320 Filter Kick/Zap Res=112 Dec=24",
+      "category": "vcf_zap_kick",
+      "description": "Oscillators OFF 4-pole self-oscillating percussion kick/zap (Cut=20, EnvAmt=116, Dec=24, Res=112).",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 20
+        },
+        {
+          "cc": 16,
+          "val": 112
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 24
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_kick_zeroin_res112_dec40",
+      "name": "Zero-Input PA397/V3320 Filter Kick/Zap Res=112 Dec=40",
+      "category": "vcf_zap_kick",
+      "description": "Oscillators OFF 4-pole self-oscillating percussion kick/zap (Cut=20, EnvAmt=116, Dec=40, Res=112).",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 20
+        },
+        {
+          "cc": 16,
+          "val": 112
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_kick_zeroin_res118_dec12",
+      "name": "Zero-Input PA397/V3320 Filter Kick/Zap Res=118 Dec=12",
+      "category": "vcf_zap_kick",
+      "description": "Oscillators OFF 4-pole self-oscillating percussion kick/zap (Cut=20, EnvAmt=116, Dec=12, Res=118).",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 20
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 12
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_kick_zeroin_res118_dec24",
+      "name": "Zero-Input PA397/V3320 Filter Kick/Zap Res=118 Dec=24",
+      "category": "vcf_zap_kick",
+      "description": "Oscillators OFF 4-pole self-oscillating percussion kick/zap (Cut=20, EnvAmt=116, Dec=24, Res=118).",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 20
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 24
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_kick_zeroin_res118_dec40",
+      "name": "Zero-Input PA397/V3320 Filter Kick/Zap Res=118 Dec=40",
+      "category": "vcf_zap_kick",
+      "description": "Oscillators OFF 4-pole self-oscillating percussion kick/zap (Cut=20, EnvAmt=116, Dec=40, Res=118).",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 20
+        },
+        {
+          "cc": 16,
+          "val": 118
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_kick_zeroin_res127_dec12",
+      "name": "Zero-Input PA397/V3320 Filter Kick/Zap Res=127 Dec=12",
+      "category": "vcf_zap_kick",
+      "description": "Oscillators OFF 4-pole self-oscillating percussion kick/zap (Cut=20, EnvAmt=116, Dec=12, Res=127).",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 20
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 12
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_kick_zeroin_res127_dec24",
+      "name": "Zero-Input PA397/V3320 Filter Kick/Zap Res=127 Dec=24",
+      "category": "vcf_zap_kick",
+      "description": "Oscillators OFF 4-pole self-oscillating percussion kick/zap (Cut=20, EnvAmt=116, Dec=24, Res=127).",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 20
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 24
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_kick_zeroin_res127_dec40",
+      "name": "Zero-Input PA397/V3320 Filter Kick/Zap Res=127 Dec=40",
+      "category": "vcf_zap_kick",
+      "description": "Oscillators OFF 4-pole self-oscillating percussion kick/zap (Cut=20, EnvAmt=116, Dec=40, Res=127).",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 20
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 17,
+          "val": 116
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_open_vca_fifth_vol024",
+      "name": "Open-VCF VCA IMD Fifth Vol=24",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) both at Vol=24 through wide-open VCF to isolate VCA/mixer IMD.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 24
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 24
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res000_vol024",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=0 Vol=24",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=24 into 4-pole VCF (Cut=66 ~960Hz, Res=0) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 24
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 24
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res072_vol024",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=72 Vol=24",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=24 into 4-pole VCF (Cut=66 ~960Hz, Res=72) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 24
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 24
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res108_vol024",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=108 Vol=24",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=24 into 4-pole VCF (Cut=66 ~960Hz, Res=108) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 24
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 24
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_open_vca_fifth_vol048",
+      "name": "Open-VCF VCA IMD Fifth Vol=48",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) both at Vol=48 through wide-open VCF to isolate VCA/mixer IMD.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 48
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 48
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res000_vol048",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=0 Vol=48",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=48 into 4-pole VCF (Cut=66 ~960Hz, Res=0) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 48
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 48
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res072_vol048",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=72 Vol=48",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=48 into 4-pole VCF (Cut=66 ~960Hz, Res=72) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 48
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 48
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res108_vol048",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=108 Vol=48",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=48 into 4-pole VCF (Cut=66 ~960Hz, Res=108) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 48
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 48
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_open_vca_fifth_vol072",
+      "name": "Open-VCF VCA IMD Fifth Vol=72",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) both at Vol=72 through wide-open VCF to isolate VCA/mixer IMD.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 72
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 72
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res000_vol072",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=0 Vol=72",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=72 into 4-pole VCF (Cut=66 ~960Hz, Res=0) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 72
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 72
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res072_vol072",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=72 Vol=72",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=72 into 4-pole VCF (Cut=66 ~960Hz, Res=72) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 72
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 72
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res108_vol072",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=108 Vol=72",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=72 into 4-pole VCF (Cut=66 ~960Hz, Res=108) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 72
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 72
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_open_vca_fifth_vol096",
+      "name": "Open-VCF VCA IMD Fifth Vol=96",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) both at Vol=96 through wide-open VCF to isolate VCA/mixer IMD.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 96
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res000_vol096",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=0 Vol=96",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=96 into 4-pole VCF (Cut=66 ~960Hz, Res=0) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 96
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res072_vol096",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=72 Vol=96",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=96 into 4-pole VCF (Cut=66 ~960Hz, Res=72) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 96
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res108_vol096",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=108 Vol=96",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=96 into 4-pole VCF (Cut=66 ~960Hz, Res=108) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 96
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_open_vca_fifth_vol112",
+      "name": "Open-VCF VCA IMD Fifth Vol=112",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) both at Vol=112 through wide-open VCF to isolate VCA/mixer IMD.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 112
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res000_vol112",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=0 Vol=112",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=112 into 4-pole VCF (Cut=66 ~960Hz, Res=0) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 112
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res072_vol112",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=72 Vol=112",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=112 into 4-pole VCF (Cut=66 ~960Hz, Res=72) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 112
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res108_vol112",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=108 Vol=112",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=112 into 4-pole VCF (Cut=66 ~960Hz, Res=108) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 112
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_open_vca_fifth_vol127",
+      "name": "Open-VCF VCA IMD Fifth Vol=127",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) both at Vol=127 through wide-open VCF to isolate VCA/mixer IMD.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res000_vol127",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=0 Vol=127",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=127 into 4-pole VCF (Cut=66 ~960Hz, Res=0) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res072_vol127",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=72 Vol=127",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=127 into 4-pole VCF (Cut=66 ~960Hz, Res=72) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "imd_vcf_cut66_res108_vol127",
+      "name": "4-Pole VCF IMD & Ducking Cut=66 Res=108 Vol=127",
+      "category": "imd_vca_vcf",
+      "description": "Osc A (C3) + Osc B (~G3) at Vol=127 into 4-pole VCF (Cut=66 ~960Hz, Res=108) for satOta/otaGain IMD & Q ducking.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 0
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 66
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 108
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.12,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

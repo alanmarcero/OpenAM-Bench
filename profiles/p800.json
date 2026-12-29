@@ -1,6 +1,6 @@
 {
   "id": "p800",
-  "name": "Pro-800 vs OpenAM-R2 (Curtis 8-Voice Physics)",
+  "name": "Pro-800 vs OpenAM-R2 (PA397/V3320 8-Voice Physics)",
   "vst3_path": "C:\\Users\\Alan\\Development\\OpenAM-R2\\build\\OpenAMR2_artefacts\\Release\\VST3\\OpenAM-R2.vst3",
   "midi_channel": 1,
   "cc_mode": "vst_param",

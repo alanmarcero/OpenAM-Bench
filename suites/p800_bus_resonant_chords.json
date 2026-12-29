@@ -1,0 +1,2754 @@
+{
+  "id": "p800_bus_resonant_chords",
+  "name": "Pro-800 Multi-Voice Square, Dual-Osc & Resonant 4-Pole Chord Summing Suite",
+  "profile_id": "p800",
+  "description": "1..8-voice chord summing headroom across Square, Saw+Square, and resonant 4-pole PA397/V3320 VCF settings.",
+  "cases": [
+    {
+      "id": "cal_1v_saw_c3_bus",
+      "name": "Calibration 1v Saw C3",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C3 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.15,
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.95,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "chord_1v_open_sq50_v96",
+      "name": "Bus Headroom 1v open_sq50_v96",
+      "category": "bus_resonant_chords",
+      "description": "1v chord under open_sq50_v96 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_2v_open_sq50_v96",
+      "name": "Bus Headroom 2v open_sq50_v96",
+      "category": "bus_resonant_chords",
+      "description": "2v chord under open_sq50_v96 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_4v_open_sq50_v96",
+      "name": "Bus Headroom 4v open_sq50_v96",
+      "category": "bus_resonant_chords",
+      "description": "4v chord under open_sq50_v96 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_6v_open_sq50_v96",
+      "name": "Bus Headroom 6v open_sq50_v96",
+      "category": "bus_resonant_chords",
+      "description": "6v chord under open_sq50_v96 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_8v_open_sq50_v96",
+      "name": "Bus Headroom 8v open_sq50_v96",
+      "category": "bus_resonant_chords",
+      "description": "8v chord under open_sq50_v96 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_1v_open_sq50_v127",
+      "name": "Bus Headroom 1v open_sq50_v127",
+      "category": "bus_resonant_chords",
+      "description": "1v chord under open_sq50_v127 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_2v_open_sq50_v127",
+      "name": "Bus Headroom 2v open_sq50_v127",
+      "category": "bus_resonant_chords",
+      "description": "2v chord under open_sq50_v127 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_4v_open_sq50_v127",
+      "name": "Bus Headroom 4v open_sq50_v127",
+      "category": "bus_resonant_chords",
+      "description": "4v chord under open_sq50_v127 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_6v_open_sq50_v127",
+      "name": "Bus Headroom 6v open_sq50_v127",
+      "category": "bus_resonant_chords",
+      "description": "6v chord under open_sq50_v127 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_8v_open_sq50_v127",
+      "name": "Bus Headroom 8v open_sq50_v127",
+      "category": "bus_resonant_chords",
+      "description": "8v chord under open_sq50_v127 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 9,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_1v_open_saw_sq_v112",
+      "name": "Bus Headroom 1v open_saw_sq_v112",
+      "category": "bus_resonant_chords",
+      "description": "1v chord under open_saw_sq_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 112
+        },
+        {
+          "cc": 14,
+          "val": 65
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_2v_open_saw_sq_v112",
+      "name": "Bus Headroom 2v open_saw_sq_v112",
+      "category": "bus_resonant_chords",
+      "description": "2v chord under open_saw_sq_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 112
+        },
+        {
+          "cc": 14,
+          "val": 65
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_4v_open_saw_sq_v112",
+      "name": "Bus Headroom 4v open_saw_sq_v112",
+      "category": "bus_resonant_chords",
+      "description": "4v chord under open_saw_sq_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 112
+        },
+        {
+          "cc": 14,
+          "val": 65
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_6v_open_saw_sq_v112",
+      "name": "Bus Headroom 6v open_saw_sq_v112",
+      "category": "bus_resonant_chords",
+      "description": "6v chord under open_saw_sq_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 112
+        },
+        {
+          "cc": 14,
+          "val": 65
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_8v_open_saw_sq_v112",
+      "name": "Bus Headroom 8v open_saw_sq_v112",
+      "category": "bus_resonant_chords",
+      "description": "8v chord under open_saw_sq_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 112
+        },
+        {
+          "cc": 14,
+          "val": 65
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_1v_vcf_cut68_res072_v112",
+      "name": "Bus Headroom 1v vcf_cut68_res072_v112",
+      "category": "bus_resonant_chords",
+      "description": "1v chord under vcf_cut68_res072_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_2v_vcf_cut68_res072_v112",
+      "name": "Bus Headroom 2v vcf_cut68_res072_v112",
+      "category": "bus_resonant_chords",
+      "description": "2v chord under vcf_cut68_res072_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_4v_vcf_cut68_res072_v112",
+      "name": "Bus Headroom 4v vcf_cut68_res072_v112",
+      "category": "bus_resonant_chords",
+      "description": "4v chord under vcf_cut68_res072_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_6v_vcf_cut68_res072_v112",
+      "name": "Bus Headroom 6v vcf_cut68_res072_v112",
+      "category": "bus_resonant_chords",
+      "description": "6v chord under vcf_cut68_res072_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_8v_vcf_cut68_res072_v112",
+      "name": "Bus Headroom 8v vcf_cut68_res072_v112",
+      "category": "bus_resonant_chords",
+      "description": "8v chord under vcf_cut68_res072_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_1v_vcf_cut68_res096_v112",
+      "name": "Bus Headroom 1v vcf_cut68_res096_v112",
+      "category": "bus_resonant_chords",
+      "description": "1v chord under vcf_cut68_res096_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_2v_vcf_cut68_res096_v112",
+      "name": "Bus Headroom 2v vcf_cut68_res096_v112",
+      "category": "bus_resonant_chords",
+      "description": "2v chord under vcf_cut68_res096_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_4v_vcf_cut68_res096_v112",
+      "name": "Bus Headroom 4v vcf_cut68_res096_v112",
+      "category": "bus_resonant_chords",
+      "description": "4v chord under vcf_cut68_res096_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_6v_vcf_cut68_res096_v112",
+      "name": "Bus Headroom 6v vcf_cut68_res096_v112",
+      "category": "bus_resonant_chords",
+      "description": "6v chord under vcf_cut68_res096_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_8v_vcf_cut68_res096_v112",
+      "name": "Bus Headroom 8v vcf_cut68_res096_v112",
+      "category": "bus_resonant_chords",
+      "description": "8v chord under vcf_cut68_res096_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_1v_vcf_cut68_res116_v112",
+      "name": "Bus Headroom 1v vcf_cut68_res116_v112",
+      "category": "bus_resonant_chords",
+      "description": "1v chord under vcf_cut68_res116_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_2v_vcf_cut68_res116_v112",
+      "name": "Bus Headroom 2v vcf_cut68_res116_v112",
+      "category": "bus_resonant_chords",
+      "description": "2v chord under vcf_cut68_res116_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_4v_vcf_cut68_res116_v112",
+      "name": "Bus Headroom 4v vcf_cut68_res116_v112",
+      "category": "bus_resonant_chords",
+      "description": "4v chord under vcf_cut68_res116_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_6v_vcf_cut68_res116_v112",
+      "name": "Bus Headroom 6v vcf_cut68_res116_v112",
+      "category": "bus_resonant_chords",
+      "description": "6v chord under vcf_cut68_res116_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_8v_vcf_cut68_res116_v112",
+      "name": "Bus Headroom 8v vcf_cut68_res116_v112",
+      "category": "bus_resonant_chords",
+      "description": "8v chord under vcf_cut68_res116_v112 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 112
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 116
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_1v_vcf_cut68_res096_2saw_v127",
+      "name": "Bus Headroom 1v vcf_cut68_res096_2saw_v127",
+      "category": "bus_resonant_chords",
+      "description": "1v chord under vcf_cut68_res096_2saw_v127 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_2v_vcf_cut68_res096_2saw_v127",
+      "name": "Bus Headroom 2v vcf_cut68_res096_2saw_v127",
+      "category": "bus_resonant_chords",
+      "description": "2v chord under vcf_cut68_res096_2saw_v127 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_4v_vcf_cut68_res096_2saw_v127",
+      "name": "Bus Headroom 4v vcf_cut68_res096_2saw_v127",
+      "category": "bus_resonant_chords",
+      "description": "4v chord under vcf_cut68_res096_2saw_v127 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_6v_vcf_cut68_res096_2saw_v127",
+      "name": "Bus Headroom 6v vcf_cut68_res096_2saw_v127",
+      "category": "bus_resonant_chords",
+      "description": "6v chord under vcf_cut68_res096_2saw_v127 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "chord_8v_vcf_cut68_res096_2saw_v127",
+      "name": "Bus Headroom 8v vcf_cut68_res096_2saw_v127",
+      "category": "bus_resonant_chords",
+      "description": "8v chord under vcf_cut68_res096_2saw_v127 to measure multi-voice VCA + summing op-amp compression & crest factor.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 64,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.07,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    }
+  ]
+}

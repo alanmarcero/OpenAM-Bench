@@ -2,7 +2,7 @@
   "id": "r2_alanm_128",
   "name": "OpenAM-R2 All 128 Alan M Prophet '08 Patches Regression Suite",
   "profile_id": "p800",
-  "description": "Renders all 128 embedded Prophet '08 patches before and after Curtis analog-physics calibration to enforce zero patch breakage.",
+  "description": "Renders all 128 embedded Prophet '08 patches before and after PA397/V3320 analog-physics calibration to enforce zero patch breakage.",
   "cases": [
     {
       "id": "p001_alanm",

@@ -1,0 +1,2315 @@
+{
+  "id": "p800_wave5_musical_ab_reel",
+  "name": "Pro-800 Wave 5 Sub-Bass, Multi-Mod, Velocity & 12-Phrase Musical A/B Showcase",
+  "profile_id": "p800",
+  "description": "Sub-contrabass coupling tilt, 5-step velocity curves, 3-way multi-modulation interactions, <2ct semitone-locked self-oscillation, and 12 multi-note musical A/B showcase phrases.",
+  "cases": [
+    {
+      "id": "cal_saw_c4_w5",
+      "name": "Calibration Open Saw C4",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C4 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_saw_e0_21hz",
+      "name": "Sub-Bass SAW @ e0_21hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass saw at e0_21hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 16,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_sq50_e0_21hz",
+      "name": "Sub-Bass SQ50 @ e0_21hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass sq50 at e0_21hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 16,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_tri_e0_21hz",
+      "name": "Sub-Bass TRI @ e0_21hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass tri at e0_21hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 16,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_saw_a0_28hz",
+      "name": "Sub-Bass SAW @ a0_28hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass saw at a0_28hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 21,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_sq50_a0_28hz",
+      "name": "Sub-Bass SQ50 @ a0_28hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass sq50 at a0_28hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 21,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_tri_a0_28hz",
+      "name": "Sub-Bass TRI @ a0_28hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass tri at a0_28hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 21,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_saw_c1_33hz",
+      "name": "Sub-Bass SAW @ c1_33hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass saw at c1_33hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_sq50_c1_33hz",
+      "name": "Sub-Bass SQ50 @ c1_33hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass sq50 at c1_33hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_tri_c1_33hz",
+      "name": "Sub-Bass TRI @ c1_33hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass tri at c1_33hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 24,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_saw_e1_41hz",
+      "name": "Sub-Bass SAW @ e1_41hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass saw at e1_41hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 28,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_sq50_e1_41hz",
+      "name": "Sub-Bass SQ50 @ e1_41hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass sq50 at e1_41hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 28,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_subbass_tri_e1_41hz",
+      "name": "Sub-Bass TRI @ e1_41hz",
+      "category": "subbass_coupling_tilt",
+      "description": "Sub-contrabass tri at e1_41hz measuring AC-coupling tilt and peak crest factor.",
+      "duration_s": 1.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.92,
+          "note": 28,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_vel_curve_vca_5step",
+      "name": "5-Step MIDI Velocity -> VCA Curve (20..127)",
+      "category": "velocity_response_curves",
+      "description": "5 stepped velocities (20, 48, 76, 104, 127) with VCA Velocity CC31=127 on open Saw C4.",
+      "duration_s": 2.05,
+      "setup_ccs": [
+        {
+          "cc": 31,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_amp_env_amount": 0.0,
+        "a_amp_velocity": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.26,
+          "note": 60,
+          "vel": 20
+        },
+        {
+          "type": "note",
+          "t": 0.41,
+          "dur": 0.26,
+          "note": 60,
+          "vel": 48
+        },
+        {
+          "type": "note",
+          "t": 0.77,
+          "dur": 0.26,
+          "note": 60,
+          "vel": 76
+        },
+        {
+          "type": "note",
+          "t": 1.13,
+          "dur": 0.26,
+          "note": 60,
+          "vel": 104
+        },
+        {
+          "type": "note",
+          "t": 1.49,
+          "dur": 0.26,
+          "note": 60,
+          "vel": 127
+        }
+      ]
+    },
+    {
+      "id": "w5_vel_curve_vcf_5step",
+      "name": "5-Step MIDI Velocity -> VCF Cutoff Curve (20..127)",
+      "category": "velocity_response_curves",
+      "description": "5 stepped velocities (20, 48, 76, 104, 127) with VCF Velocity CC32=127, Cut=36, EnvAmt=108, Res=48.",
+      "duration_s": 2.05,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 36
+        },
+        {
+          "cc": 16,
+          "val": 48
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 32,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 80.0,
+        "a_resonance": 52.0,
+        "a_lpf_env_amount": 0.0,
+        "a_lpf_velocity": 96.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.26,
+          "note": 60,
+          "vel": 20
+        },
+        {
+          "type": "note",
+          "t": 0.41,
+          "dur": 0.26,
+          "note": 60,
+          "vel": 48
+        },
+        {
+          "type": "note",
+          "t": 0.77,
+          "dur": 0.26,
+          "note": 60,
+          "vel": 76
+        },
+        {
+          "type": "note",
+          "t": 1.13,
+          "dur": 0.26,
+          "note": 60,
+          "vel": 104
+        },
+        {
+          "type": "note",
+          "t": 1.49,
+          "dur": 0.26,
+          "note": 60,
+          "vel": 127
+        }
+      ]
+    },
+    {
+      "id": "w5_multimod_sync_plus_vcf_pluck",
+      "name": "Hard Sync (+19 st) + Resonant 4-Pole Env Pluck",
+      "category": "multi_modulation_interactions",
+      "description": "Osc B C3 syncing Osc A (+19 st) through decaying 4-pole VCF (Cut=40, EnvAmt=108, Dec=44, Res=76).",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 83
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 40
+        },
+        {
+          "cc": 16,
+          "val": 76
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 20,
+          "val": 44
+        },
+        {
+          "cc": 19,
+          "val": 24
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "C4",
+        "a_osc_2_freq": "C2",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_sync": true,
+        "a_cutoff": 83.0,
+        "a_resonance": 82.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_decay": 48.0,
+        "a_lpf_env_sustain": 24.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_multimod_audiomod_plus_vcf_sweep",
+      "name": "1:1 Saw Audio-Mod (+1 Oct) + 4-Octave VCF Env Sweep",
+      "category": "multi_modulation_interactions",
+      "description": "C2 Saw with +1 oct audio-rate Filter FM (CC27=42) while VCF envelope sweeps Cut=32 + EnvAmt=108 at Res=76.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 32
+        },
+        {
+          "cc": 16,
+          "val": 76
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 28
+        },
+        {
+          "cc": 20,
+          "val": 56
+        },
+        {
+          "cc": 19,
+          "val": 20
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 42
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 76.0,
+        "a_resonance": 82.0,
+        "a_audio_mod": 127.0,
+        "a_lpf_env_amount": 76.0,
+        "a_lpf_env_attack": 22.0,
+        "a_lpf_env_decay": 56.0,
+        "a_lpf_env_sustain": 20.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_multimod_filenv_to_freqa_brass_blip",
+      "name": "Poly-Mod Filter Env -> Osc A Pitch Brass Transient Blip",
+      "category": "multi_modulation_interactions",
+      "description": "Classic analog brass attack blip: fast Filter Env pitching Osc A Saw while Osc B holds steady C3.",
+      "duration_s": 1.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 96
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 96
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 64
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 26,
+          "val": 76
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 22
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 78
+        },
+        {
+          "cc": 16,
+          "val": 24
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 4.0,
+        "a_cutoff": 117.0,
+        "a_resonance": 26.0,
+        "a_env_3_destination": "Osc 1 Freq",
+        "a_env_3_amount": 14.0,
+        "a_env_3_attack": 0.0,
+        "a_env_3_decay": 18.0,
+        "a_env_3_sustain": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.1,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_multimod_unison8_lfo_pwm_stack",
+      "name": "8-Voice Analog Unison + Dynamic LFO -> PWM Swell",
+      "category": "multi_modulation_interactions",
+      "description": "8-voice Unison (Detune=18) on Pulse with LFO -> PWM (Speed=68, Amt=72) through warm Cut=80.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 18
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 76,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 68
+        },
+        {
+          "cc": 29,
+          "val": 72
+        },
+        {
+          "cc": 15,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 7.0,
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0,
+        "a_cutoff": 119.0,
+        "a_lfo_1_frequency": 78.0,
+        "a_lfo_1_amount": 64.0,
+        "a_lfo_1_destination": "Osc 1 Shape"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.4,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_locked_selfosc_r2cut090",
+      "name": "Exact Semitone-Locked Self-Osc R2 Cut=90",
+      "category": "semitone_locked_selfosc",
+      "description": "Refined 14-bit CC15=48/CC87=50 locked within ~2 cents of OpenAM-R2 a_cutoff=90.",
+      "duration_s": 1.0,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 48
+        },
+        {
+          "cc": 87,
+          "val": 50
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 90.0,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.78,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_locked_selfosc_r2cut104",
+      "name": "Exact Semitone-Locked Self-Osc R2 Cut=104",
+      "category": "semitone_locked_selfosc",
+      "description": "Refined 14-bit CC15=64/CC87=16 locked within ~2 cents of OpenAM-R2 a_cutoff=104.",
+      "duration_s": 1.0,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 16
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.78,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_locked_selfosc_r2cut119",
+      "name": "Exact Semitone-Locked Self-Osc R2 Cut=119",
+      "category": "semitone_locked_selfosc",
+      "description": "Refined 14-bit CC15=80/CC87=52 locked within ~2 cents of OpenAM-R2 a_cutoff=119.",
+      "duration_s": 1.0,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 52
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 119.0,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.78,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w5_locked_selfosc_r2cut133",
+      "name": "Exact Semitone-Locked Self-Osc R2 Cut=133",
+      "category": "semitone_locked_selfosc",
+      "description": "Refined 14-bit CC15=96/CC87=28 locked within ~2 cents of OpenAM-R2 a_cutoff=133.",
+      "duration_s": 1.0,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 96
+        },
+        {
+          "cc": 87,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 133.0,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.78,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "ab01_analog_saw_arp_open",
+      "name": "A/B 01: Open Analog Saw Arpeggio (Cm9)",
+      "category": "musical_ab_showcase",
+      "description": "8-note ascending Cm9 open Sawtooth arpeggio C3..D5.",
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_amp_env_release": 28.0
+      },
+      "setup_ccs": [
+        {
+          "cc": 22,
+          "val": 28
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.27,
+          "dur": 0.2,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.49,
+          "dur": 0.2,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.71,
+          "dur": 0.2,
+          "note": 62,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.93,
+          "dur": 0.2,
+          "note": 63,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.2,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.37,
+          "dur": 0.2,
+          "note": 70,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.59,
+          "dur": 0.32,
+          "note": 74,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "ab02_diode_tri_bell_melody",
+      "name": "A/B 02: Diode-Folder Triangle Bell Phrase",
+      "category": "musical_ab_showcase",
+      "description": "6-note analog rounded-triangle bell melody C4..G5 with decay tail.",
+      "duration_s": 2.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 24,
+          "val": 52
+        },
+        {
+          "cc": 23,
+          "val": 32
+        },
+        {
+          "cc": 22,
+          "val": 44
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_cutoff": 164.0,
+        "a_program_volume": 127.0,
+        "a_amp_env_decay": 48.0,
+        "a_amp_env_sustain": 32.0,
+        "a_amp_env_release": 40.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.24,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.33,
+          "dur": 0.24,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.61,
+          "dur": 0.24,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.89,
+          "dur": 0.24,
+          "note": 74,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.17,
+          "dur": 0.24,
+          "note": 75,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.45,
+          "dur": 0.48,
+          "note": 79,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "ab03_warm_dual_saw_fifth_riff",
+      "name": "A/B 03: Low-IMD Dual-Saw Fifth Bass Riff",
+      "category": "musical_ab_showcase",
+      "description": "4-note dual-saw fifth bass riff (C2-Eb2-F2-G2) through warm 4-pole Cut=72.",
+      "duration_s": 2.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 71
+        },
+        {
+          "cc": 14,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_2_freq": "G2",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 3.0,
+        "a_cutoff": 112.0,
+        "a_resonance": 0.0,
+        "a_program_volume": 118.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.4,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.5,
+          "dur": 0.4,
+          "note": 39,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.95,
+          "dur": 0.4,
+          "note": 41,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.4,
+          "dur": 0.48,
+          "note": 43,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "ab04_velvet_4pole_brass_chords",
+      "name": "A/B 04: Velvet 4-Pole Poly Brass Swell (Cm7 -> Abmaj7)",
+      "category": "musical_ab_showcase",
+      "description": "Two 4-voice polyphonic brass chords swelling through 4-pole filter envelope.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 42
+        },
+        {
+          "cc": 16,
+          "val": 20
+        },
+        {
+          "cc": 17,
+          "val": 96
+        },
+        {
+          "cc": 21,
+          "val": 32
+        },
+        {
+          "cc": 20,
+          "val": 64
+        },
+        {
+          "cc": 19,
+          "val": 72
+        },
+        {
+          "cc": 25,
+          "val": 18
+        },
+        {
+          "cc": 22,
+          "val": 36
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 85.0,
+        "a_resonance": 22.0,
+        "a_lpf_env_amount": 48.0,
+        "a_lpf_env_attack": 26.0,
+        "a_lpf_env_decay": 60.0,
+        "a_lpf_env_sustain": 72.0,
+        "a_amp_env_attack": 14.0,
+        "a_amp_env_release": 34.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 58,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 63,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.0,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.0,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.0,
+          "note": 58,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.0,
+          "note": 63,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.15,
+          "note": 44,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 1.15,
+          "note": 51,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 1.15,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 1.15,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 44,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 51,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "ab05_resonant_acid_bassline",
+      "name": "A/B 05: Resonant 4-Pole Acid Bassline",
+      "category": "musical_ab_showcase",
+      "description": "6-note snappy 4-pole resonant acid bassline (C2-C3-G2-Bb2-C2-Eb2).",
+      "duration_s": 1.95,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 36
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 17,
+          "val": 106
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 34
+        },
+        {
+          "cc": 19,
+          "val": 16
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 79.0,
+        "a_resonance": 70.0,
+        "a_lpf_env_amount": 64.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 32.0,
+        "a_lpf_env_sustain": 16.0,
+        "a_program_volume": 122.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.33,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.61,
+          "dur": 0.22,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.89,
+          "dur": 0.22,
+          "note": 46,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.17,
+          "dur": 0.22,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.45,
+          "dur": 0.32,
+          "note": 39,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "ab06_selfosc_whistle_melody",
+      "name": "A/B 06: Zero-Input 4-Pole Self-Oscillating Sine Lead",
+      "category": "musical_ab_showcase",
+      "description": "4-note 100%-keytracked self-oscillating filter whistle melody speaking instantaneously in 2.5 ms.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 57
+        },
+        {
+          "cc": 87,
+          "val": 40
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 38.0,
+        "a_resonance": 127.0,
+        "a_lpf_key_amount": 64.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.35,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.45,
+          "dur": 0.35,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.85,
+          "dur": 0.35,
+          "note": 65,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.25,
+          "dur": 0.42,
+          "note": 63,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "ab07_audiomod_filter_fm_growl",
+      "name": "A/B 07: 1:1 Audio-Rate Filter-FM Growl Riff",
+      "category": "musical_ab_showcase",
+      "description": "4-note 1:1 Saw -> VCF exponential Filter-FM (+1.0 oct) growl bass riff.",
+      "duration_s": 1.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 48
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 42
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.0,
+        "a_resonance": 52.0,
+        "a_audio_mod": 127.0,
+        "a_program_volume": 116.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.38,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.48,
+          "dur": 0.38,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.91,
+          "dur": 0.38,
+          "note": 39,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.34,
+          "dur": 0.44,
+          "note": 41,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "ab08_pwm_chorus_pad_chord",
+      "name": "A/B 08: Dynamic LFO -> PWM Cmaj7 Pulse Pad",
+      "category": "musical_ab_showcase",
+      "description": "4-voice Cmaj7 Pulse chord with warm LFO -> PWM animation.",
+      "duration_s": 2.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 76,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 64
+        },
+        {
+          "cc": 29,
+          "val": 68
+        },
+        {
+          "cc": 15,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0,
+        "a_cutoff": 119.0,
+        "a_lfo_1_frequency": 74.0,
+        "a_lfo_1_amount": 58.0,
+        "a_lfo_1_destination": "Osc 1 Shape"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "ab09_unison8_super_lead",
+      "name": "A/B 09: 8-Voice Analog Unison Anthem Lead",
+      "category": "musical_ab_showcase",
+      "description": "4-note 8-voice Analog Unison lead (C3-G3-Bb3-C4) with non-uniform card dispersion.",
+      "duration_s": 2.05,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 18
+        },
+        {
+          "cc": 15,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 7.0,
+        "a_unison_width": 0.0,
+        "a_cutoff": 126.0,
+        "a_program_volume": 115.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.4,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.5,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.95,
+          "dur": 0.4,
+          "note": 58,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.4,
+          "dur": 0.48,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "ab10_zap_percussion_kicks",
+      "name": "A/B 10: 4-Pole Self-Oscillating Analog Zap Kicks",
+      "category": "musical_ab_showcase",
+      "description": "4-hit zero-input 4-pole filter kick/zap pattern.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 18
+        },
+        {
+          "cc": 16,
+          "val": 122
+        },
+        {
+          "cc": 17,
+          "val": 114
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 22
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 22
+        },
+        {
+          "cc": 22,
+          "val": 26
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 48.0,
+        "a_resonance": 125.0,
+        "a_lpf_env_amount": 96.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 36.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_decay": 42.0,
+        "a_amp_env_sustain": 0.0,
+        "a_amp_env_release": 34.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.48,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.91,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.34,
+          "dur": 0.32,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "ab11_hard_sync_screamer",
+      "name": "A/B 11: Swept Hard-Sync Lead Riff",
+      "category": "musical_ab_showcase",
+      "description": "3-note Hard-Sync lead riff (+19 st fifth+octave slave ratio).",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 83
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "C4",
+        "a_osc_2_freq": "C2",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_sync": true,
+        "a_cutoff": 126.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.48,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.58,
+          "dur": 0.48,
+          "note": 51,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.11,
+          "dur": 0.56,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "ab12_full_8voice_grand_chord",
+      "name": "A/B 12: 8-Voice Full Summing Bus Cmaj9 Grand Chord",
+      "category": "musical_ab_showcase",
+      "description": "8-voice full-range Cmaj9 analog summing bus chord through warm Cut=76.",
+      "duration_s": 2.05,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 24
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 115.0,
+        "a_resonance": 26.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 62,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 62,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    }
+  ]
+}

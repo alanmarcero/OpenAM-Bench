@@ -1,0 +1,3844 @@
+{
+  "id": "p800_wave6_lfo_pumping_sweeps",
+  "name": "Pro-800 Wave 6 LFO Law, 16th-Note Capacitor Pumping, 5s Interval Beating & Continuous Sweeps",
+  "profile_id": "p800",
+  "description": "LFO rate/delay calibration, rapid 16th-note capacitor residual pumping across release settings, 5s sustained interval beating, and continuous 64-step resonance/cutoff sweeps.",
+  "cases": [
+    {
+      "id": "cal_saw_c4_w6",
+      "name": "Calibration Open Saw C4",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C4 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_lfo_rate_cc28_000",
+      "name": "LFO Frequency Law CC28=0",
+      "category": "lfo_rate_and_delay",
+      "description": "LFO -> self-oscillating VCF (Cut=64, Res=127, Amt CC29=48) at LFO Freq CC28=0.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 0
+        },
+        {
+          "cc": 29,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_lfo_rate_cc28_016",
+      "name": "LFO Frequency Law CC28=16",
+      "category": "lfo_rate_and_delay",
+      "description": "LFO -> self-oscillating VCF (Cut=64, Res=127, Amt CC29=48) at LFO Freq CC28=16.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 16
+        },
+        {
+          "cc": 29,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_lfo_rate_cc28_032",
+      "name": "LFO Frequency Law CC28=32",
+      "category": "lfo_rate_and_delay",
+      "description": "LFO -> self-oscillating VCF (Cut=64, Res=127, Amt CC29=48) at LFO Freq CC28=32.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 32
+        },
+        {
+          "cc": 29,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_lfo_rate_cc28_048",
+      "name": "LFO Frequency Law CC28=48",
+      "category": "lfo_rate_and_delay",
+      "description": "LFO -> self-oscillating VCF (Cut=64, Res=127, Amt CC29=48) at LFO Freq CC28=48.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 48
+        },
+        {
+          "cc": 29,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_lfo_rate_cc28_064",
+      "name": "LFO Frequency Law CC28=64",
+      "category": "lfo_rate_and_delay",
+      "description": "LFO -> self-oscillating VCF (Cut=64, Res=127, Amt CC29=48) at LFO Freq CC28=64.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 64
+        },
+        {
+          "cc": 29,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_lfo_rate_cc28_080",
+      "name": "LFO Frequency Law CC28=80",
+      "category": "lfo_rate_and_delay",
+      "description": "LFO -> self-oscillating VCF (Cut=64, Res=127, Amt CC29=48) at LFO Freq CC28=80.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 80
+        },
+        {
+          "cc": 29,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_lfo_rate_cc28_096",
+      "name": "LFO Frequency Law CC28=96",
+      "category": "lfo_rate_and_delay",
+      "description": "LFO -> self-oscillating VCF (Cut=64, Res=127, Amt CC29=48) at LFO Freq CC28=96.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 96
+        },
+        {
+          "cc": 29,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_lfo_rate_cc28_112",
+      "name": "LFO Frequency Law CC28=112",
+      "category": "lfo_rate_and_delay",
+      "description": "LFO -> self-oscillating VCF (Cut=64, Res=127, Amt CC29=48) at LFO Freq CC28=112.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 112
+        },
+        {
+          "cc": 29,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_lfo_rate_cc28_127",
+      "name": "LFO Frequency Law CC28=127",
+      "category": "lfo_rate_and_delay",
+      "description": "LFO -> self-oscillating VCF (Cut=64, Res=127, Amt CC29=48) at LFO Freq CC28=127.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 127
+        },
+        {
+          "cc": 29,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.2,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_vibrato_mod_delay_cc33_000",
+      "name": "Vibrato Mod Delay Ramp CC33=0",
+      "category": "lfo_rate_and_delay",
+      "description": "Open C4 Triangle with Vibrato (Freq CC34=76, Amt CC35=72) and Mod Delay CC33=0.",
+      "duration_s": 2.65,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 33,
+          "val": 0
+        },
+        {
+          "cc": 34,
+          "val": 76
+        },
+        {
+          "cc": 35,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_vibrato_mod_delay_cc33_048",
+      "name": "Vibrato Mod Delay Ramp CC33=48",
+      "category": "lfo_rate_and_delay",
+      "description": "Open C4 Triangle with Vibrato (Freq CC34=76, Amt CC35=72) and Mod Delay CC33=48.",
+      "duration_s": 2.65,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 33,
+          "val": 48
+        },
+        {
+          "cc": 34,
+          "val": 76
+        },
+        {
+          "cc": 35,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_vibrato_mod_delay_cc33_088",
+      "name": "Vibrato Mod Delay Ramp CC33=88",
+      "category": "lfo_rate_and_delay",
+      "description": "Open C4 Triangle with Vibrato (Freq CC34=76, Amt CC35=72) and Mod Delay CC33=88.",
+      "duration_s": 2.65,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 33,
+          "val": 88
+        },
+        {
+          "cc": 34,
+          "val": 76
+        },
+        {
+          "cc": 35,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.4,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_120bpm_mono1v_rel12",
+      "name": "16th-Note Capacitor Pumping 120bpm mono1v Rel=12",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (120bpm, mono1v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=12).",
+      "duration_s": 2.3,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 12
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 12
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "1",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 14.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 14.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_120bpm_poly8v_rel12",
+      "name": "16th-Note Capacitor Pumping 120bpm poly8v Rel=12",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (120bpm, poly8v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=12).",
+      "duration_s": 2.3,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 0
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 12
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 12
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": false,
+        "a_unison_mode": "8",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 14.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 14.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_120bpm_mono1v_rel56",
+      "name": "16th-Note Capacitor Pumping 120bpm mono1v Rel=56",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (120bpm, mono1v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=56).",
+      "duration_s": 2.3,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 56
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 56
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "1",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 52.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 52.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_120bpm_poly8v_rel56",
+      "name": "16th-Note Capacitor Pumping 120bpm poly8v Rel=56",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (120bpm, poly8v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=56).",
+      "duration_s": 2.3,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 0
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 56
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 56
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": false,
+        "a_unison_mode": "8",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 52.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 52.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_120bpm_mono1v_rel84",
+      "name": "16th-Note Capacitor Pumping 120bpm mono1v Rel=84",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (120bpm, mono1v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=84).",
+      "duration_s": 2.3,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 84
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 84
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "1",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 78.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 78.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_120bpm_poly8v_rel84",
+      "name": "16th-Note Capacitor Pumping 120bpm poly8v Rel=84",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (120bpm, poly8v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=84).",
+      "duration_s": 2.3,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 0
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 84
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 84
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": false,
+        "a_unison_mode": "8",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 78.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 78.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.175,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.3,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.425,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.675,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.8,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.925,
+          "dur": 0.065,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_150bpm_mono1v_rel12",
+      "name": "16th-Note Capacitor Pumping 150bpm mono1v Rel=12",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (150bpm, mono1v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=12).",
+      "duration_s": 1.9,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 12
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 12
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "1",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 14.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 14.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.65,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.75,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.85,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.95,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_150bpm_poly8v_rel12",
+      "name": "16th-Note Capacitor Pumping 150bpm poly8v Rel=12",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (150bpm, poly8v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=12).",
+      "duration_s": 1.9,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 0
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 12
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 12
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": false,
+        "a_unison_mode": "8",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 14.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 14.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.65,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.75,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.85,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.95,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_150bpm_mono1v_rel56",
+      "name": "16th-Note Capacitor Pumping 150bpm mono1v Rel=56",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (150bpm, mono1v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=56).",
+      "duration_s": 1.9,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 56
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 56
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "1",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 52.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 52.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.65,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.75,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.85,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.95,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_150bpm_poly8v_rel56",
+      "name": "16th-Note Capacitor Pumping 150bpm poly8v Rel=56",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (150bpm, poly8v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=56).",
+      "duration_s": 1.9,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 0
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 56
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 56
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": false,
+        "a_unison_mode": "8",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 52.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 52.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.65,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.75,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.85,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.95,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_150bpm_mono1v_rel84",
+      "name": "16th-Note Capacitor Pumping 150bpm mono1v Rel=84",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (150bpm, mono1v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=84).",
+      "duration_s": 1.9,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 84
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 84
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "1",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 78.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 78.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.65,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.75,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.85,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.95,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_pump16_150bpm_poly8v_rel84",
+      "name": "16th-Note Capacitor Pumping 150bpm poly8v Rel=84",
+      "category": "capacitor_env_pumping",
+      "description": "16x rapid 16th-note resonant bass plucks (150bpm, poly8v, Cut=28, Res=80, EnvAmt=108, Dec=40, Sus=0, Rel=84).",
+      "duration_s": 1.9,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 0
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 15,
+          "val": 28
+        },
+        {
+          "cc": 16,
+          "val": 80
+        },
+        {
+          "cc": 17,
+          "val": 108
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 40
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 84
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 80
+        },
+        {
+          "cc": 22,
+          "val": 84
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": false,
+        "a_unison_mode": "8",
+        "a_cutoff": 72.0,
+        "a_resonance": 86.0,
+        "a_lpf_env_amount": 72.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 38.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_lpf_env_release": 78.0,
+        "a_amp_env_decay": 52.0,
+        "a_amp_env_sustain": 80.0,
+        "a_amp_env_release": 78.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.65,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.75,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.85,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.95,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.05,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.25,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.35,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.45,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.55,
+          "dur": 0.052,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w6_hold5s_oct_c2_c3",
+      "name": "5s Sustained Analog Beating (oct_c2_c3)",
+      "category": "sustained_interval_beating",
+      "description": "5.0-second sustained hold (oct_c2_c3) measuring inter-card pitch beating and crest evolution.",
+      "duration_s": 5.25,
+      "setup_ccs": [],
+      "vst_setup_params": {},
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w6_hold5s_fifth_c3_g3",
+      "name": "5s Sustained Analog Beating (fifth_c3_g3)",
+      "category": "sustained_interval_beating",
+      "description": "5.0-second sustained hold (fifth_c3_g3) measuring inter-card pitch beating and crest evolution.",
+      "duration_s": 5.25,
+      "setup_ccs": [],
+      "vst_setup_params": {},
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w6_hold5s_cmaj_triad",
+      "name": "5s Sustained Analog Beating (cmaj_triad)",
+      "category": "sustained_interval_beating",
+      "description": "5.0-second sustained hold (cmaj_triad) measuring inter-card pitch beating and crest evolution.",
+      "duration_s": 5.25,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 119.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 55,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w6_hold5s_cm9_5voice",
+      "name": "5s Sustained Analog Beating (cm9_5voice)",
+      "category": "sustained_interval_beating",
+      "description": "5.0-second sustained hold (cm9_5voice) measuring inter-card pitch beating and crest evolution.",
+      "duration_s": 5.25,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 115.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 51,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 62,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 51,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 62,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w6_hold5s_uni8_det06_c3",
+      "name": "5s Sustained Analog Beating (uni8_det06_c3)",
+      "category": "sustained_interval_beating",
+      "description": "5.0-second sustained hold (uni8_det06_c3) measuring inter-card pitch beating and crest evolution.",
+      "duration_s": 5.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 6
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 2.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w6_hold5s_uni8_det16_c3",
+      "name": "5s Sustained Analog Beating (uni8_det16_c3)",
+      "category": "sustained_interval_beating",
+      "description": "5.0-second sustained hold (uni8_det16_c3) measuring inter-card pitch beating and crest evolution.",
+      "duration_s": 5.25,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 16
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 6.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 5.05,
+          "note": 48,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w6_res_sweep_0_127_c2_saw_cut44",
+      "name": "Continuous 3s Resonance Sweep 0->127 (c2_saw_cut44)",
+      "category": "continuous_filter_sweeps",
+      "description": "3.0s continuous CC16 ramp 0->127 on c2_saw_cut44 through Hopf threshold and harmonic entrainment.",
+      "duration_s": 3.35,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 87.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.1,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.15,
+          "t_end": 3.0,
+          "cc": 16,
+          "start": 0,
+          "end": 127,
+          "steps": 64
+        }
+      ]
+    },
+    {
+      "id": "w6_res_sweep_0_127_c3_saw_cut60",
+      "name": "Continuous 3s Resonance Sweep 0->127 (c3_saw_cut60)",
+      "category": "continuous_filter_sweeps",
+      "description": "3.0s continuous CC16 ramp 0->127 on c3_saw_cut60 through Hopf threshold and harmonic entrainment.",
+      "duration_s": 3.35,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 101.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.1,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.15,
+          "t_end": 3.0,
+          "cc": 16,
+          "start": 0,
+          "end": 127,
+          "steps": 64
+        }
+      ]
+    },
+    {
+      "id": "w6_res_sweep_0_127_c3_sq50_cut60",
+      "name": "Continuous 3s Resonance Sweep 0->127 (c3_sq50_cut60)",
+      "category": "continuous_filter_sweeps",
+      "description": "3.0s continuous CC16 ramp 0->127 on c3_sq50_cut60 through Hopf threshold and harmonic entrainment.",
+      "duration_s": 3.35,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 60
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0,
+        "a_cutoff": 101.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.1,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.15,
+          "t_end": 3.0,
+          "cc": 16,
+          "start": 0,
+          "end": 127,
+          "steps": 64
+        }
+      ]
+    },
+    {
+      "id": "w6_res_sweep_0_127_white_noise_cut64",
+      "name": "Continuous 3s Resonance Sweep 0->127 (white_noise_cut64)",
+      "category": "continuous_filter_sweeps",
+      "description": "3.0s continuous CC16 ramp 0->127 on white_noise_cut64 through Hopf threshold and harmonic entrainment.",
+      "duration_s": 3.35,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 37,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 127.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.1,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.15,
+          "t_end": 3.0,
+          "cc": 16,
+          "start": 0,
+          "end": 127,
+          "steps": 64
+        }
+      ]
+    },
+    {
+      "id": "w6_cut_sweep_down_up_c2saw_res000",
+      "name": "Continuous 3.4s Cutoff Sweep 127->20->127 Res=0",
+      "category": "continuous_filter_sweeps",
+      "description": "6-octave down-and-up CC15 cutoff sweep on C2 Saw at Res=0.",
+      "duration_s": 3.65,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.4,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.72,
+          "cc": 15,
+          "start": 127,
+          "end": 20,
+          "steps": 54
+        },
+        {
+          "type": "cc_ramp",
+          "t": 1.75,
+          "t_end": 3.35,
+          "cc": 15,
+          "start": 20,
+          "end": 127,
+          "steps": 54
+        }
+      ]
+    },
+    {
+      "id": "w6_cut_sweep_down_up_c2saw_res064",
+      "name": "Continuous 3.4s Cutoff Sweep 127->20->127 Res=64",
+      "category": "continuous_filter_sweeps",
+      "description": "6-octave down-and-up CC15 cutoff sweep on C2 Saw at Res=64.",
+      "duration_s": 3.65,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 64
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 70.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.4,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.72,
+          "cc": 15,
+          "start": 127,
+          "end": 20,
+          "steps": 54
+        },
+        {
+          "type": "cc_ramp",
+          "t": 1.75,
+          "t_end": 3.35,
+          "cc": 15,
+          "start": 20,
+          "end": 127,
+          "steps": 54
+        }
+      ]
+    },
+    {
+      "id": "w6_cut_sweep_down_up_c2saw_res096",
+      "name": "Continuous 3.4s Cutoff Sweep 127->20->127 Res=96",
+      "category": "continuous_filter_sweeps",
+      "description": "6-octave down-and-up CC15 cutoff sweep on C2 Saw at Res=96.",
+      "duration_s": 3.65,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 106.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.4,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.72,
+          "cc": 15,
+          "start": 127,
+          "end": 20,
+          "steps": 54
+        },
+        {
+          "type": "cc_ramp",
+          "t": 1.75,
+          "t_end": 3.35,
+          "cc": 15,
+          "start": 20,
+          "end": 127,
+          "steps": 54
+        }
+      ]
+    },
+    {
+      "id": "w6_cut_sweep_down_up_c2saw_res118",
+      "name": "Continuous 3.4s Cutoff Sweep 127->20->127 Res=118",
+      "category": "continuous_filter_sweeps",
+      "description": "6-octave down-and-up CC15 cutoff sweep on C2 Saw at Res=118.",
+      "duration_s": 3.65,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 127
+        },
+        {
+          "cc": 16,
+          "val": 118
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 122.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 3.4,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.12,
+          "t_end": 1.72,
+          "cc": 15,
+          "start": 127,
+          "end": 20,
+          "steps": 54
+        },
+        {
+          "type": "cc_ramp",
+          "t": 1.75,
+          "t_end": 3.35,
+          "cc": 15,
+          "start": 20,
+          "end": 127,
+          "steps": 54
+        }
+      ]
+    }
+  ]
+}

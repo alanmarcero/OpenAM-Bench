@@ -2,7 +2,7 @@
   "id": "p800_core",
   "name": "Pro-800 vs OpenAM-R2 Core Physics Suite",
   "profile_id": "p800",
-  "description": "Core 8-voice Curtis oscillator, 4-pole ladder, poly summing, and 8-voice unison comparisons.",
+  "description": "Core 8-voice PA397/V3320 oscillator, 4-pole ladder, poly summing, and 8-voice unison comparisons.",
   "cases": [
     {
       "id": "cal_init_saw_c4",
@@ -111,7 +111,7 @@
       "id": "vcf_24db_mid_res0",
       "name": "4-Pole VCF Mid Cutoff Res 0",
       "category": "filter",
-      "description": "Osc A Saw C3 through 4-pole Curtis VCF at mid cutoff (~840 Hz), Res 0.",
+      "description": "Osc A Saw C3 through 4-pole PA397/V3320 VCF at mid cutoff (~840 Hz), Res 0.",
       "duration_s": 0.95,
       "analysis_window": [
         0.1,
@@ -149,7 +149,7 @@
       "id": "vcf_24db_mid_res64",
       "name": "4-Pole VCF Mid Cutoff Res 50%",
       "category": "filter",
-      "description": "Osc A Saw C3 through 4-pole Curtis VCF at mid cutoff (~840 Hz), Res 64.",
+      "description": "Osc A Saw C3 through 4-pole PA397/V3320 VCF at mid cutoff (~840 Hz), Res 64.",
       "duration_s": 0.95,
       "analysis_window": [
         0.1,
@@ -187,7 +187,7 @@
       "id": "vcf_24db_mid_res96",
       "name": "4-Pole VCF Mid Cutoff Res 75%",
       "category": "filter",
-      "description": "Osc A Saw C3 through 4-pole Curtis VCF at mid cutoff (~840 Hz), Res 96.",
+      "description": "Osc A Saw C3 through 4-pole PA397/V3320 VCF at mid cutoff (~840 Hz), Res 96.",
       "duration_s": 0.95,
       "analysis_window": [
         0.1,

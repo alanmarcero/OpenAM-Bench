@@ -1,0 +1,6983 @@
+{
+  "id": "p800_wave3_deep_physics",
+  "name": "Pro-800 Wave 3 Deep Analog Physics & Verification Suite",
+  "profile_id": "p800",
+  "description": "Poly-Mod Saw/Tri/Sq tap calibration, audio-rate VCO cross-FM, 6-octave self-oscillation HF tracking, analog envelope curvature & mid-release retrigger continuity, 8-voice steal transients, and 14-bit semitone-locked archetypes.",
+  "cases": [
+    {
+      "id": "cal_saw_c4_w3",
+      "name": "Calibration Open Saw C4",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C4 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_saw_cc27_000",
+      "name": "Poly-Mod VCF Tap saw CC27=0",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B saw modulating self-oscillating VCF (Cut=64, Res=127) at CC27=0.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_saw_cc27_012",
+      "name": "Poly-Mod VCF Tap saw CC27=12",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B saw modulating self-oscillating VCF (Cut=64, Res=127) at CC27=12.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 12
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_saw_cc27_018",
+      "name": "Poly-Mod VCF Tap saw CC27=18",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B saw modulating self-oscillating VCF (Cut=64, Res=127) at CC27=18.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 18
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_saw_cc27_024",
+      "name": "Poly-Mod VCF Tap saw CC27=24",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B saw modulating self-oscillating VCF (Cut=64, Res=127) at CC27=24.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_saw_cc27_035",
+      "name": "Poly-Mod VCF Tap saw CC27=35",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B saw modulating self-oscillating VCF (Cut=64, Res=127) at CC27=35.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_saw_cc27_048",
+      "name": "Poly-Mod VCF Tap saw CC27=48",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B saw modulating self-oscillating VCF (Cut=64, Res=127) at CC27=48.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_saw_cc27_068",
+      "name": "Poly-Mod VCF Tap saw CC27=68",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B saw modulating self-oscillating VCF (Cut=64, Res=127) at CC27=68.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 68
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_tri_cc27_000",
+      "name": "Poly-Mod VCF Tap tri CC27=0",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B tri modulating self-oscillating VCF (Cut=64, Res=127) at CC27=0.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_tri_cc27_012",
+      "name": "Poly-Mod VCF Tap tri CC27=12",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B tri modulating self-oscillating VCF (Cut=64, Res=127) at CC27=12.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 12
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_tri_cc27_018",
+      "name": "Poly-Mod VCF Tap tri CC27=18",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B tri modulating self-oscillating VCF (Cut=64, Res=127) at CC27=18.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 18
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_tri_cc27_024",
+      "name": "Poly-Mod VCF Tap tri CC27=24",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B tri modulating self-oscillating VCF (Cut=64, Res=127) at CC27=24.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_tri_cc27_035",
+      "name": "Poly-Mod VCF Tap tri CC27=35",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B tri modulating self-oscillating VCF (Cut=64, Res=127) at CC27=35.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_tri_cc27_048",
+      "name": "Poly-Mod VCF Tap tri CC27=48",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B tri modulating self-oscillating VCF (Cut=64, Res=127) at CC27=48.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_tri_cc27_068",
+      "name": "Poly-Mod VCF Tap tri CC27=68",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B tri modulating self-oscillating VCF (Cut=64, Res=127) at CC27=68.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 68
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_sq50_cc27_000",
+      "name": "Poly-Mod VCF Tap sq50 CC27=0",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B sq50 modulating self-oscillating VCF (Cut=64, Res=127) at CC27=0.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 0
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_sq50_cc27_024",
+      "name": "Poly-Mod VCF Tap sq50 CC27=24",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B sq50 modulating self-oscillating VCF (Cut=64, Res=127) at CC27=24.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 24
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_sq50_cc27_048",
+      "name": "Poly-Mod VCF Tap sq50 CC27=48",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B sq50 modulating self-oscillating VCF (Cut=64, Res=127) at CC27=48.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 48
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_sq50_cc27_072",
+      "name": "Poly-Mod VCF Tap sq50 CC27=72",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B sq50 modulating self-oscillating VCF (Cut=64, Res=127) at CC27=72.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_sq50_cc27_093",
+      "name": "Poly-Mod VCF Tap sq50 CC27=93",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B sq50 modulating self-oscillating VCF (Cut=64, Res=127) at CC27=93.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 93
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_pm_tap_sq50_cc27_112",
+      "name": "Poly-Mod VCF Tap sq50 CC27=112",
+      "category": "polymod_tap_calibration",
+      "description": "Slow drone Osc B sq50 modulating self-oscillating VCF (Cut=64, Res=127) at CC27=112.",
+      "duration_s": 1.45,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 69,
+          "val": 127
+        },
+        {
+          "cc": 11,
+          "val": 46
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 13,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 64
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 112
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.22,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_tri_sub_oct_pm016",
+      "name": "Audio-Rate VCO Cross-FM tri sub_oct CC27=16",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B tri (sub_oct) at CC27=16.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 52
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_tri_sub_oct_pm036",
+      "name": "Audio-Rate VCO Cross-FM tri sub_oct CC27=36",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B tri (sub_oct) at CC27=36.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 52
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 36
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_tri_sub_oct_pm064",
+      "name": "Audio-Rate VCO Cross-FM tri sub_oct CC27=64",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B tri (sub_oct) at CC27=64.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 52
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_tri_1to1_pm016",
+      "name": "Audio-Rate VCO Cross-FM tri 1to1 CC27=16",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B tri (1to1) at CC27=16.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_tri_1to1_pm036",
+      "name": "Audio-Rate VCO Cross-FM tri 1to1 CC27=36",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B tri (1to1) at CC27=36.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 36
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_tri_1to1_pm064",
+      "name": "Audio-Rate VCO Cross-FM tri 1to1 CC27=64",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B tri (1to1) at CC27=64.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_tri_up_oct_pm016",
+      "name": "Audio-Rate VCO Cross-FM tri up_oct CC27=16",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B tri (up_oct) at CC27=16.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_tri_up_oct_pm036",
+      "name": "Audio-Rate VCO Cross-FM tri up_oct CC27=36",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B tri (up_oct) at CC27=36.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 36
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_tri_up_oct_pm064",
+      "name": "Audio-Rate VCO Cross-FM tri up_oct CC27=64",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B tri (up_oct) at CC27=64.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 127
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_saw_sub_oct_pm016",
+      "name": "Audio-Rate VCO Cross-FM saw sub_oct CC27=16",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B saw (sub_oct) at CC27=16.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 52
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_saw_sub_oct_pm036",
+      "name": "Audio-Rate VCO Cross-FM saw sub_oct CC27=36",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B saw (sub_oct) at CC27=36.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 52
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 36
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_saw_sub_oct_pm064",
+      "name": "Audio-Rate VCO Cross-FM saw sub_oct CC27=64",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B saw (sub_oct) at CC27=64.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 52
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_saw_1to1_pm016",
+      "name": "Audio-Rate VCO Cross-FM saw 1to1 CC27=16",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B saw (1to1) at CC27=16.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_saw_1to1_pm036",
+      "name": "Audio-Rate VCO Cross-FM saw 1to1 CC27=36",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B saw (1to1) at CC27=36.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 36
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_saw_1to1_pm064",
+      "name": "Audio-Rate VCO Cross-FM saw 1to1 CC27=64",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B saw (1to1) at CC27=64.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_saw_up_oct_pm016",
+      "name": "Audio-Rate VCO Cross-FM saw up_oct CC27=16",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B saw (up_oct) at CC27=16.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_saw_up_oct_pm036",
+      "name": "Audio-Rate VCO Cross-FM saw up_oct CC27=36",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B saw (up_oct) at CC27=36.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 36
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_saw_up_oct_pm064",
+      "name": "Audio-Rate VCO Cross-FM saw up_oct CC27=64",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B saw (up_oct) at CC27=64.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 0
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_sq50_sub_oct_pm016",
+      "name": "Audio-Rate VCO Cross-FM sq50 sub_oct CC27=16",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B sq50 (sub_oct) at CC27=16.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 52
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_sq50_sub_oct_pm064",
+      "name": "Audio-Rate VCO Cross-FM sq50 sub_oct CC27=64",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B sq50 (sub_oct) at CC27=64.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 52
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_sq50_1to1_pm016",
+      "name": "Audio-Rate VCO Cross-FM sq50 1to1 CC27=16",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B sq50 (1to1) at CC27=16.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_sq50_1to1_pm036",
+      "name": "Audio-Rate VCO Cross-FM sq50 1to1 CC27=36",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B sq50 (1to1) at CC27=36.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 36
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_sq50_1to1_pm064",
+      "name": "Audio-Rate VCO Cross-FM sq50 1to1 CC27=64",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B sq50 (1to1) at CC27=64.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_sq50_up_oct_pm016",
+      "name": "Audio-Rate VCO Cross-FM sq50 up_oct CC27=16",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B sq50 (up_oct) at CC27=16.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 16
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_sq50_up_oct_pm036",
+      "name": "Audio-Rate VCO Cross-FM sq50 up_oct CC27=36",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B sq50 (up_oct) at CC27=36.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 36
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_vco_fm_sq50_up_oct_pm064",
+      "name": "Audio-Rate VCO Cross-FM sq50 up_oct CC27=64",
+      "category": "vco_exponential_fm",
+      "description": "Osc A Tri C4 exponentially FM-modulated by Osc B sq50 (up_oct) at CC27=64.",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 76
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 52,
+          "val": 0
+        },
+        {
+          "cc": 53,
+          "val": 127
+        },
+        {
+          "cc": 55,
+          "val": 127
+        },
+        {
+          "cc": 56,
+          "val": 0
+        },
+        {
+          "cc": 27,
+          "val": 64
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n36",
+      "name": "Self-Osc 100% Keytrack Note 36",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 36 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n42",
+      "name": "Self-Osc 100% Keytrack Note 42",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 42 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 42,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n48",
+      "name": "Self-Osc 100% Keytrack Note 48",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 48 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n54",
+      "name": "Self-Osc 100% Keytrack Note 54",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 54 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 54,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n60",
+      "name": "Self-Osc 100% Keytrack Note 60",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 60 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n66",
+      "name": "Self-Osc 100% Keytrack Note 66",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 66 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 66,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n72",
+      "name": "Self-Osc 100% Keytrack Note 72",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 72 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n78",
+      "name": "Self-Osc 100% Keytrack Note 78",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 78 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 78,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n84",
+      "name": "Self-Osc 100% Keytrack Note 84",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 84 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 84,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n90",
+      "name": "Self-Osc 100% Keytrack Note 90",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 90 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 90,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_track100_n96",
+      "name": "Self-Osc 100% Keytrack Note 96",
+      "category": "vcf_hf_pole_tracking",
+      "description": "100% keytracked self-oscillating 4-pole ladder at MIDI note 96 (Cut=44, Res=127).",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 44
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 96,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_ultrahigh_cut100",
+      "name": "Self-Osc Ultra-High Cutoff CC15=100",
+      "category": "vcf_hf_pole_tracking",
+      "description": "Zero-input self-oscillation at high cutoff CC15=100 to measure OTA GBW pole droop.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 100
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_ultrahigh_cut108",
+      "name": "Self-Osc Ultra-High Cutoff CC15=108",
+      "category": "vcf_hf_pole_tracking",
+      "description": "Zero-input self-oscillation at high cutoff CC15=108 to measure OTA GBW pole droop.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 108
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_ultrahigh_cut114",
+      "name": "Self-Osc Ultra-High Cutoff CC15=114",
+      "category": "vcf_hf_pole_tracking",
+      "description": "Zero-input self-oscillation at high cutoff CC15=114 to measure OTA GBW pole droop.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 114
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_selfosc_ultrahigh_cut120",
+      "name": "Self-Osc Ultra-High Cutoff CC15=120",
+      "category": "vcf_hf_pole_tracking",
+      "description": "Zero-input self-oscillation at high cutoff CC15=120 to measure OTA GBW pole droop.",
+      "duration_s": 0.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 120
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.72,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_env_exp_a00_d44_r44",
+      "name": "VCA Env EXP A=0 D=44 R=44",
+      "category": "envelope_curvature_retrig",
+      "description": "Open-VCF C4 Triangle with VCA shape=exp, Att=0, Dec=44, Sus=48, Rel=44.",
+      "duration_s": 2.1,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 63,
+          "val": 0
+        },
+        {
+          "cc": 25,
+          "val": 0
+        },
+        {
+          "cc": 24,
+          "val": 44
+        },
+        {
+          "cc": 23,
+          "val": 48
+        },
+        {
+          "cc": 22,
+          "val": 44
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_env_exp_a36_d56_r56",
+      "name": "VCA Env EXP A=36 D=56 R=56",
+      "category": "envelope_curvature_retrig",
+      "description": "Open-VCF C4 Triangle with VCA shape=exp, Att=36, Dec=56, Sus=48, Rel=56.",
+      "duration_s": 2.1,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 63,
+          "val": 0
+        },
+        {
+          "cc": 25,
+          "val": 36
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 48
+        },
+        {
+          "cc": 22,
+          "val": 56
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_env_exp_a64_d72_r72",
+      "name": "VCA Env EXP A=64 D=72 R=72",
+      "category": "envelope_curvature_retrig",
+      "description": "Open-VCF C4 Triangle with VCA shape=exp, Att=64, Dec=72, Sus=48, Rel=72.",
+      "duration_s": 2.1,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 63,
+          "val": 0
+        },
+        {
+          "cc": 25,
+          "val": 64
+        },
+        {
+          "cc": 24,
+          "val": 72
+        },
+        {
+          "cc": 23,
+          "val": 48
+        },
+        {
+          "cc": 22,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_env_lin_a00_d44_r44",
+      "name": "VCA Env LIN A=0 D=44 R=44",
+      "category": "envelope_curvature_retrig",
+      "description": "Open-VCF C4 Triangle with VCA shape=lin, Att=0, Dec=44, Sus=48, Rel=44.",
+      "duration_s": 2.1,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 63,
+          "val": 127
+        },
+        {
+          "cc": 25,
+          "val": 0
+        },
+        {
+          "cc": 24,
+          "val": 44
+        },
+        {
+          "cc": 23,
+          "val": 48
+        },
+        {
+          "cc": 22,
+          "val": 44
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_env_lin_a36_d56_r56",
+      "name": "VCA Env LIN A=36 D=56 R=56",
+      "category": "envelope_curvature_retrig",
+      "description": "Open-VCF C4 Triangle with VCA shape=lin, Att=36, Dec=56, Sus=48, Rel=56.",
+      "duration_s": 2.1,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 63,
+          "val": 127
+        },
+        {
+          "cc": 25,
+          "val": 36
+        },
+        {
+          "cc": 24,
+          "val": 56
+        },
+        {
+          "cc": 23,
+          "val": 48
+        },
+        {
+          "cc": 22,
+          "val": 56
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_env_lin_a64_d72_r72",
+      "name": "VCA Env LIN A=64 D=72 R=72",
+      "category": "envelope_curvature_retrig",
+      "description": "Open-VCF C4 Triangle with VCA shape=lin, Att=64, Dec=72, Sus=48, Rel=72.",
+      "duration_s": 2.1,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 63,
+          "val": 127
+        },
+        {
+          "cc": 25,
+          "val": 64
+        },
+        {
+          "cc": 24,
+          "val": 72
+        },
+        {
+          "cc": 23,
+          "val": 48
+        },
+        {
+          "cc": 22,
+          "val": 72
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_env_midrel_retrig_gap035ms",
+      "name": "Mid-Release Retrigger Continuity Gap=35ms",
+      "category": "envelope_curvature_retrig",
+      "description": "1-voice Unison C4 Tri released at t=0.45s (Rel=74) and re-struck 35ms into release.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 25,
+          "val": 32
+        },
+        {
+          "cc": 24,
+          "val": 64
+        },
+        {
+          "cc": 23,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 74
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.4,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.485,
+          "dur": 0.65,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_env_midrel_retrig_gap095ms",
+      "name": "Mid-Release Retrigger Continuity Gap=95ms",
+      "category": "envelope_curvature_retrig",
+      "description": "1-voice Unison C4 Tri released at t=0.45s (Rel=74) and re-struck 95ms into release.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 25,
+          "val": 32
+        },
+        {
+          "cc": 24,
+          "val": 64
+        },
+        {
+          "cc": 23,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 74
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.4,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.545,
+          "dur": 0.65,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_env_midrel_retrig_gap210ms",
+      "name": "Mid-Release Retrigger Continuity Gap=210ms",
+      "category": "envelope_curvature_retrig",
+      "description": "1-voice Unison C4 Tri released at t=0.45s (Rel=74) and re-struck 210ms into release.",
+      "duration_s": 1.65,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 0
+        },
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 25,
+          "val": 32
+        },
+        {
+          "cc": 24,
+          "val": 64
+        },
+        {
+          "cc": 23,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 74
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.4,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.66,
+          "dur": 0.65,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_steal12_tri_open",
+      "name": "12-Note 8-Voice Overflow Steal (tri_open)",
+      "category": "voice_steal_transients",
+      "description": "12-note rapid arpeggio overflowing 8 voice cards under long release (tri_open).",
+      "duration_s": 2.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 78
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.18,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.16,
+          "dur": 0.18,
+          "note": 50,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.27,
+          "dur": 0.18,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.38,
+          "dur": 0.18,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.49,
+          "dur": 0.18,
+          "note": 57,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.6,
+          "dur": 0.18,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.71,
+          "dur": 0.18,
+          "note": 62,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.82,
+          "dur": 0.18,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.93,
+          "dur": 0.18,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.04,
+          "dur": 0.18,
+          "note": 69,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.18,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.26,
+          "dur": 0.18,
+          "note": 74,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_steal12_saw_open",
+      "name": "12-Note 8-Voice Overflow Steal (saw_open)",
+      "category": "voice_steal_transients",
+      "description": "12-note rapid arpeggio overflowing 8 voice cards under long release (saw_open).",
+      "duration_s": 2.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 78
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.18,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.16,
+          "dur": 0.18,
+          "note": 50,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.27,
+          "dur": 0.18,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.38,
+          "dur": 0.18,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.49,
+          "dur": 0.18,
+          "note": 57,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.6,
+          "dur": 0.18,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.71,
+          "dur": 0.18,
+          "note": 62,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.82,
+          "dur": 0.18,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.93,
+          "dur": 0.18,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.04,
+          "dur": 0.18,
+          "note": 69,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.18,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.26,
+          "dur": 0.18,
+          "note": 74,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_steal12_saw_vcf_res68",
+      "name": "12-Note 8-Voice Overflow Steal (saw_vcf_res68)",
+      "category": "voice_steal_transients",
+      "description": "12-note rapid arpeggio overflowing 8 voice cards under long release (saw_vcf_res68).",
+      "duration_s": 2.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 62
+        },
+        {
+          "cc": 16,
+          "val": 68
+        },
+        {
+          "cc": 22,
+          "val": 78
+        },
+        {
+          "cc": 18,
+          "val": 78
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.18,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.16,
+          "dur": 0.18,
+          "note": 50,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.27,
+          "dur": 0.18,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.38,
+          "dur": 0.18,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.49,
+          "dur": 0.18,
+          "note": 57,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.6,
+          "dur": 0.18,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.71,
+          "dur": 0.18,
+          "note": 62,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.82,
+          "dur": 0.18,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.93,
+          "dur": 0.18,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.04,
+          "dur": 0.18,
+          "note": 69,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.18,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.26,
+          "dur": 0.18,
+          "note": 74,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_steal12_selfosc_res120",
+      "name": "12-Note 8-Voice Overflow Steal (selfosc_res120)",
+      "category": "voice_steal_transients",
+      "description": "12-note rapid arpeggio overflowing 8 voice cards under long release (selfosc_res120).",
+      "duration_s": 2.15,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 52
+        },
+        {
+          "cc": 16,
+          "val": 120
+        },
+        {
+          "cc": 60,
+          "val": 127
+        },
+        {
+          "cc": 22,
+          "val": 78
+        },
+        {
+          "cc": 18,
+          "val": 78
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.18,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.16,
+          "dur": 0.18,
+          "note": 50,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.27,
+          "dur": 0.18,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.38,
+          "dur": 0.18,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.49,
+          "dur": 0.18,
+          "note": 57,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.6,
+          "dur": 0.18,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.71,
+          "dur": 0.18,
+          "note": 62,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.82,
+          "dur": 0.18,
+          "note": 64,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.93,
+          "dur": 0.18,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.04,
+          "dur": 0.18,
+          "note": 69,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.18,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.26,
+          "dur": 0.18,
+          "note": 74,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_selfosc_r2cut090",
+      "name": "14-Bit Semitone-Aligned Self-Osc R2 Cut=90",
+      "category": "exact_semitone_archetypes",
+      "description": "14-bit CC15=47/CC87=96 matched to OpenAM-R2 integer a_cutoff=90.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 47
+        },
+        {
+          "cc": 87,
+          "val": 96
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 90.0,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.82,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_selfosc_r2cut104",
+      "name": "14-Bit Semitone-Aligned Self-Osc R2 Cut=104",
+      "category": "exact_semitone_archetypes",
+      "description": "14-bit CC15=63/CC87=76 matched to OpenAM-R2 integer a_cutoff=104.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 63
+        },
+        {
+          "cc": 87,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 104.0,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.82,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_selfosc_r2cut119",
+      "name": "14-Bit Semitone-Aligned Self-Osc R2 Cut=119",
+      "category": "exact_semitone_archetypes",
+      "description": "14-bit CC15=80/CC87=24 matched to OpenAM-R2 integer a_cutoff=119.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 87,
+          "val": 24
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 119.0,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.82,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_selfosc_r2cut133",
+      "name": "14-Bit Semitone-Aligned Self-Osc R2 Cut=133",
+      "category": "exact_semitone_archetypes",
+      "description": "14-bit CC15=95/CC87=72 matched to OpenAM-R2 integer a_cutoff=133.",
+      "duration_s": 1.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 95
+        },
+        {
+          "cc": 87,
+          "val": 72
+        },
+        {
+          "cc": 16,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 133.0,
+        "a_resonance": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.82,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_audiomod_cut56_res00_am064",
+      "name": "Octave-Matched Saw Audio-Mod Cut=56 Res=0 AM=64",
+      "category": "exact_semitone_archetypes",
+      "description": "1:1 Saw->VCF exponential FM with Saw tap calibrated (CC27=18 <-> R2 AUDIO MOD=64).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 18
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.0,
+        "a_resonance": 0.0,
+        "a_audio_mod": 64.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_audiomod_cut56_res00_am127",
+      "name": "Octave-Matched Saw Audio-Mod Cut=56 Res=0 AM=127",
+      "category": "exact_semitone_archetypes",
+      "description": "1:1 Saw->VCF exponential FM with Saw tap calibrated (CC27=35 <-> R2 AUDIO MOD=127).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.0,
+        "a_resonance": 0.0,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_audiomod_cut56_res68_am064",
+      "name": "Octave-Matched Saw Audio-Mod Cut=56 Res=68 AM=64",
+      "category": "exact_semitone_archetypes",
+      "description": "1:1 Saw->VCF exponential FM with Saw tap calibrated (CC27=18 <-> R2 AUDIO MOD=64).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 68
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 18
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.0,
+        "a_resonance": 74.0,
+        "a_audio_mod": 64.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_audiomod_cut56_res68_am127",
+      "name": "Octave-Matched Saw Audio-Mod Cut=56 Res=68 AM=127",
+      "category": "exact_semitone_archetypes",
+      "description": "1:1 Saw->VCF exponential FM with Saw tap calibrated (CC27=35 <-> R2 AUDIO MOD=127).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 68
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.0,
+        "a_resonance": 74.0,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_audiomod_cut68_res00_am064",
+      "name": "Octave-Matched Saw Audio-Mod Cut=68 Res=0 AM=64",
+      "category": "exact_semitone_archetypes",
+      "description": "1:1 Saw->VCF exponential FM with Saw tap calibrated (CC27=18 <-> R2 AUDIO MOD=64).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 18
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 108.0,
+        "a_resonance": 0.0,
+        "a_audio_mod": 64.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_audiomod_cut68_res00_am127",
+      "name": "Octave-Matched Saw Audio-Mod Cut=68 Res=0 AM=127",
+      "category": "exact_semitone_archetypes",
+      "description": "1:1 Saw->VCF exponential FM with Saw tap calibrated (CC27=35 <-> R2 AUDIO MOD=127).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 0
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 108.0,
+        "a_resonance": 0.0,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_audiomod_cut68_res68_am064",
+      "name": "Octave-Matched Saw Audio-Mod Cut=68 Res=68 AM=64",
+      "category": "exact_semitone_archetypes",
+      "description": "1:1 Saw->VCF exponential FM with Saw tap calibrated (CC27=18 <-> R2 AUDIO MOD=64).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 68
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 18
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 108.0,
+        "a_resonance": 74.0,
+        "a_audio_mod": 64.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w3_exact_audiomod_cut68_res68_am127",
+      "name": "Octave-Matched Saw Audio-Mod Cut=68 Res=68 AM=127",
+      "category": "exact_semitone_archetypes",
+      "description": "1:1 Saw->VCF exponential FM with Saw tap calibrated (CC27=35 <-> R2 AUDIO MOD=127).",
+      "duration_s": 1.2,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 68
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 68
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 108.0,
+        "a_resonance": 74.0,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.98,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    }
+  ]
+}

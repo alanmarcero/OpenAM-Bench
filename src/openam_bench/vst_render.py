@@ -402,7 +402,7 @@ def _render_chunked_vst(
         if ev.kind == "cc" and profile.cc_mode == "vst_param":
             if ev.cc in profile.cc_to_vst_param:
                 param_events.append((ev.t, profile.cc_to_vst_param[ev.cc], ev.val))
-            elif profile.forward_unmapped_ccs:
+            elif profile.forward_unmapped_ccs or ev.cc in (1, 2, 4, 11, 64, 120, 121, 123):
                 midi_events.append((ev.t, ev.to_bytes()))
         else:
             midi_events.append((ev.t, ev.to_bytes()))

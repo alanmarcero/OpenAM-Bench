@@ -1,0 +1,2479 @@
+{
+  "id": "p800_wave8_final_ab_verification",
+  "name": "Pro-800 Wave 8 Upper-Register Drive/FM, Expressive Aftertouch/Wheels, Split-Velocity & Final 12-Phrase A/B Showcase",
+  "profile_id": "p800",
+  "description": "2..4.5 kHz resonant overdrive & high-register Filter FM, real-time Aftertouch/ModWheel/PitchBend ramps, split-velocity poly chords & CC64 sustain steal, and final physics-locked 12-phrase Musical A/B Showcase.",
+  "cases": [
+    {
+      "id": "cal_saw_c4_w8",
+      "name": "Calibration Open Saw C4",
+      "category": "calibration",
+      "description": "1-voice open-VCF Saw C4 baseline.",
+      "is_calibration": true,
+      "duration_s": 1.1,
+      "vst_setup_params": {
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_osc_1_shape": "Sawtooth"
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.9,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_drive_cut80_res76_soft",
+      "name": "Upper-Register Drive Cut=80 Res=76 (soft)",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "C3 Saw (soft) driving upper-register 4-pole formant Cut=80 (R2 119), Res=76.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 28
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Off",
+        "a_osc_mix": 0.0,
+        "a_osc_2_fine_tune": 0.0,
+        "a_cutoff": 119.0,
+        "a_resonance": 82.0,
+        "a_program_volume": 34.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_drive_cut80_res76_hot2saw",
+      "name": "Upper-Register Drive Cut=80 Res=76 (hot2saw)",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "C3 Saw (hot2saw) driving upper-register 4-pole formant Cut=80 (R2 119), Res=76.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 119.0,
+        "a_resonance": 82.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_drive_cut80_res96_soft",
+      "name": "Upper-Register Drive Cut=80 Res=96 (soft)",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "C3 Saw (soft) driving upper-register 4-pole formant Cut=80 (R2 119), Res=96.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 28
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Off",
+        "a_osc_mix": 0.0,
+        "a_osc_2_fine_tune": 0.0,
+        "a_cutoff": 119.0,
+        "a_resonance": 106.0,
+        "a_program_volume": 34.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_drive_cut80_res96_hot2saw",
+      "name": "Upper-Register Drive Cut=80 Res=96 (hot2saw)",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "C3 Saw (hot2saw) driving upper-register 4-pole formant Cut=80 (R2 119), Res=96.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 119.0,
+        "a_resonance": 106.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_drive_cut92_res76_soft",
+      "name": "Upper-Register Drive Cut=92 Res=76 (soft)",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "C3 Saw (soft) driving upper-register 4-pole formant Cut=92 (R2 130), Res=76.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 28
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 92
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Off",
+        "a_osc_mix": 0.0,
+        "a_osc_2_fine_tune": 0.0,
+        "a_cutoff": 130.0,
+        "a_resonance": 82.0,
+        "a_program_volume": 34.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_drive_cut92_res76_hot2saw",
+      "name": "Upper-Register Drive Cut=92 Res=76 (hot2saw)",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "C3 Saw (hot2saw) driving upper-register 4-pole formant Cut=92 (R2 130), Res=76.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 92
+        },
+        {
+          "cc": 16,
+          "val": 76
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 130.0,
+        "a_resonance": 82.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_drive_cut92_res96_soft",
+      "name": "Upper-Register Drive Cut=92 Res=96 (soft)",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "C3 Saw (soft) driving upper-register 4-pole formant Cut=92 (R2 130), Res=96.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 28
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 0
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 92
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Off",
+        "a_osc_mix": 0.0,
+        "a_osc_2_fine_tune": 0.0,
+        "a_cutoff": 130.0,
+        "a_resonance": 106.0,
+        "a_program_volume": 34.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_drive_cut92_res96_hot2saw",
+      "name": "Upper-Register Drive Cut=92 Res=96 (hot2saw)",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "C3 Saw (hot2saw) driving upper-register 4-pole formant Cut=92 (R2 130), Res=96.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 127
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 14,
+          "val": 65
+        },
+        {
+          "cc": 15,
+          "val": 92
+        },
+        {
+          "cc": 16,
+          "val": 96
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 6.0,
+        "a_cutoff": 130.0,
+        "a_resonance": 106.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 48,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_audiomod_c4_cut80_res48",
+      "name": "High-Register 1:1 Filter-FM C4 Cut=80 Res=48",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "High-register C4 1:1 Saw -> VCF exponential FM (+1.0 oct) at Cut=80, Res=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 16,
+          "val": 48
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 119.0,
+        "a_resonance": 52.0,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_audiomod_c4_cut80_res88",
+      "name": "High-Register 1:1 Filter-FM C4 Cut=80 Res=88",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "High-register C4 1:1 Saw -> VCF exponential FM (+1.0 oct) at Cut=80, Res=88.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 80
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 119.0,
+        "a_resonance": 96.0,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_audiomod_c5_cut92_res48",
+      "name": "High-Register 1:1 Filter-FM C5 Cut=92 Res=48",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "High-register C5 1:1 Saw -> VCF exponential FM (+1.0 oct) at Cut=92, Res=48.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 92
+        },
+        {
+          "cc": 16,
+          "val": 48
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 130.0,
+        "a_resonance": 52.0,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_hf_audiomod_c5_cut92_res88",
+      "name": "High-Register 1:1 Filter-FM C5 Cut=92 Res=88",
+      "category": "hf_resonant_drive_and_fm",
+      "description": "High-register C5 1:1 Saw -> VCF exponential FM (+1.0 oct) at Cut=92, Res=88.",
+      "duration_s": 1.25,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 92
+        },
+        {
+          "cc": 16,
+          "val": 88
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 130.0,
+        "a_resonance": 96.0,
+        "a_audio_mod": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.0,
+          "note": 72,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_expr_aftertouch_to_vcf_res72",
+      "name": "Channel Aftertouch Ramp -> 4-Pole VCF Cutoff (Res=72)",
+      "category": "expressive_aftertouch_wheels",
+      "description": "2.4s C2 Saw with Channel Aftertouch ramping 0->127->0 into VCF Aftertouch CC40=112 (Cut=36, Res=72).",
+      "duration_s": 2.65,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 36
+        },
+        {
+          "cc": 16,
+          "val": 72
+        },
+        {
+          "cc": 40,
+          "val": 112
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 79.0,
+        "a_resonance": 78.0,
+        "a_pressure_destination": "Cutoff",
+        "a_pressure_amount": 72.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.4,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "aftertouch_ramp",
+          "t": 0.15,
+          "t_end": 1.25,
+          "start": 0,
+          "end": 127,
+          "steps": 36
+        },
+        {
+          "type": "aftertouch_ramp",
+          "t": 1.3,
+          "t_end": 2.35,
+          "start": 127,
+          "end": 0,
+          "steps": 36
+        }
+      ]
+    },
+    {
+      "id": "w8_expr_aftertouch_to_vca_swell",
+      "name": "Channel Aftertouch Ramp -> VCA Swell",
+      "category": "expressive_aftertouch_wheels",
+      "description": "2.4s C3 Cm7 chord with Channel Aftertouch ramping 0->127->0 into VCA Aftertouch CC39=112.",
+      "duration_s": 2.65,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 82
+        },
+        {
+          "cc": 23,
+          "val": 36
+        },
+        {
+          "cc": 39,
+          "val": 112
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 121.0,
+        "a_amp_env_sustain": 36.0,
+        "a_pressure_destination": "VCA",
+        "a_pressure_amount": 90.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 58,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 63,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 2.45,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.45,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.45,
+          "note": 58,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.45,
+          "note": 63,
+          "vel": 0
+        },
+        {
+          "type": "aftertouch_ramp",
+          "t": 0.15,
+          "t_end": 1.25,
+          "start": 0,
+          "end": 127,
+          "steps": 36
+        },
+        {
+          "type": "aftertouch_ramp",
+          "t": 1.3,
+          "t_end": 2.35,
+          "start": 127,
+          "end": 0,
+          "steps": 36
+        }
+      ]
+    },
+    {
+      "id": "w8_expr_aftertouch_to_lfo_vibrato",
+      "name": "Channel Aftertouch Ramp -> LFO Vibrato Depth",
+      "category": "expressive_aftertouch_wheels",
+      "description": "2.4s C4 Triangle lead with Aftertouch -> LFO Pitch Vibrato (CC41=96, LFO->Freq CC74=127, Speed CC28=76).",
+      "duration_s": 2.65,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 74,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 76
+        },
+        {
+          "cc": 29,
+          "val": 0
+        },
+        {
+          "cc": 41,
+          "val": 96
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_program_volume": 127.0,
+        "a_lfo_1_frequency": 90.0,
+        "a_lfo_1_destination": "Osc All Freq",
+        "a_lfo_1_amount": 0.0,
+        "a_pressure_destination": "LFO 1 Amount",
+        "a_pressure_amount": 42.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.4,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "aftertouch_ramp",
+          "t": 0.15,
+          "t_end": 1.3,
+          "start": 0,
+          "end": 127,
+          "steps": 36
+        },
+        {
+          "type": "aftertouch_ramp",
+          "t": 1.35,
+          "t_end": 2.35,
+          "start": 127,
+          "end": 0,
+          "steps": 36
+        }
+      ]
+    },
+    {
+      "id": "w8_expr_modwheel_lfo_filter_trem",
+      "name": "Mod Wheel (CC 1) Ramp -> LFO Filter Wah",
+      "category": "expressive_aftertouch_wheels",
+      "description": "2.4s C3 Saw chord with Mod Wheel CC1 ramping 0->127->0 scaling LFO -> Filter wah.",
+      "duration_s": 2.65,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 75,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 74
+        },
+        {
+          "cc": 29,
+          "val": 0
+        },
+        {
+          "cc": 67,
+          "val": 108
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.0,
+        "a_resonance": 70.0,
+        "a_lfo_1_frequency": 88.0,
+        "a_lfo_1_destination": "Cutoff",
+        "a_lfo_1_amount": 0.0,
+        "a_mod_wheel_destination": "LFO 1 Amount",
+        "a_mod_wheel_amount": 72.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 2.45,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.45,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.45,
+          "note": 60,
+          "vel": 0
+        },
+        {
+          "type": "cc_ramp",
+          "t": 0.15,
+          "t_end": 1.3,
+          "cc": 1,
+          "start": 0,
+          "end": 127,
+          "steps": 36
+        },
+        {
+          "type": "cc_ramp",
+          "t": 1.35,
+          "t_end": 2.35,
+          "cc": 1,
+          "start": 127,
+          "end": 0,
+          "steps": 36
+        }
+      ]
+    },
+    {
+      "id": "w8_expr_pitchbend_14bit_lead",
+      "name": "14-Bit Pitch-Bend Ramp Up/Down Unison Lead",
+      "category": "expressive_aftertouch_wheels",
+      "description": "Smooth 14-bit pitch-bend up/down sweep (8192 -> 16383 -> 0 -> 8192) on 4-voice Unison lead.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 14
+        },
+        {
+          "cc": 15,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "4",
+        "a_unison_detune": 5.0,
+        "a_pitchbend_range": 2.0,
+        "a_cutoff": 126.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 2.2,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend_ramp",
+          "t": 0.2,
+          "t_end": 0.85,
+          "start": 8192,
+          "end": 16383,
+          "steps": 40
+        },
+        {
+          "type": "pitch_bend_ramp",
+          "t": 0.9,
+          "t_end": 1.65,
+          "start": 16383,
+          "end": 0,
+          "steps": 48
+        },
+        {
+          "type": "pitch_bend_ramp",
+          "t": 1.7,
+          "t_end": 2.15,
+          "start": 0,
+          "end": 8192,
+          "steps": 32
+        }
+      ]
+    },
+    {
+      "id": "w8_poly_splitvel_top_bright_cmaj9",
+      "name": "Split-Velocity Poly Chord: Soft Bass (v36) + Bright Lead Top (v126)",
+      "category": "poly_velocity_and_sustain",
+      "description": "5-voice Cmaj9 where low accompaniment is soft/warm (vel=36) while top B4/D5 melody sparkles bright (vel=126) via per-voice VCF+VCA velocity.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 38
+        },
+        {
+          "cc": 16,
+          "val": 36
+        },
+        {
+          "cc": 17,
+          "val": 106
+        },
+        {
+          "cc": 31,
+          "val": 88
+        },
+        {
+          "cc": 32,
+          "val": 116
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 81.0,
+        "a_resonance": 38.0,
+        "a_lpf_env_amount": 0.0,
+        "a_lpf_velocity": 88.0,
+        "a_amp_env_amount": 38.0,
+        "a_amp_velocity": 89.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.55,
+          "note": 36,
+          "vel": 36
+        },
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.55,
+          "note": 48,
+          "vel": 40
+        },
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.55,
+          "note": 52,
+          "vel": 44
+        },
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.55,
+          "note": 59,
+          "vel": 124
+        },
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.55,
+          "note": 62,
+          "vel": 127
+        }
+      ]
+    },
+    {
+      "id": "w8_poly_splitvel_bass_accent_cmaj9",
+      "name": "Split-Velocity Poly Chord: Accented Bass (v127) + Velvet Upper Pad (v36)",
+      "category": "poly_velocity_and_sustain",
+      "description": "Inverted velocity voicing: C2/C3 bass strikes hot (vel=127) while upper E3/B3/D4 pad stays soft/dark (vel=36).",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 38
+        },
+        {
+          "cc": 16,
+          "val": 36
+        },
+        {
+          "cc": 17,
+          "val": 106
+        },
+        {
+          "cc": 31,
+          "val": 88
+        },
+        {
+          "cc": 32,
+          "val": 116
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 81.0,
+        "a_resonance": 38.0,
+        "a_lpf_env_amount": 0.0,
+        "a_lpf_velocity": 88.0,
+        "a_amp_env_amount": 38.0,
+        "a_amp_velocity": 89.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.55,
+          "note": 36,
+          "vel": 127
+        },
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.55,
+          "note": 48,
+          "vel": 122
+        },
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.55,
+          "note": 52,
+          "vel": 38
+        },
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.55,
+          "note": 59,
+          "vel": 36
+        },
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 1.55,
+          "note": 62,
+          "vel": 34
+        }
+      ]
+    },
+    {
+      "id": "w8_poly_sustain_pedal_10note_arp_release",
+      "name": "Sustain Pedal (CC 64) 10-Note 8-Voice Damper Hold & Pedal-Up Release",
+      "category": "poly_velocity_and_sustain",
+      "description": "CC64=127 holds 10 staccato arpeggiated notes across 8 analog voices (stealing 2 oldest), then CC64=0 releases all 8 together.",
+      "duration_s": 2.35,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 24
+        },
+        {
+          "cc": 22,
+          "val": 42
+        },
+        {
+          "cc": 18,
+          "val": 42
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 115.0,
+        "a_resonance": 26.0,
+        "a_amp_env_release": 38.0,
+        "a_lpf_env_release": 38.0
+      },
+      "events": [
+        {
+          "type": "cc",
+          "t": 0.02,
+          "cc": 64,
+          "val": 127
+        },
+        {
+          "type": "note",
+          "t": 0.06,
+          "dur": 0.08,
+          "note": 36,
+          "vel": 96
+        },
+        {
+          "type": "note",
+          "t": 0.2,
+          "dur": 0.08,
+          "note": 43,
+          "vel": 96
+        },
+        {
+          "type": "note",
+          "t": 0.34,
+          "dur": 0.08,
+          "note": 48,
+          "vel": 96
+        },
+        {
+          "type": "note",
+          "t": 0.48,
+          "dur": 0.08,
+          "note": 52,
+          "vel": 96
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.08,
+          "note": 55,
+          "vel": 96
+        },
+        {
+          "type": "note",
+          "t": 0.76,
+          "dur": 0.08,
+          "note": 59,
+          "vel": 96
+        },
+        {
+          "type": "note",
+          "t": 0.9,
+          "dur": 0.08,
+          "note": 62,
+          "vel": 96
+        },
+        {
+          "type": "note",
+          "t": 1.04,
+          "dur": 0.08,
+          "note": 64,
+          "vel": 96
+        },
+        {
+          "type": "note",
+          "t": 1.18,
+          "dur": 0.08,
+          "note": 67,
+          "vel": 96
+        },
+        {
+          "type": "note",
+          "t": 1.32,
+          "dur": 0.08,
+          "note": 71,
+          "vel": 96
+        },
+        {
+          "type": "cc",
+          "t": 1.7,
+          "cc": 64,
+          "val": 0
+        }
+      ]
+    },
+    {
+      "id": "w8_ab01_analog_saw_arp_open",
+      "name": "Final A/B 01: Open Analog Saw Arpeggio (Cm9)",
+      "category": "final_ab_showcase",
+      "description": "8-note ascending Cm9 open Sawtooth arpeggio C3..D5.",
+      "duration_s": 2.05,
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_cutoff": 164.0,
+        "a_resonance": 0.0,
+        "a_amp_env_release": 28.0
+      },
+      "setup_ccs": [
+        {
+          "cc": 22,
+          "val": 28
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.2,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.27,
+          "dur": 0.2,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.49,
+          "dur": 0.2,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.71,
+          "dur": 0.2,
+          "note": 62,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.93,
+          "dur": 0.2,
+          "note": 63,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.15,
+          "dur": 0.2,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.37,
+          "dur": 0.2,
+          "note": 70,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.59,
+          "dur": 0.32,
+          "note": 74,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_ab02_diode_tri_bell_melody",
+      "name": "Final A/B 02: Diode-Folder Triangle Bell Phrase",
+      "category": "final_ab_showcase",
+      "description": "6-note analog rounded-triangle bell melody C4..G5 with decay tail.",
+      "duration_s": 2.15,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 49,
+          "val": 127
+        },
+        {
+          "cc": 24,
+          "val": 52
+        },
+        {
+          "cc": 23,
+          "val": 32
+        },
+        {
+          "cc": 22,
+          "val": 44
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Triangle",
+        "a_cutoff": 164.0,
+        "a_program_volume": 127.0,
+        "a_amp_env_decay": 48.0,
+        "a_amp_env_sustain": 32.0,
+        "a_amp_env_release": 40.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.24,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.33,
+          "dur": 0.24,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.61,
+          "dur": 0.24,
+          "note": 72,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.89,
+          "dur": 0.24,
+          "note": 74,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.17,
+          "dur": 0.24,
+          "note": 75,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.45,
+          "dur": 0.48,
+          "note": 79,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_ab03_warm_dual_saw_fifth_riff",
+      "name": "Final A/B 03: Low-IMD Dual-Saw Fifth Bass Riff",
+      "category": "final_ab_showcase",
+      "description": "4-note dual-saw fifth bass riff (C2-Eb2-F2-G2) through warm 4-pole Cut=72.",
+      "duration_s": 2.05,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 88
+        },
+        {
+          "cc": 12,
+          "val": 88
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 71
+        },
+        {
+          "cc": 14,
+          "val": 64
+        },
+        {
+          "cc": 15,
+          "val": 72
+        },
+        {
+          "cc": 16,
+          "val": 0
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Sawtooth",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_2_freq": "G2",
+        "a_osc_mix": 64.0,
+        "a_osc_2_fine_tune": 3.0,
+        "a_cutoff": 112.0,
+        "a_resonance": 0.0,
+        "a_program_volume": 118.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.4,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.5,
+          "dur": 0.4,
+          "note": 39,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.95,
+          "dur": 0.4,
+          "note": 41,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.4,
+          "dur": 0.48,
+          "note": 43,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_ab04_velvet_4pole_brass_chords",
+      "name": "Final A/B 04: Velvet 4-Pole Poly Brass Swell (Cm7 -> Abmaj7)",
+      "category": "final_ab_showcase",
+      "description": "Two 4-voice polyphonic brass chords swelling through 4-pole filter envelope.",
+      "duration_s": 2.45,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 42
+        },
+        {
+          "cc": 16,
+          "val": 20
+        },
+        {
+          "cc": 17,
+          "val": 96
+        },
+        {
+          "cc": 21,
+          "val": 32
+        },
+        {
+          "cc": 20,
+          "val": 64
+        },
+        {
+          "cc": 19,
+          "val": 72
+        },
+        {
+          "cc": 25,
+          "val": 18
+        },
+        {
+          "cc": 22,
+          "val": 36
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 85.0,
+        "a_resonance": 22.0,
+        "a_lpf_env_amount": 48.0,
+        "a_lpf_env_attack": 26.0,
+        "a_lpf_env_decay": 60.0,
+        "a_lpf_env_sustain": 72.0,
+        "a_amp_env_attack": 14.0,
+        "a_amp_env_release": 34.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 58,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 63,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.0,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.0,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.0,
+          "note": 58,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.0,
+          "note": 63,
+          "vel": 0
+        },
+        {
+          "type": "note_on",
+          "t": 1.15,
+          "note": 44,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 1.15,
+          "note": 51,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 1.15,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 1.15,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 44,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 51,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 2.2,
+          "note": 60,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w8_ab05_resonant_acid_bassline",
+      "name": "Final A/B 05: Resonant 4-Pole Acid Bassline",
+      "category": "final_ab_showcase",
+      "description": "6-note snappy 4-pole resonant acid bassline (C2-C3-G2-Bb2-C2-Eb2).",
+      "duration_s": 1.95,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 36
+        },
+        {
+          "cc": 16,
+          "val": 64
+        },
+        {
+          "cc": 17,
+          "val": 106
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 34
+        },
+        {
+          "cc": 19,
+          "val": 16
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 79.0,
+        "a_resonance": 70.0,
+        "a_lpf_env_amount": 64.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 32.0,
+        "a_lpf_env_sustain": 16.0,
+        "a_program_volume": 122.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.22,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.33,
+          "dur": 0.22,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.61,
+          "dur": 0.22,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.89,
+          "dur": 0.22,
+          "note": 46,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.17,
+          "dur": 0.22,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.45,
+          "dur": 0.32,
+          "note": 39,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_ab06_selfosc_whistle_melody",
+      "name": "Final A/B 06: Semitone-Locked 4-Pole Self-Oscillating Sine Lead",
+      "category": "final_ab_showcase",
+      "description": "4-note 100%-keytracked self-oscillating filter whistle melody locked to <5 cents with 2.5 ms onset.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 57
+        },
+        {
+          "cc": 87,
+          "val": 40
+        },
+        {
+          "cc": 16,
+          "val": 127
+        },
+        {
+          "cc": 60,
+          "val": 127
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 39.0,
+        "a_resonance": 127.0,
+        "a_lpf_key_amount": 64.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.35,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.45,
+          "dur": 0.35,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.85,
+          "dur": 0.35,
+          "note": 65,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.25,
+          "dur": 0.42,
+          "note": 63,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_ab07_audiomod_filter_fm_growl",
+      "name": "Final A/B 07: 1:1 Audio-Rate Filter-FM Growl Riff",
+      "category": "final_ab_showcase",
+      "description": "4-note 1:1 Saw -> VCF exponential Filter-FM (+1.0 oct) growl bass riff.",
+      "duration_s": 1.95,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 56
+        },
+        {
+          "cc": 87,
+          "val": 0
+        },
+        {
+          "cc": 16,
+          "val": 48
+        },
+        {
+          "cc": 56,
+          "val": 127
+        },
+        {
+          "cc": 27,
+          "val": 35
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 97.0,
+        "a_resonance": 52.0,
+        "a_audio_mod": 127.0,
+        "a_program_volume": 116.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.38,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.48,
+          "dur": 0.38,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.91,
+          "dur": 0.38,
+          "note": 39,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.34,
+          "dur": 0.44,
+          "note": 41,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_ab08_pwm_chorus_pad_chord",
+      "name": "Final A/B 08: Dynamic LFO -> PWM Cmaj7 Pulse Pad",
+      "category": "final_ab_showcase",
+      "description": "4-voice Cmaj7 Pulse chord with warm LFO -> PWM animation.",
+      "duration_s": 2.05,
+      "setup_ccs": [
+        {
+          "cc": 48,
+          "val": 0
+        },
+        {
+          "cc": 50,
+          "val": 127
+        },
+        {
+          "cc": 10,
+          "val": 64
+        },
+        {
+          "cc": 76,
+          "val": 127
+        },
+        {
+          "cc": 28,
+          "val": 64
+        },
+        {
+          "cc": 29,
+          "val": 68
+        },
+        {
+          "cc": 15,
+          "val": 80
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Pulse",
+        "a_osc_1_shape_mod": 50.0,
+        "a_cutoff": 119.0,
+        "a_lfo_1_frequency": 74.0,
+        "a_lfo_1_amount": 58.0,
+        "a_lfo_1_destination": "Osc 1 Shape"
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 59,
+          "vel": 0
+        }
+      ]
+    },
+    {
+      "id": "w8_ab09_unison8_super_lead",
+      "name": "Final A/B 09: 8-Voice Analog Unison Anthem Lead",
+      "category": "final_ab_showcase",
+      "description": "4-note 8-voice Analog Unison lead (C3-G3-Bb3-C4) with non-uniform card dispersion.",
+      "duration_s": 2.05,
+      "setup_ccs": [
+        {
+          "cc": 65,
+          "val": 127
+        },
+        {
+          "cc": 36,
+          "val": 18
+        },
+        {
+          "cc": 15,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_unison": true,
+        "a_unison_mode": "8",
+        "a_unison_detune": 7.0,
+        "a_unison_width": 0.0,
+        "a_cutoff": 126.0,
+        "a_program_volume": 115.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.4,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.5,
+          "dur": 0.4,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.95,
+          "dur": 0.4,
+          "note": 58,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.4,
+          "dur": 0.48,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_ab10_zap_percussion_kicks",
+      "name": "Final A/B 10: 4-Pole Self-Oscillating Analog Zap Kicks",
+      "category": "final_ab_showcase",
+      "description": "4-hit zero-input 4-pole filter kick/zap pattern with matched decay envelope.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 9,
+          "val": 0,
+          "name": "Osc A Vol = 0"
+        },
+        {
+          "cc": 81,
+          "val": 0,
+          "name": "Osc A Vol LSB = 0"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "Osc B Vol = 0"
+        },
+        {
+          "cc": 84,
+          "val": 0,
+          "name": "Osc B Vol LSB = 0"
+        },
+        {
+          "cc": 48,
+          "val": 0,
+          "name": "Osc A Saw = OFF"
+        },
+        {
+          "cc": 49,
+          "val": 0,
+          "name": "Osc A Tri = OFF"
+        },
+        {
+          "cc": 50,
+          "val": 0,
+          "name": "Osc A Sq = OFF"
+        },
+        {
+          "cc": 51,
+          "val": 0,
+          "name": "Osc B Saw = OFF"
+        },
+        {
+          "cc": 52,
+          "val": 0,
+          "name": "Osc B Tri = OFF"
+        },
+        {
+          "cc": 53,
+          "val": 0,
+          "name": "Osc B Sq = OFF"
+        },
+        {
+          "cc": 15,
+          "val": 18
+        },
+        {
+          "cc": 16,
+          "val": 122
+        },
+        {
+          "cc": 17,
+          "val": 114
+        },
+        {
+          "cc": 21,
+          "val": 0
+        },
+        {
+          "cc": 20,
+          "val": 22
+        },
+        {
+          "cc": 19,
+          "val": 0
+        },
+        {
+          "cc": 18,
+          "val": 22
+        },
+        {
+          "cc": 22,
+          "val": 26
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_shape": "Off",
+        "a_noise": 0.0,
+        "a_cutoff": 48.0,
+        "a_resonance": 125.0,
+        "a_lpf_env_amount": 96.0,
+        "a_lpf_env_attack": 0.0,
+        "a_lpf_env_decay": 26.0,
+        "a_lpf_env_sustain": 0.0,
+        "a_amp_env_decay": 30.0,
+        "a_amp_env_sustain": 0.0,
+        "a_amp_env_release": 28.0,
+        "a_program_volume": 127.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.48,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.91,
+          "dur": 0.28,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.34,
+          "dur": 0.32,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_ab11_hard_sync_screamer",
+      "name": "Final A/B 11: Ratio-Locked (+19 st) Hard-Sync Lead Riff",
+      "category": "final_ab_showcase",
+      "description": "3-note Hard-Sync lead riff with exact 3:1 (+19 st, G3 over C2) slave-to-master harmonic ratio.",
+      "duration_s": 1.85,
+      "setup_ccs": [
+        {
+          "cc": 68,
+          "val": 64
+        },
+        {
+          "cc": 8,
+          "val": 83
+        },
+        {
+          "cc": 9,
+          "val": 127
+        },
+        {
+          "cc": 48,
+          "val": 127
+        },
+        {
+          "cc": 69,
+          "val": 64
+        },
+        {
+          "cc": 11,
+          "val": 64
+        },
+        {
+          "cc": 12,
+          "val": 0
+        },
+        {
+          "cc": 51,
+          "val": 127
+        },
+        {
+          "cc": 54,
+          "val": 127
+        },
+        {
+          "cc": 15,
+          "val": 88
+        }
+      ],
+      "vst_setup_params": {
+        "a_osc_1_freq": "G3",
+        "a_osc_2_freq": "C2",
+        "a_osc_2_shape": "Sawtooth",
+        "a_osc_sync": true,
+        "a_cutoff": 126.0
+      },
+      "events": [
+        {
+          "type": "note",
+          "t": 0.05,
+          "dur": 0.48,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 0.58,
+          "dur": 0.48,
+          "note": 51,
+          "vel": 100
+        },
+        {
+          "type": "note",
+          "t": 1.11,
+          "dur": 0.56,
+          "note": 55,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "w8_ab12_full_8voice_grand_chord",
+      "name": "Final A/B 12: 8-Voice Full Summing Bus Cmaj9 Grand Chord",
+      "category": "final_ab_showcase",
+      "description": "8-voice full-range Cmaj9 analog summing bus chord through warm Cut=76.",
+      "duration_s": 2.05,
+      "setup_ccs": [
+        {
+          "cc": 15,
+          "val": 76
+        },
+        {
+          "cc": 16,
+          "val": 24
+        }
+      ],
+      "vst_setup_params": {
+        "a_cutoff": 115.0,
+        "a_resonance": 26.0
+      },
+      "events": [
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 36,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 43,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 52,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 55,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 59,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 62,
+          "vel": 100
+        },
+        {
+          "type": "note_on",
+          "t": 0.05,
+          "note": 67,
+          "vel": 100
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 36,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 43,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 48,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 52,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 55,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 59,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 62,
+          "vel": 0
+        },
+        {
+          "type": "note_off",
+          "t": 1.8,
+          "note": 67,
+          "vel": 0
+        }
+      ]
+    }
+  ]
+}

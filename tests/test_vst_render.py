@@ -89,3 +89,13 @@ def test_apply_vst_param_value_rejects_numeric_on_string_choice() -> None:
 
     with pytest.raises(ValueError, match="Invalid choice"):
         _apply_vst_param_value(plugin, "unison_detune", "99 CT")
+
+
+def test_vst_param_mode_forwards_standard_performance_ccs() -> None:
+    profile = load_profile(REPO_ROOT / "profiles" / "p800.json")
+    if not Path(profile.vst3_path).exists():
+        pytest.skip(f"Local VST3 not built at {profile.vst3_path}")
+
+    suite = load_suite(REPO_ROOT / "suites" / "p800_wave8_final_ab_verification.json", default_channel=profile.midi_channel)
+    sustain_cases = [c for c in suite.cases if c.id == "w8_poly_sustain_pedal_10note_arp_release"]
+    assert len(sustain_cases) == 1
