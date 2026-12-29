@@ -94,3 +94,7 @@ uv run openam-bench preset-summary --profile sh01a --suite sh01a_all64_full
 ```powershell
 uv run --extra dev pytest
 ```
+
+## License
+
+Released under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. See [LICENSE](LICENSE) and [THIRD_PARTY.md](THIRD_PARTY.md).
