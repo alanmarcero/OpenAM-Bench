@@ -78,6 +78,13 @@ def _apply_cc_as_vst_param(plugin: Any, mapping: CcParamMap, cc_val: int) -> Non
         setattr(plugin, mapping.param, float(max(lo_i, min(hi_i, v))))
         return
 
+    if mapping.mode == "u8_cc2x":
+        prm = 255 if v >= 127 else v * 2
+        if mapping.invert:
+            prm = 255 - prm
+        param.raw_value = float(prm / 255.0)
+        return
+
     if mapping.mode == "choice_raw":
         choices = mapping.choices if mapping.choices else tuple(param.valid_values)
         n = len(choices)

@@ -9,6 +9,7 @@
   "pre_roll_s": 0.15,
   "post_roll_s": 0.25,
   "mono_hardware": true,
+  "appdata_state_dir": "OpenAM-08",
   "default_midi_port_hint": "Focusrite",
   "patch_dir": "C:\\Users\\Alan\\Development\\OpenAM08\\patches",
   "notes": "Verified directly against physical JP-08 hardware via Focusrite USB MIDI/Audio @ 44.1 kHz (PHONES out -> Focusrite Input 2 mono). Discrete switches CC 12/15/17/19/20/21/24/27/29/46/55/57/82/83/86/87/91/93 use raw integer indices 0..N-1 on JP-08; CC 65 Portamento Sw uses standard MIDI boolean (0=OFF, 64..127=ON); CC 93=0 clears hidden per-patch chorus after every Program Change.",

@@ -1,0 +1,3878 @@
+{
+  "id": "sh01a_dynamic_lfo_ir3109",
+  "name": "SH-01A Fast LFO (ORIG 35.9 Hz & ADV 143.3 Hz) & Dynamic IR3109 Transient Suite",
+  "profile_id": "sh01a",
+  "description": "56-case hardware-in-the-loop suite probing fast ORIGINAL/ADVANCED LFO CV-bus transfer, FM sidebands, LFO envelope pumping, 15-50 ms IR3109 zap kicks, up/down acid chirps, 2-8 kHz sub-Hopf Q, hot mixer drive, and 14-bit Bender/CC74 whips.",
+  "cases": [
+    {
+      "id": "cal_init_saw_c4_dyn",
+      "name": "Calibration: Open Saw C4",
+      "category": "calibration",
+      "description": "Open-filter sawtooth at C4 (MIDI 60) establishing gain trim, onset latency, and harmonic baseline.",
+      "is_calibration": true,
+      "duration_s": 1.15,
+      "analysis_window": [
+        0.06,
+        0.82
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.86,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vcf_saw_r127_res096",
+      "name": "Fast ORIG LFO (SAW 35.9 Hz) -> VCF Res=96 C2 Saw",
+      "category": "fast_lfo_original",
+      "description": "Max-rate ORIGINAL SAW LFO (35.86 Hz) modulating near-Hopf IR3109 ladder (Cut=62, Res=96, VCF Mod=84).",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "LFO Wave = SAW"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127 (35.86 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCFRes = 96"
+        },
+        {
+          "cc": 25,
+          "val": 84,
+          "name": "VCF Mod = 84"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vcf_revsaw_r127_res096",
+      "name": "Fast ORIG LFO (REV SAW 35.9 Hz) -> VCF Res=96 C2 Saw",
+      "category": "fast_lfo_original",
+      "description": "Max-rate ORIGINAL REV SAW LFO (35.86 Hz) modulating near-Hopf IR3109 ladder (Cut=62, Res=96, VCF Mod=84).",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 1,
+          "name": "LFO Wave = REV SAW"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127 (35.86 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCFRes = 96"
+        },
+        {
+          "cc": 25,
+          "val": 84,
+          "name": "VCF Mod = 84"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vcf_tri_r127_res096",
+      "name": "Fast ORIG LFO (TRIANGLE 35.9 Hz) -> VCF Res=96 C2 Saw",
+      "category": "fast_lfo_original",
+      "description": "Max-rate ORIGINAL TRIANGLE LFO (35.86 Hz) modulating near-Hopf IR3109 ladder (Cut=62, Res=96, VCF Mod=84).",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 2,
+          "name": "LFO Wave = TRIANGLE"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127 (35.86 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCFRes = 96"
+        },
+        {
+          "cc": 25,
+          "val": 84,
+          "name": "VCF Mod = 84"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vcf_sqr_r127_res096",
+      "name": "Fast ORIG LFO (SQUARE 35.9 Hz) -> VCF Res=96 C2 Saw",
+      "category": "fast_lfo_original",
+      "description": "Max-rate ORIGINAL SQUARE LFO (35.86 Hz) modulating near-Hopf IR3109 ladder (Cut=62, Res=96, VCF Mod=84).",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127 (35.86 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCFRes = 96"
+        },
+        {
+          "cc": 25,
+          "val": 84,
+          "name": "VCF Mod = 84"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vcf_rnd_r127_res096",
+      "name": "Fast ORIG LFO (RANDOM 35.9 Hz) -> VCF Res=96 C2 Saw",
+      "category": "fast_lfo_original",
+      "description": "Max-rate ORIGINAL RANDOM LFO (35.86 Hz) modulating near-Hopf IR3109 ladder (Cut=62, Res=96, VCF Mod=84).",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 4,
+          "name": "LFO Wave = RANDOM"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127 (35.86 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCFRes = 96"
+        },
+        {
+          "cc": 25,
+          "val": 84,
+          "name": "VCF Mod = 84"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vcf_nse_r127_res096",
+      "name": "Fast ORIG LFO (NOISE 35.9 Hz) -> VCF Res=96 C2 Saw",
+      "category": "fast_lfo_original",
+      "description": "Max-rate ORIGINAL NOISE LFO (35.86 Hz) modulating near-Hopf IR3109 ladder (Cut=62, Res=96, VCF Mod=84).",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 5,
+          "name": "LFO Wave = NOISE"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127 (35.86 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 62,
+          "name": "VCF Cutoff = 62"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCFRes = 96"
+        },
+        {
+          "cc": 25,
+          "val": 84,
+          "name": "VCF Mod = 84"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vcf_selfosc_sqr_r112",
+      "name": "Fast ORIG SQUARE (21.6 Hz) -> Self-Osc VCF FM",
+      "category": "fast_lfo_original",
+      "description": "Pure self-oscillating IR3109 sine carrier (Saw=0, Res=127, Cut=72) FM-modulated by ORIGINAL SQUARE (21.6 Hz) to measure raw CV edge slew.",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 112,
+          "name": "LFO Rate = 112"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "VCF Cutoff = 72"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 25,
+          "val": 48,
+          "name": "VCF Mod = 48"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vcf_selfosc_sqr_r127",
+      "name": "Fast ORIG SQUARE (35.9 Hz) -> Self-Osc VCF FM",
+      "category": "fast_lfo_original",
+      "description": "Pure self-oscillating IR3109 sine carrier (Saw=0, Res=127, Cut=72) FM-modulated by ORIGINAL SQUARE (35.9 Hz) to measure raw CV edge slew.",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "VCF Cutoff = 72"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 25,
+          "val": 48,
+          "name": "VCF Mod = 48"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vco_sqr_r127_d064",
+      "name": "Fast ORIG SQUARE (35.9 Hz) -> VCO Mod=64 C4 Saw",
+      "category": "fast_lfo_original",
+      "description": "35.86 Hz ORIGINAL SQUARE LFO modulating VCO exponential pitch (depth=64) on open-filter C4 Saw.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.06,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        },
+        {
+          "cc": 13,
+          "val": 64,
+          "name": "VCO Mod = 64"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vco_saw_r127_d096",
+      "name": "Fast ORIG SAW (35.9 Hz) -> VCO Mod=96 C4 Saw",
+      "category": "fast_lfo_original",
+      "description": "35.86 Hz ORIGINAL SAW LFO modulating VCO exponential pitch (depth=96) on open-filter C4 Saw.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.06,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "LFO Wave = SAW"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        },
+        {
+          "cc": 13,
+          "val": 96,
+          "name": "VCO Mod = 96"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_vco_tri_r127_d127",
+      "name": "Fast ORIG TRI (35.9 Hz) -> VCO Mod=127 C4 Saw",
+      "category": "fast_lfo_original",
+      "description": "35.86 Hz ORIGINAL TRI LFO modulating VCO exponential pitch (depth=127) on open-filter C4 Saw.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.06,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 2,
+          "name": "LFO Wave = TRI"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        },
+        {
+          "cc": 13,
+          "val": 127,
+          "name": "VCO Mod = 127"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "orig_lfo_pwm_modwheel_r127_pw110",
+      "name": "Fast ORIG SQUARE (35.9 Hz) -> Triangle-Bus PWM + Mod Wheel",
+      "category": "fast_lfo_original",
+      "description": "Verifies SH-01A triangle-bus tap for LFO PWM and Mod Wheel vibrato even when LFO Wave = SQUARE at 35.86 Hz.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.08,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 19,
+          "val": 127,
+          "name": "Pulse = 127"
+        },
+        {
+          "cc": 15,
+          "val": 110,
+          "name": "PW = 110"
+        },
+        {
+          "cc": 16,
+          "val": 2,
+          "name": "PWM Src = LFO"
+        },
+        {
+          "cc": 17,
+          "val": 96,
+          "name": "Mod Depth = 96"
+        },
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIGINAL"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        }
+      ],
+      "events": [
+        {
+          "type": "cc",
+          "t": 0.0,
+          "cc": 1,
+          "val": 100
+        },
+        {
+          "type": "note",
+          "t": 0.03,
+          "dur": 1.0,
+          "note": 48,
+          "vel": 100
+        },
+        {
+          "type": "cc",
+          "t": 1.06,
+          "cc": 1,
+          "val": 0
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_selfosc_tri_r104",
+      "name": "Audio-Rate ADV TRI (33.7 Hz) -> Self-Osc VCF FM",
+      "category": "fast_lfo_advanced",
+      "description": "Pure self-oscillating IR3109 carrier (Res=127, Cut=78) modulated by ADVANCED TRI (33.7 Hz) to measure CV-bus LPF transfer function.",
+      "duration_s": 1.3,
+      "analysis_window": [
+        0.08,
+        1.0
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 2,
+          "name": "LFO Wave = TRI"
+        },
+        {
+          "cc": 3,
+          "val": 104,
+          "name": "LFO Rate = 104 (33.7 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 78,
+          "name": "VCF Cutoff = 78"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 25,
+          "val": 64,
+          "name": "VCF Mod = 64"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_selfosc_tri_r118",
+      "name": "Audio-Rate ADV TRI (76.0 Hz) -> Self-Osc VCF FM",
+      "category": "fast_lfo_advanced",
+      "description": "Pure self-oscillating IR3109 carrier (Res=127, Cut=78) modulated by ADVANCED TRI (76.0 Hz) to measure CV-bus LPF transfer function.",
+      "duration_s": 1.3,
+      "analysis_window": [
+        0.08,
+        1.0
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 2,
+          "name": "LFO Wave = TRI"
+        },
+        {
+          "cc": 3,
+          "val": 118,
+          "name": "LFO Rate = 118 (76.0 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 78,
+          "name": "VCF Cutoff = 78"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 25,
+          "val": 64,
+          "name": "VCF Mod = 64"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_selfosc_tri_r127",
+      "name": "Audio-Rate ADV TRI (143.3 Hz) -> Self-Osc VCF FM",
+      "category": "fast_lfo_advanced",
+      "description": "Pure self-oscillating IR3109 carrier (Res=127, Cut=78) modulated by ADVANCED TRI (143.3 Hz) to measure CV-bus LPF transfer function.",
+      "duration_s": 1.3,
+      "analysis_window": [
+        0.08,
+        1.0
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 2,
+          "name": "LFO Wave = TRI"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127 (143.3 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 78,
+          "name": "VCF Cutoff = 78"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 25,
+          "val": 64,
+          "name": "VCF Mod = 64"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_selfosc_sqr_r118",
+      "name": "Audio-Rate ADV SQUARE (76.0 Hz) -> Self-Osc VCF FM",
+      "category": "fast_lfo_advanced",
+      "description": "Pure self-oscillating IR3109 carrier (Res=127, Cut=78) modulated by ADVANCED SQUARE (76.0 Hz) to measure CV-bus LPF transfer function.",
+      "duration_s": 1.3,
+      "analysis_window": [
+        0.08,
+        1.0
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 118,
+          "name": "LFO Rate = 118 (76.0 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 78,
+          "name": "VCF Cutoff = 78"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 25,
+          "val": 64,
+          "name": "VCF Mod = 64"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_selfosc_sqr_r127",
+      "name": "Audio-Rate ADV SQUARE (143.3 Hz) -> Self-Osc VCF FM",
+      "category": "fast_lfo_advanced",
+      "description": "Pure self-oscillating IR3109 carrier (Res=127, Cut=78) modulated by ADVANCED SQUARE (143.3 Hz) to measure CV-bus LPF transfer function.",
+      "duration_s": 1.3,
+      "analysis_window": [
+        0.08,
+        1.0
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127 (143.3 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 78,
+          "name": "VCF Cutoff = 78"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 25,
+          "val": 64,
+          "name": "VCF Mod = 64"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_selfosc_saw_r127",
+      "name": "Audio-Rate ADV SAW (143.3 Hz) -> Self-Osc VCF FM",
+      "category": "fast_lfo_advanced",
+      "description": "Pure self-oscillating IR3109 carrier (Res=127, Cut=78) modulated by ADVANCED SAW (143.3 Hz) to measure CV-bus LPF transfer function.",
+      "duration_s": 1.3,
+      "analysis_window": [
+        0.08,
+        1.0
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "LFO Wave = SAW"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127 (143.3 Hz)"
+        },
+        {
+          "cc": 74,
+          "val": 78,
+          "name": "VCF Cutoff = 78"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 25,
+          "val": 64,
+          "name": "VCF Mod = 64"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.05,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_vco_tri_r118_d064",
+      "name": "Audio-Rate ADV TRI (r=118) -> VCO Mod=64 C4 Saw",
+      "category": "fast_lfo_advanced",
+      "description": "Audio-rate ADVANCED TRI LFO (CC3=118) FM-modulating VCO pitch (depth=64) on open C4 Saw.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.06,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 2,
+          "name": "LFO Wave = TRI"
+        },
+        {
+          "cc": 3,
+          "val": 118,
+          "name": "LFO Rate = 118"
+        },
+        {
+          "cc": 13,
+          "val": 64,
+          "name": "VCO Mod = 64"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_vco_tri_r127_d064",
+      "name": "Audio-Rate ADV TRI (r=127) -> VCO Mod=64 C4 Saw",
+      "category": "fast_lfo_advanced",
+      "description": "Audio-rate ADVANCED TRI LFO (CC3=127) FM-modulating VCO pitch (depth=64) on open C4 Saw.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.06,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 2,
+          "name": "LFO Wave = TRI"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        },
+        {
+          "cc": 13,
+          "val": 64,
+          "name": "VCO Mod = 64"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_vco_sqr_r127_d080",
+      "name": "Audio-Rate ADV SQUARE (r=127) -> VCO Mod=80 C4 Saw",
+      "category": "fast_lfo_advanced",
+      "description": "Audio-rate ADVANCED SQUARE LFO (CC3=127) FM-modulating VCO pitch (depth=80) on open C4 Saw.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.06,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        },
+        {
+          "cc": 13,
+          "val": 80,
+          "name": "VCO Mod = 80"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_vco_saw_r127_d080",
+      "name": "Audio-Rate ADV SAW (r=127) -> VCO Mod=80 C4 Saw",
+      "category": "fast_lfo_advanced",
+      "description": "Audio-rate ADVANCED SAW LFO (CC3=127) FM-modulating VCO pitch (depth=80) on open C4 Saw.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.06,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 0,
+          "name": "LFO Wave = SAW"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        },
+        {
+          "cc": 13,
+          "val": 80,
+          "name": "VCO Mod = 80"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.0,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_vcovcf_tri_r122_res096",
+      "name": "Audio-Rate ADV TRI (r=122) -> VCO+VCF Growl Res=96",
+      "category": "fast_lfo_advanced",
+      "description": "Simultaneous audio-rate VCO+VCF LFO FM growl on C2 Saw + Sub (-1 oct) through high-resonance IR3109 (Res=96).",
+      "duration_s": 1.3,
+      "analysis_window": [
+        0.08,
+        1.0
+      ],
+      "setup_ccs": [
+        {
+          "cc": 21,
+          "val": 96,
+          "name": "Sub Level = 96"
+        },
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 2,
+          "name": "LFO Wave = TRI"
+        },
+        {
+          "cc": 3,
+          "val": 122,
+          "name": "LFO Rate = 122"
+        },
+        {
+          "cc": 13,
+          "val": 44,
+          "name": "VCO Mod = 44"
+        },
+        {
+          "cc": 74,
+          "val": 64,
+          "name": "VCF Cutoff = 64"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCF Res = 96"
+        },
+        {
+          "cc": 25,
+          "val": 88,
+          "name": "VCF Mod = 88"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.05,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_vcovcf_sqr_r127_res104",
+      "name": "Audio-Rate ADV SQUARE (r=127) -> VCO+VCF Growl Res=104",
+      "category": "fast_lfo_advanced",
+      "description": "Simultaneous audio-rate VCO+VCF LFO FM growl on C2 Saw + Sub (-1 oct) through high-resonance IR3109 (Res=104).",
+      "duration_s": 1.3,
+      "analysis_window": [
+        0.08,
+        1.0
+      ],
+      "setup_ccs": [
+        {
+          "cc": 21,
+          "val": 96,
+          "name": "Sub Level = 96"
+        },
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        },
+        {
+          "cc": 13,
+          "val": 44,
+          "name": "VCO Mod = 44"
+        },
+        {
+          "cc": 74,
+          "val": 64,
+          "name": "VCF Cutoff = 64"
+        },
+        {
+          "cc": 71,
+          "val": 104,
+          "name": "VCF Res = 104"
+        },
+        {
+          "cc": 25,
+          "val": 88,
+          "name": "VCF Mod = 88"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.05,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "adv_lfo_vcovcf_rnd_r127_res104",
+      "name": "Audio-Rate ADV RANDOM (r=127) -> VCO+VCF Growl Res=104",
+      "category": "fast_lfo_advanced",
+      "description": "Simultaneous audio-rate VCO+VCF LFO FM growl on C2 Saw + Sub (-1 oct) through high-resonance IR3109 (Res=104).",
+      "duration_s": 1.3,
+      "analysis_window": [
+        0.08,
+        1.0
+      ],
+      "setup_ccs": [
+        {
+          "cc": 21,
+          "val": 96,
+          "name": "Sub Level = 96"
+        },
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADVANCED"
+        },
+        {
+          "cc": 12,
+          "val": 4,
+          "name": "LFO Wave = RANDOM"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        },
+        {
+          "cc": 13,
+          "val": 44,
+          "name": "VCO Mod = 44"
+        },
+        {
+          "cc": 74,
+          "val": 64,
+          "name": "VCF Cutoff = 64"
+        },
+        {
+          "cc": 71,
+          "val": 104,
+          "name": "VCF Res = 104"
+        },
+        {
+          "cc": 25,
+          "val": 88,
+          "name": "VCF Mod = 88"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.05,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "lfo_envtrig_orig_r116_res096",
+      "name": "Fast ENV TRIG = LFO (ORIG r=116) Res=96",
+      "category": "fast_lfo_advanced",
+      "description": "Rapid LFO-triggered ADSR envelope pumping (ORIG CC3=116, Att=0, Dec=22, Sus=0) into resonant IR3109 (Res=96).",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 29,
+          "val": 0,
+          "name": "Env Trigger = LFO"
+        },
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIG"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 116,
+          "name": "LFO Rate = 116"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 22,
+          "name": "Decay = 22"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        },
+        {
+          "cc": 72,
+          "val": 14,
+          "name": "Release = 14"
+        },
+        {
+          "cc": 74,
+          "val": 42,
+          "name": "VCF Cutoff = 42"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCF Res = 96"
+        },
+        {
+          "cc": 24,
+          "val": 92,
+          "name": "VCF Env = 92"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "lfo_envtrig_orig_r127_res100",
+      "name": "Fast ENV TRIG = LFO (ORIG r=127) Res=100",
+      "category": "fast_lfo_advanced",
+      "description": "Rapid LFO-triggered ADSR envelope pumping (ORIG CC3=127, Att=0, Dec=16, Sus=0) into resonant IR3109 (Res=100).",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 29,
+          "val": 0,
+          "name": "Env Trigger = LFO"
+        },
+        {
+          "cc": 79,
+          "val": 0,
+          "name": "LFO Mode = ORIG"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 127,
+          "name": "LFO Rate = 127"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 16,
+          "name": "Decay = 16"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        },
+        {
+          "cc": 72,
+          "val": 14,
+          "name": "Release = 14"
+        },
+        {
+          "cc": 74,
+          "val": 42,
+          "name": "VCF Cutoff = 42"
+        },
+        {
+          "cc": 71,
+          "val": 100,
+          "name": "VCF Res = 100"
+        },
+        {
+          "cc": 24,
+          "val": 92,
+          "name": "VCF Env = 92"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "lfo_envtrig_adv_r116_res100",
+      "name": "Fast ENV TRIG = LFO (ADV r=116) Res=100",
+      "category": "fast_lfo_advanced",
+      "description": "Rapid LFO-triggered ADSR envelope pumping (ADV CC3=116, Att=0, Dec=14, Sus=0) into resonant IR3109 (Res=100).",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.05
+      ],
+      "setup_ccs": [
+        {
+          "cc": 29,
+          "val": 0,
+          "name": "Env Trigger = LFO"
+        },
+        {
+          "cc": 79,
+          "val": 1,
+          "name": "LFO Mode = ADV"
+        },
+        {
+          "cc": 12,
+          "val": 3,
+          "name": "LFO Wave = SQUARE"
+        },
+        {
+          "cc": 3,
+          "val": 116,
+          "name": "LFO Rate = 116"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 14,
+          "name": "Decay = 14"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        },
+        {
+          "cc": 72,
+          "val": 14,
+          "name": "Release = 14"
+        },
+        {
+          "cc": 74,
+          "val": 42,
+          "name": "VCF Cutoff = 42"
+        },
+        {
+          "cc": 71,
+          "val": 100,
+          "name": "VCF Res = 100"
+        },
+        {
+          "cc": 24,
+          "val": 92,
+          "name": "VCF Env = 92"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.1,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_gate_pure_res114_dec12",
+      "name": "Pure IR3109 Zap Sweep (VCA=GATE) Res=114 Dec=12",
+      "category": "ir3109_zap_chirp",
+      "description": "Oscillator-muted sustained-VCA self-oscillating IR3109 downward zap sweep (Cut=24, Env=127, Res=114, Dec=12).",
+      "duration_s": 1.1,
+      "analysis_window": [
+        0.02,
+        0.72
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 74,
+          "val": 24,
+          "name": "VCF Cutoff = 24"
+        },
+        {
+          "cc": 71,
+          "val": 114,
+          "name": "VCF Res = 114"
+        },
+        {
+          "cc": 24,
+          "val": 127,
+          "name": "VCF Env = 127"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 12,
+          "name": "Decay = 12"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.78,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_gate_pure_res114_dec24",
+      "name": "Pure IR3109 Zap Sweep (VCA=GATE) Res=114 Dec=24",
+      "category": "ir3109_zap_chirp",
+      "description": "Oscillator-muted sustained-VCA self-oscillating IR3109 downward zap sweep (Cut=24, Env=127, Res=114, Dec=24).",
+      "duration_s": 1.1,
+      "analysis_window": [
+        0.02,
+        0.72
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 74,
+          "val": 24,
+          "name": "VCF Cutoff = 24"
+        },
+        {
+          "cc": 71,
+          "val": 114,
+          "name": "VCF Res = 114"
+        },
+        {
+          "cc": 24,
+          "val": 127,
+          "name": "VCF Env = 127"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 24,
+          "name": "Decay = 24"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.78,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_gate_pure_res127_dec08",
+      "name": "Pure IR3109 Zap Sweep (VCA=GATE) Res=127 Dec=8",
+      "category": "ir3109_zap_chirp",
+      "description": "Oscillator-muted sustained-VCA self-oscillating IR3109 downward zap sweep (Cut=24, Env=127, Res=127, Dec=8).",
+      "duration_s": 1.1,
+      "analysis_window": [
+        0.02,
+        0.72
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 74,
+          "val": 24,
+          "name": "VCF Cutoff = 24"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 24,
+          "val": 127,
+          "name": "VCF Env = 127"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 8,
+          "name": "Decay = 8"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.78,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_gate_pure_res127_dec16",
+      "name": "Pure IR3109 Zap Sweep (VCA=GATE) Res=127 Dec=16",
+      "category": "ir3109_zap_chirp",
+      "description": "Oscillator-muted sustained-VCA self-oscillating IR3109 downward zap sweep (Cut=24, Env=127, Res=127, Dec=16).",
+      "duration_s": 1.1,
+      "analysis_window": [
+        0.02,
+        0.72
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 74,
+          "val": 24,
+          "name": "VCF Cutoff = 24"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 24,
+          "val": 127,
+          "name": "VCF Env = 127"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 16,
+          "name": "Decay = 16"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.78,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_gate_pure_res127_dec28",
+      "name": "Pure IR3109 Zap Sweep (VCA=GATE) Res=127 Dec=28",
+      "category": "ir3109_zap_chirp",
+      "description": "Oscillator-muted sustained-VCA self-oscillating IR3109 downward zap sweep (Cut=24, Env=127, Res=127, Dec=28).",
+      "duration_s": 1.1,
+      "analysis_window": [
+        0.02,
+        0.72
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 74,
+          "val": 24,
+          "name": "VCF Cutoff = 24"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 24,
+          "val": 127,
+          "name": "VCF Env = 127"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 28,
+          "name": "Decay = 28"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.78,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_gate_pure_res127_dec42",
+      "name": "Pure IR3109 Zap Sweep (VCA=GATE) Res=127 Dec=42",
+      "category": "ir3109_zap_chirp",
+      "description": "Oscillator-muted sustained-VCA self-oscillating IR3109 downward zap sweep (Cut=24, Env=127, Res=127, Dec=42).",
+      "duration_s": 1.1,
+      "analysis_window": [
+        0.02,
+        0.72
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 74,
+          "val": 24,
+          "name": "VCF Cutoff = 24"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 24,
+          "val": 127,
+          "name": "VCF Env = 127"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 42,
+          "name": "Decay = 42"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.78,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "zap_kick4_pure_res127_dec22",
+      "name": "4-Hit Pure IR3109 Self-Osc Zap Kick (Dec=22)",
+      "category": "ir3109_zap_chirp",
+      "description": "Four rapid self-oscillating IR3109 electro zap kicks (VCA=ENV, Saw=0, Res=127, Dec=22) testing cold vs warm transient punch.",
+      "duration_s": 1.75,
+      "analysis_window": [
+        0.02,
+        1.55
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 1,
+          "name": "VCA Mode = ENV"
+        },
+        {
+          "cc": 74,
+          "val": 18,
+          "name": "VCF Cutoff = 18"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 24,
+          "val": 118,
+          "name": "VCF Env = 118"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 22,
+          "name": "Decay = 22"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        },
+        {
+          "cc": 72,
+          "val": 22,
+          "name": "Release = 22"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.24,
+          "note": 36,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 0.42,
+          "dur": 0.24,
+          "note": 36,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 0.82,
+          "dur": 0.24,
+          "note": 36,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 1.22,
+          "dur": 0.24,
+          "note": 36,
+          "vel": 110
+        }
+      ]
+    },
+    {
+      "id": "zap_kick4_pure_res127_dec34",
+      "name": "4-Hit Pure IR3109 Self-Osc Zap Kick (Dec=34)",
+      "category": "ir3109_zap_chirp",
+      "description": "Four rapid self-oscillating IR3109 electro zap kicks (VCA=ENV, Saw=0, Res=127, Dec=34) testing cold vs warm transient punch.",
+      "duration_s": 1.75,
+      "analysis_window": [
+        0.02,
+        1.55
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 1,
+          "name": "VCA Mode = ENV"
+        },
+        {
+          "cc": 74,
+          "val": 18,
+          "name": "VCF Cutoff = 18"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        },
+        {
+          "cc": 24,
+          "val": 118,
+          "name": "VCF Env = 118"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 34,
+          "name": "Decay = 34"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        },
+        {
+          "cc": 72,
+          "val": 22,
+          "name": "Release = 22"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.24,
+          "note": 36,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 0.42,
+          "dur": 0.24,
+          "note": 36,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 0.82,
+          "dur": 0.24,
+          "note": 36,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 1.22,
+          "dur": 0.24,
+          "note": 36,
+          "vel": 110
+        }
+      ]
+    },
+    {
+      "id": "zap_kick4_sawsub_res116_dec26",
+      "name": "4-Hit Saw+Sub Acid Zap Kick (Res=116 Dec=26)",
+      "category": "ir3109_zap_chirp",
+      "description": "Four C1 Saw + Sub (-1 oct) resonant zap kicks (Res=116, Dec=26).",
+      "duration_s": 1.75,
+      "analysis_window": [
+        0.02,
+        1.55
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 110,
+          "name": "Saw = 110"
+        },
+        {
+          "cc": 21,
+          "val": 127,
+          "name": "Sub = 127"
+        },
+        {
+          "cc": 28,
+          "val": 1,
+          "name": "VCA Mode = ENV"
+        },
+        {
+          "cc": 74,
+          "val": 16,
+          "name": "VCF Cutoff = 16"
+        },
+        {
+          "cc": 71,
+          "val": 116,
+          "name": "VCF Res = 116"
+        },
+        {
+          "cc": 24,
+          "val": 112,
+          "name": "VCF Env = 112"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 26,
+          "name": "Decay = 26"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        },
+        {
+          "cc": 72,
+          "val": 22,
+          "name": "Release = 22"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.24,
+          "note": 24,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 0.42,
+          "dur": 0.24,
+          "note": 24,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 0.82,
+          "dur": 0.24,
+          "note": 24,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 1.22,
+          "dur": 0.24,
+          "note": 24,
+          "vel": 110
+        }
+      ]
+    },
+    {
+      "id": "zap_kick4_sawsub_res124_dec34",
+      "name": "4-Hit Saw+Sub Acid Zap Kick (Res=124 Dec=34)",
+      "category": "ir3109_zap_chirp",
+      "description": "Four C1 Saw + Sub (-1 oct) resonant zap kicks (Res=124, Dec=34).",
+      "duration_s": 1.75,
+      "analysis_window": [
+        0.02,
+        1.55
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 110,
+          "name": "Saw = 110"
+        },
+        {
+          "cc": 21,
+          "val": 127,
+          "name": "Sub = 127"
+        },
+        {
+          "cc": 28,
+          "val": 1,
+          "name": "VCA Mode = ENV"
+        },
+        {
+          "cc": 74,
+          "val": 16,
+          "name": "VCF Cutoff = 16"
+        },
+        {
+          "cc": 71,
+          "val": 124,
+          "name": "VCF Res = 124"
+        },
+        {
+          "cc": 24,
+          "val": 112,
+          "name": "VCF Env = 112"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 34,
+          "name": "Decay = 34"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        },
+        {
+          "cc": 72,
+          "val": 22,
+          "name": "Release = 22"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.24,
+          "note": 24,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 0.42,
+          "dur": 0.24,
+          "note": 24,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 0.82,
+          "dur": 0.24,
+          "note": 24,
+          "vel": 110
+        },
+        {
+          "type": "note",
+          "t": 1.22,
+          "dur": 0.24,
+          "note": 24,
+          "vel": 110
+        }
+      ]
+    },
+    {
+      "id": "zap_poly4_staggered_res124",
+      "name": "4-Voice POLY Staggered IR3109 Zap Arpeggio (Res=124)",
+      "category": "ir3109_zap_chirp",
+      "description": "POLY 4-voice staggered self-oscillating + saw plucks testing multi-voice IR3109 Hopf startup consistency.",
+      "duration_s": 1.65,
+      "analysis_window": [
+        0.02,
+        1.45
+      ],
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 2,
+          "name": "Assign = POLY"
+        },
+        {
+          "cc": 20,
+          "val": 64,
+          "name": "Saw = 64"
+        },
+        {
+          "cc": 74,
+          "val": 28,
+          "name": "VCF Cutoff = 28"
+        },
+        {
+          "cc": 71,
+          "val": 124,
+          "name": "VCF Res = 124"
+        },
+        {
+          "cc": 26,
+          "val": 96,
+          "name": "VCF Key Follow = 96"
+        },
+        {
+          "cc": 24,
+          "val": 108,
+          "name": "VCF Env = 108"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 28,
+          "name": "Decay = 28"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        },
+        {
+          "cc": 72,
+          "val": 26,
+          "name": "Release = 26"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.3,
+          "note": 36,
+          "vel": 105
+        },
+        {
+          "type": "note",
+          "t": 0.32,
+          "dur": 0.3,
+          "note": 43,
+          "vel": 105
+        },
+        {
+          "type": "note",
+          "t": 0.62,
+          "dur": 0.3,
+          "note": 48,
+          "vel": 105
+        },
+        {
+          "type": "note",
+          "t": 0.92,
+          "dur": 0.45,
+          "note": 52,
+          "vel": 105
+        }
+      ]
+    },
+    {
+      "id": "chirp_down_c2saw_res092",
+      "name": "Downward Acid Chirp C2 Saw (Res=92)",
+      "category": "ir3109_zap_chirp",
+      "description": "Fast downward resonant filter sweep (VCA=GATE, Cut=34, Env=96, Att=0, Dec=24, Sus=0, Res=92).",
+      "duration_s": 1.1,
+      "analysis_window": [
+        0.02,
+        0.72
+      ],
+      "setup_ccs": [
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 74,
+          "val": 34,
+          "name": "VCF Cutoff = 34"
+        },
+        {
+          "cc": 71,
+          "val": 92,
+          "name": "VCF Res = 92"
+        },
+        {
+          "cc": 24,
+          "val": 96,
+          "name": "VCF Env = 96"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 24,
+          "name": "Decay = 24"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.75,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "chirp_up_c2saw_res092",
+      "name": "Upward Acid Chirp C2 Saw (Res=92)",
+      "category": "ir3109_zap_chirp",
+      "description": "Fast upward resonant filter sweep over identical cutoff span (VCA=GATE, Cut=34, Env=96, Att=20, Sus=127, Res=92).",
+      "duration_s": 1.1,
+      "analysis_window": [
+        0.02,
+        0.72
+      ],
+      "setup_ccs": [
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 74,
+          "val": 34,
+          "name": "VCF Cutoff = 34"
+        },
+        {
+          "cc": 71,
+          "val": 92,
+          "name": "VCF Res = 92"
+        },
+        {
+          "cc": 24,
+          "val": 96,
+          "name": "VCF Env = 96"
+        },
+        {
+          "cc": 73,
+          "val": 20,
+          "name": "Attack = 20"
+        },
+        {
+          "cc": 75,
+          "val": 127,
+          "name": "Decay = 127"
+        },
+        {
+          "cc": 30,
+          "val": 127,
+          "name": "Sustain = 127"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.75,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "chirp_down_c2saw_res106",
+      "name": "Downward Acid Chirp C2 Saw (Res=106)",
+      "category": "ir3109_zap_chirp",
+      "description": "Fast downward resonant filter sweep (VCA=GATE, Cut=34, Env=96, Att=0, Dec=24, Sus=0, Res=106).",
+      "duration_s": 1.1,
+      "analysis_window": [
+        0.02,
+        0.72
+      ],
+      "setup_ccs": [
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 74,
+          "val": 34,
+          "name": "VCF Cutoff = 34"
+        },
+        {
+          "cc": 71,
+          "val": 106,
+          "name": "VCF Res = 106"
+        },
+        {
+          "cc": 24,
+          "val": 96,
+          "name": "VCF Env = 96"
+        },
+        {
+          "cc": 73,
+          "val": 0,
+          "name": "Attack = 0"
+        },
+        {
+          "cc": 75,
+          "val": 24,
+          "name": "Decay = 24"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain = 0"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.75,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "chirp_up_c2saw_res106",
+      "name": "Upward Acid Chirp C2 Saw (Res=106)",
+      "category": "ir3109_zap_chirp",
+      "description": "Fast upward resonant filter sweep over identical cutoff span (VCA=GATE, Cut=34, Env=96, Att=20, Sus=127, Res=106).",
+      "duration_s": 1.1,
+      "analysis_window": [
+        0.02,
+        0.72
+      ],
+      "setup_ccs": [
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 74,
+          "val": 34,
+          "name": "VCF Cutoff = 34"
+        },
+        {
+          "cc": 71,
+          "val": 106,
+          "name": "VCF Res = 106"
+        },
+        {
+          "cc": 24,
+          "val": 96,
+          "name": "VCF Env = 96"
+        },
+        {
+          "cc": 73,
+          "val": 20,
+          "name": "Attack = 20"
+        },
+        {
+          "cc": 75,
+          "val": 127,
+          "name": "Decay = 127"
+        },
+        {
+          "cc": 30,
+          "val": 127,
+          "name": "Sustain = 127"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.75,
+          "note": 36,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hf_q_noise_cut076_res096",
+      "name": "HF Sub-Hopf White-Noise Q (Cut=76 Res=96)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "White noise (VARIATION mode) through high-frequency sub-Hopf IR3109 ladder (Cut=76, Res=96) to measure 1.5..7.5 kHz Q curve.",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.08
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 23,
+          "val": 127,
+          "name": "Noise = 127"
+        },
+        {
+          "cc": 78,
+          "val": 1,
+          "name": "Noise Mode = VARIATION (White)"
+        },
+        {
+          "cc": 74,
+          "val": 76,
+          "name": "VCF Cutoff = 76"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCF Res = 96"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hf_q_noise_cut088_res096",
+      "name": "HF Sub-Hopf White-Noise Q (Cut=88 Res=96)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "White noise (VARIATION mode) through high-frequency sub-Hopf IR3109 ladder (Cut=88, Res=96) to measure 1.5..7.5 kHz Q curve.",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.08
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 23,
+          "val": 127,
+          "name": "Noise = 127"
+        },
+        {
+          "cc": 78,
+          "val": 1,
+          "name": "Noise Mode = VARIATION (White)"
+        },
+        {
+          "cc": 74,
+          "val": 88,
+          "name": "VCF Cutoff = 88"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCF Res = 96"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hf_q_noise_cut100_res096",
+      "name": "HF Sub-Hopf White-Noise Q (Cut=100 Res=96)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "White noise (VARIATION mode) through high-frequency sub-Hopf IR3109 ladder (Cut=100, Res=96) to measure 1.5..7.5 kHz Q curve.",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.08
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 23,
+          "val": 127,
+          "name": "Noise = 127"
+        },
+        {
+          "cc": 78,
+          "val": 1,
+          "name": "Noise Mode = VARIATION (White)"
+        },
+        {
+          "cc": 74,
+          "val": 100,
+          "name": "VCF Cutoff = 100"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCF Res = 96"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hf_q_noise_cut088_res104",
+      "name": "HF Sub-Hopf White-Noise Q (Cut=88 Res=104)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "White noise (VARIATION mode) through high-frequency sub-Hopf IR3109 ladder (Cut=88, Res=104) to measure 1.5..7.5 kHz Q curve.",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.08
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 23,
+          "val": 127,
+          "name": "Noise = 127"
+        },
+        {
+          "cc": 78,
+          "val": 1,
+          "name": "Noise Mode = VARIATION (White)"
+        },
+        {
+          "cc": 74,
+          "val": 88,
+          "name": "VCF Cutoff = 88"
+        },
+        {
+          "cc": 71,
+          "val": 104,
+          "name": "VCF Res = 104"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hf_q_noise_cut100_res104",
+      "name": "HF Sub-Hopf White-Noise Q (Cut=100 Res=104)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "White noise (VARIATION mode) through high-frequency sub-Hopf IR3109 ladder (Cut=100, Res=104) to measure 1.5..7.5 kHz Q curve.",
+      "duration_s": 1.35,
+      "analysis_window": [
+        0.08,
+        1.08
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 23,
+          "val": 127,
+          "name": "Noise = 127"
+        },
+        {
+          "cc": 78,
+          "val": 1,
+          "name": "Noise Mode = VARIATION (White)"
+        },
+        {
+          "cc": 74,
+          "val": 100,
+          "name": "VCF Cutoff = 100"
+        },
+        {
+          "cc": 71,
+          "val": 104,
+          "name": "VCF Res = 104"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.12,
+          "note": 60,
+          "vel": 100
+        }
+      ]
+    },
+    {
+      "id": "hotmix_res096_cut068_c2",
+      "name": "Hot 3-Source Mixer Drive (hotmix_res096_cut068_c2)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "Full Saw + Pulse + Sub (127/127/127) driving IR3109 input soft-knee rail under high resonance.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.04,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 0,
+          "name": "Assign = MONO"
+        },
+        {
+          "cc": 20,
+          "val": 127,
+          "name": "Saw = 127"
+        },
+        {
+          "cc": 19,
+          "val": 127,
+          "name": "Pulse = 127"
+        },
+        {
+          "cc": 15,
+          "val": 42,
+          "name": "PW = 42"
+        },
+        {
+          "cc": 21,
+          "val": 127,
+          "name": "Sub = 127"
+        },
+        {
+          "cc": 74,
+          "val": 68,
+          "name": "VCF Cutoff = 68"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCF Res = 96"
+        },
+        {
+          "cc": 24,
+          "val": 0,
+          "name": "VCF Env = 0"
+        },
+        {
+          "cc": 75,
+          "val": 64,
+          "name": "Decay = 64"
+        },
+        {
+          "cc": 30,
+          "val": 127,
+          "name": "Sustain"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.98,
+          "note": 36,
+          "vel": 105
+        }
+      ]
+    },
+    {
+      "id": "hotmix_res108_cut076_c2",
+      "name": "Hot 3-Source Mixer Drive (hotmix_res108_cut076_c2)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "Full Saw + Pulse + Sub (127/127/127) driving IR3109 input soft-knee rail under high resonance.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.04,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 0,
+          "name": "Assign = MONO"
+        },
+        {
+          "cc": 20,
+          "val": 127,
+          "name": "Saw = 127"
+        },
+        {
+          "cc": 19,
+          "val": 127,
+          "name": "Pulse = 127"
+        },
+        {
+          "cc": 15,
+          "val": 42,
+          "name": "PW = 42"
+        },
+        {
+          "cc": 21,
+          "val": 127,
+          "name": "Sub = 127"
+        },
+        {
+          "cc": 74,
+          "val": 76,
+          "name": "VCF Cutoff = 76"
+        },
+        {
+          "cc": 71,
+          "val": 108,
+          "name": "VCF Res = 108"
+        },
+        {
+          "cc": 24,
+          "val": 0,
+          "name": "VCF Env = 0"
+        },
+        {
+          "cc": 75,
+          "val": 64,
+          "name": "Decay = 64"
+        },
+        {
+          "cc": 30,
+          "val": 127,
+          "name": "Sustain"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.98,
+          "note": 36,
+          "vel": 105
+        }
+      ]
+    },
+    {
+      "id": "hotmix_sweep_res104_env088",
+      "name": "Hot 3-Source Mixer Drive (hotmix_sweep_res104_env088)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "Full Saw + Pulse + Sub (127/127/127) driving IR3109 input soft-knee rail under high resonance.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.04,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 0,
+          "name": "Assign = MONO"
+        },
+        {
+          "cc": 20,
+          "val": 127,
+          "name": "Saw = 127"
+        },
+        {
+          "cc": 19,
+          "val": 127,
+          "name": "Pulse = 127"
+        },
+        {
+          "cc": 15,
+          "val": 42,
+          "name": "PW = 42"
+        },
+        {
+          "cc": 21,
+          "val": 127,
+          "name": "Sub = 127"
+        },
+        {
+          "cc": 74,
+          "val": 38,
+          "name": "VCF Cutoff = 38"
+        },
+        {
+          "cc": 71,
+          "val": 104,
+          "name": "VCF Res = 104"
+        },
+        {
+          "cc": 24,
+          "val": 88,
+          "name": "VCF Env = 88"
+        },
+        {
+          "cc": 75,
+          "val": 32,
+          "name": "Decay = 32"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.98,
+          "note": 36,
+          "vel": 105
+        }
+      ]
+    },
+    {
+      "id": "hotmix_unison4_res096_env080",
+      "name": "Hot 3-Source Mixer Drive (hotmix_unison4_res096_env080)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "Full Saw + Pulse + Sub (127/127/127) driving IR3109 input soft-knee rail under high resonance.",
+      "duration_s": 1.25,
+      "analysis_window": [
+        0.04,
+        0.96
+      ],
+      "setup_ccs": [
+        {
+          "cc": 80,
+          "val": 1,
+          "name": "Assign = UNISON"
+        },
+        {
+          "cc": 20,
+          "val": 127,
+          "name": "Saw = 127"
+        },
+        {
+          "cc": 19,
+          "val": 127,
+          "name": "Pulse = 127"
+        },
+        {
+          "cc": 15,
+          "val": 42,
+          "name": "PW = 42"
+        },
+        {
+          "cc": 21,
+          "val": 127,
+          "name": "Sub = 127"
+        },
+        {
+          "cc": 74,
+          "val": 42,
+          "name": "VCF Cutoff = 42"
+        },
+        {
+          "cc": 71,
+          "val": 96,
+          "name": "VCF Res = 96"
+        },
+        {
+          "cc": 24,
+          "val": 80,
+          "name": "VCF Env = 80"
+        },
+        {
+          "cc": 75,
+          "val": 36,
+          "name": "Decay = 36"
+        },
+        {
+          "cc": 30,
+          "val": 0,
+          "name": "Sustain"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 0.98,
+          "note": 36,
+          "vel": 105
+        }
+      ]
+    },
+    {
+      "id": "bend_vcf_sweep_res104_c2saw",
+      "name": "14-Bit Bender -> VCF+VCO Whip (Res=104 C2 Saw)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "Fast 14-bit pitch-bend upward and downward sweep driving both BENDER VCF=127 and BENDER VCO=48 at Res=104.",
+      "duration_s": 1.55,
+      "analysis_window": [
+        0.05,
+        1.3
+      ],
+      "setup_ccs": [
+        {
+          "cc": 27,
+          "val": 127,
+          "name": "Bender VCF = 127"
+        },
+        {
+          "cc": 18,
+          "val": 48,
+          "name": "Bender VCO = 48"
+        },
+        {
+          "cc": 74,
+          "val": 58,
+          "name": "VCF Cutoff = 58"
+        },
+        {
+          "cc": 71,
+          "val": 104,
+          "name": "VCF Res = 104"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.32,
+          "note": 36,
+          "vel": 105
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.1,
+          "value": 8192
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.13,
+          "value": 8704
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.16,
+          "value": 9216
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.19,
+          "value": 9728
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.22,
+          "value": 10240
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 10752
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.28,
+          "value": 11264
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.31,
+          "value": 11776
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.34,
+          "value": 12288
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.37,
+          "value": 12799
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.4,
+          "value": 13311
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.43,
+          "value": 13823
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.46,
+          "value": 14335
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.49,
+          "value": 14847
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.52,
+          "value": 15359
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.55,
+          "value": 15871
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.58,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.65,
+          "value": 15871
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.68,
+          "value": 15359
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.71,
+          "value": 14847
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.74,
+          "value": 14335
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.77,
+          "value": 13823
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.8,
+          "value": 13311
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.83,
+          "value": 12799
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.86,
+          "value": 12287
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.89,
+          "value": 11776
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.92,
+          "value": 11264
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.95,
+          "value": 10752
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.98,
+          "value": 10240
+        },
+        {
+          "type": "pitch_bend",
+          "t": 1.01,
+          "value": 9728
+        },
+        {
+          "type": "pitch_bend",
+          "t": 1.04,
+          "value": 9216
+        },
+        {
+          "type": "pitch_bend",
+          "t": 1.07,
+          "value": 8704
+        },
+        {
+          "type": "pitch_bend",
+          "t": 1.1,
+          "value": 8192
+        }
+      ]
+    },
+    {
+      "id": "bend_selfosc_whip_res127",
+      "name": "14-Bit Bender -> Self-Oscillating IR3109 Whip (Res=127)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "Pure self-oscillating IR3109 ladder whipped +-2 octaves via 14-bit Bender -> VCF=127.",
+      "duration_s": 1.55,
+      "analysis_window": [
+        0.05,
+        1.28
+      ],
+      "setup_ccs": [
+        {
+          "cc": 20,
+          "val": 0,
+          "name": "Saw = 0"
+        },
+        {
+          "cc": 28,
+          "val": 0,
+          "name": "VCA Mode = GATE"
+        },
+        {
+          "cc": 27,
+          "val": 127,
+          "name": "Bender VCF = 127"
+        },
+        {
+          "cc": 74,
+          "val": 72,
+          "name": "VCF Cutoff = 72"
+        },
+        {
+          "cc": 71,
+          "val": 127,
+          "name": "VCF Res = 127"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.32,
+          "note": 60,
+          "vel": 100
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.1,
+          "value": 8192
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.125,
+          "value": 8704
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.15,
+          "value": 9216
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.175,
+          "value": 9728
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.2,
+          "value": 10240
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.225,
+          "value": 10752
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.25,
+          "value": 11264
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.275,
+          "value": 11776
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.3,
+          "value": 12288
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.325,
+          "value": 12799
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.35,
+          "value": 13311
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.375,
+          "value": 13823
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.4,
+          "value": 14335
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.425,
+          "value": 14847
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.45,
+          "value": 15359
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.475,
+          "value": 15871
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.5,
+          "value": 16383
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.58,
+          "value": 15359
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.61,
+          "value": 14335
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.64,
+          "value": 13311
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.67,
+          "value": 12287
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.7,
+          "value": 11263
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.73,
+          "value": 10239
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.76,
+          "value": 9215
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.79,
+          "value": 8191
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.82,
+          "value": 7168
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.85,
+          "value": 6144
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.88,
+          "value": 5120
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.91,
+          "value": 4096
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.94,
+          "value": 3072
+        },
+        {
+          "type": "pitch_bend",
+          "t": 0.97,
+          "value": 2048
+        },
+        {
+          "type": "pitch_bend",
+          "t": 1.0,
+          "value": 1024
+        },
+        {
+          "type": "pitch_bend",
+          "t": 1.03,
+          "value": 0
+        },
+        {
+          "type": "pitch_bend",
+          "t": 1.25,
+          "value": 8192
+        }
+      ]
+    },
+    {
+      "id": "cc74_fast_whip_res102_c2saw",
+      "name": "Fast CC 74 Cutoff Whip (34 -> 110 -> 34, Res=102 C2 Saw)",
+      "category": "ir3109_hf_drive_sweeps",
+      "description": "Rapid live CC 74 cutoff sweep testing 12 ms anti-zipper smoothing and dynamic IR3109 resonance energy.",
+      "duration_s": 1.55,
+      "analysis_window": [
+        0.05,
+        1.32
+      ],
+      "setup_ccs": [
+        {
+          "cc": 74,
+          "val": 34,
+          "name": "VCF Cutoff = 34"
+        },
+        {
+          "cc": 71,
+          "val": 102,
+          "name": "VCF Res = 102"
+        }
+      ],
+      "events": [
+        {
+          "type": "note",
+          "t": 0.02,
+          "dur": 1.34,
+          "note": 36,
+          "vel": 105
+        },
+        {
+          "type": "cc",
+          "t": 0.08,
+          "cc": 74,
+          "val": 34
+        },
+        {
+          "type": "cc",
+          "t": 0.108,
+          "cc": 74,
+          "val": 38
+        },
+        {
+          "type": "cc",
+          "t": 0.136,
+          "cc": 74,
+          "val": 42
+        },
+        {
+          "type": "cc",
+          "t": 0.164,
+          "cc": 74,
+          "val": 47
+        },
+        {
+          "type": "cc",
+          "t": 0.192,
+          "cc": 74,
+          "val": 51
+        },
+        {
+          "type": "cc",
+          "t": 0.22,
+          "cc": 74,
+          "val": 55
+        },
+        {
+          "type": "cc",
+          "t": 0.248,
+          "cc": 74,
+          "val": 59
+        },
+        {
+          "type": "cc",
+          "t": 0.276,
+          "cc": 74,
+          "val": 64
+        },
+        {
+          "type": "cc",
+          "t": 0.304,
+          "cc": 74,
+          "val": 68
+        },
+        {
+          "type": "cc",
+          "t": 0.332,
+          "cc": 74,
+          "val": 72
+        },
+        {
+          "type": "cc",
+          "t": 0.36,
+          "cc": 74,
+          "val": 76
+        },
+        {
+          "type": "cc",
+          "t": 0.388,
+          "cc": 74,
+          "val": 80
+        },
+        {
+          "type": "cc",
+          "t": 0.416,
+          "cc": 74,
+          "val": 85
+        },
+        {
+          "type": "cc",
+          "t": 0.444,
+          "cc": 74,
+          "val": 89
+        },
+        {
+          "type": "cc",
+          "t": 0.472,
+          "cc": 74,
+          "val": 93
+        },
+        {
+          "type": "cc",
+          "t": 0.5,
+          "cc": 74,
+          "val": 97
+        },
+        {
+          "type": "cc",
+          "t": 0.528,
+          "cc": 74,
+          "val": 102
+        },
+        {
+          "type": "cc",
+          "t": 0.556,
+          "cc": 74,
+          "val": 106
+        },
+        {
+          "type": "cc",
+          "t": 0.584,
+          "cc": 74,
+          "val": 110
+        },
+        {
+          "type": "cc",
+          "t": 0.648,
+          "cc": 74,
+          "val": 106
+        },
+        {
+          "type": "cc",
+          "t": 0.676,
+          "cc": 74,
+          "val": 102
+        },
+        {
+          "type": "cc",
+          "t": 0.704,
+          "cc": 74,
+          "val": 97
+        },
+        {
+          "type": "cc",
+          "t": 0.732,
+          "cc": 74,
+          "val": 93
+        },
+        {
+          "type": "cc",
+          "t": 0.76,
+          "cc": 74,
+          "val": 89
+        },
+        {
+          "type": "cc",
+          "t": 0.788,
+          "cc": 74,
+          "val": 85
+        },
+        {
+          "type": "cc",
+          "t": 0.816,
+          "cc": 74,
+          "val": 80
+        },
+        {
+          "type": "cc",
+          "t": 0.844,
+          "cc": 74,
+          "val": 76
+        },
+        {
+          "type": "cc",
+          "t": 0.872,
+          "cc": 74,
+          "val": 72
+        },
+        {
+          "type": "cc",
+          "t": 0.9,
+          "cc": 74,
+          "val": 68
+        },
+        {
+          "type": "cc",
+          "t": 0.928,
+          "cc": 74,
+          "val": 64
+        },
+        {
+          "type": "cc",
+          "t": 0.956,
+          "cc": 74,
+          "val": 59
+        },
+        {
+          "type": "cc",
+          "t": 0.984,
+          "cc": 74,
+          "val": 55
+        },
+        {
+          "type": "cc",
+          "t": 1.012,
+          "cc": 74,
+          "val": 51
+        },
+        {
+          "type": "cc",
+          "t": 1.04,
+          "cc": 74,
+          "val": 47
+        },
+        {
+          "type": "cc",
+          "t": 1.068,
+          "cc": 74,
+          "val": 42
+        },
+        {
+          "type": "cc",
+          "t": 1.096,
+          "cc": 74,
+          "val": 38
+        },
+        {
+          "type": "cc",
+          "t": 1.124,
+          "cc": 74,
+          "val": 34
+        }
+      ]
+    }
+  ]
+}

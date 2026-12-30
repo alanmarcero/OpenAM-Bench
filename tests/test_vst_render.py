@@ -6,8 +6,8 @@ import numpy as np
 import pytest
 import soundfile as sf
 
-from openam_bench.schema import load_profile, load_suite
-from openam_bench.vst_render import _apply_vst_param_value, render_suite
+from openam_bench.schema import CcParamMap, load_profile, load_suite
+from openam_bench.vst_render import _apply_cc_as_vst_param, _apply_vst_param_value, render_suite
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -99,3 +99,29 @@ def test_vst_param_mode_forwards_standard_performance_ccs() -> None:
     suite = load_suite(REPO_ROOT / "suites" / "p800_wave8_final_ab_verification.json", default_channel=profile.midi_channel)
     sustain_cases = [c for c in suite.cases if c.id == "w8_poly_sustain_pedal_10note_arp_release"]
     assert len(sustain_cases) == 1
+
+
+def test_apply_cc_as_vst_param_u8_cc2x_mapping() -> None:
+    class _FakeContinuousParam:
+        range = (0.0, 255.0, 1.0)
+        valid_values = ()
+        raw_value = 0.0
+
+    class _FakePlugin:
+        def __init__(self) -> None:
+            self.parameters = {"vcf_freq": _FakeContinuousParam()}
+
+    plugin = _FakePlugin()
+    mapping = CcParamMap(param="vcf_freq", mode="u8_cc2x")
+    _apply_cc_as_vst_param(plugin, mapping, 0)
+    assert plugin.parameters["vcf_freq"].raw_value == pytest.approx(0.0)
+    _apply_cc_as_vst_param(plugin, mapping, 64)
+    assert plugin.parameters["vcf_freq"].raw_value == pytest.approx(128.0 / 255.0)
+    _apply_cc_as_vst_param(plugin, mapping, 126)
+    assert plugin.parameters["vcf_freq"].raw_value == pytest.approx(252.0 / 255.0)
+    _apply_cc_as_vst_param(plugin, mapping, 127)
+    assert plugin.parameters["vcf_freq"].raw_value == pytest.approx(1.0)
+
+    inv_mapping = CcParamMap(param="vcf_freq", mode="u8_cc2x", invert=True)
+    _apply_cc_as_vst_param(plugin, inv_mapping, 64)
+    assert plugin.parameters["vcf_freq"].raw_value == pytest.approx(127.0 / 255.0)

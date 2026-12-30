@@ -50,7 +50,7 @@ class CcParamMap:
     """Maps a hardware MIDI CC (0..127) to a VST3 parameter for plugins without native CC bindings."""
 
     param: str
-    mode: str = "continuous"  # "continuous" (cc/127 -> raw_value) | "choice" | "boolean"
+    mode: str = "continuous"  # "continuous" | "u8_cc2x" | "choice" | "choice_raw" | "boolean" | "raw_int"
     choices: tuple[Any, ...] = ()
     invert: bool = False
 
